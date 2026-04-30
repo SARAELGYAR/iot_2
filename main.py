@@ -8,12 +8,14 @@ from room import Room
 from mqtt_client import MQTTHandler
 from coap_server import run_coap_room
 
-# Configuration
+# Configuration - Phase 2 Requirements
 NUM_FLOORS = 10
 ROOMS_PER_FLOOR = 20
-MQTT_ROOMS_PER_FLOOR = 10
-COAP_ROOMS_PER_FLOOR = 10
+MQTT_ROOMS_PER_FLOOR = 10  # Exactly 10 MQTT rooms per floor = 100 total
+COAP_ROOMS_PER_FLOOR = 10  # Exactly 10 CoAP rooms per floor = 100 total
 TICK_INTERVAL = 5
+TOTAL_MQTT_NODES = 100
+TOTAL_COAP_NODES = 100
 
 def load_config():
     """Load configuration from YAML file"""

@@ -1,0 +1,35 @@
+{
+  "thingsboard_phase2": {
+    "devices": {
+      "total": 200,
+      "mqtt_devices": 100,
+      "coap_devices": 100,
+      "device_profiles": [
+        "mqtt_thermal_sensor",
+        "coap_thermal_sensor"
+      ]
+    },
+    "assets": {
+      "total": 212,
+      "campus": 1,
+      "buildings": 1,
+      "floors": 10,
+      "rooms": 200
+    },
+    "relations": 411,
+    "rule_chains": 1,
+    "dashboards": 1,
+    "hierarchy": "Campus \u2192 Building \u2192 Floor \u2192 Room \u2192 Device",
+    "protocols": [
+      "MQTT",
+      "CoAP"
+    ],
+    "features": [
+      "Real-time telemetry processing",
+      "Temperature and occupancy alerts",
+      "Asset hierarchy visualization",
+      "Protocol-agnostic device management",
+      "Rule-based automation"
+    ]
+  }
+}

@@ -1,0 +1,5205 @@
+{
+  "acls": [
+    {
+      "id": "acl-mqtt-b01-f01-r001",
+      "priority": 111,
+      "type": "client-id",
+      "selector": "mqtt-b01-f01-r001",
+      "permissions": [
+        {
+          "topic": "campus/b01/f01/b01-f01-r001/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f01/b01-f01-r001/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f01/b01-f01-r001/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f01/b01-f01-r001/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f01-r002",
+      "priority": 112,
+      "type": "client-id",
+      "selector": "mqtt-b01-f01-r002",
+      "permissions": [
+        {
+          "topic": "campus/b01/f01/b01-f01-r002/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f01/b01-f01-r002/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f01/b01-f01-r002/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f01/b01-f01-r002/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f01-r003",
+      "priority": 113,
+      "type": "client-id",
+      "selector": "mqtt-b01-f01-r003",
+      "permissions": [
+        {
+          "topic": "campus/b01/f01/b01-f01-r003/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f01/b01-f01-r003/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f01/b01-f01-r003/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f01/b01-f01-r003/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f01-r004",
+      "priority": 114,
+      "type": "client-id",
+      "selector": "mqtt-b01-f01-r004",
+      "permissions": [
+        {
+          "topic": "campus/b01/f01/b01-f01-r004/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f01/b01-f01-r004/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f01/b01-f01-r004/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f01/b01-f01-r004/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f01-r005",
+      "priority": 115,
+      "type": "client-id",
+      "selector": "mqtt-b01-f01-r005",
+      "permissions": [
+        {
+          "topic": "campus/b01/f01/b01-f01-r005/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f01/b01-f01-r005/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f01/b01-f01-r005/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f01/b01-f01-r005/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f01-r006",
+      "priority": 116,
+      "type": "client-id",
+      "selector": "mqtt-b01-f01-r006",
+      "permissions": [
+        {
+          "topic": "campus/b01/f01/b01-f01-r006/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f01/b01-f01-r006/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f01/b01-f01-r006/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f01/b01-f01-r006/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f01-r007",
+      "priority": 117,
+      "type": "client-id",
+      "selector": "mqtt-b01-f01-r007",
+      "permissions": [
+        {
+          "topic": "campus/b01/f01/b01-f01-r007/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f01/b01-f01-r007/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f01/b01-f01-r007/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f01/b01-f01-r007/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f01-r008",
+      "priority": 118,
+      "type": "client-id",
+      "selector": "mqtt-b01-f01-r008",
+      "permissions": [
+        {
+          "topic": "campus/b01/f01/b01-f01-r008/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f01/b01-f01-r008/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f01/b01-f01-r008/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f01/b01-f01-r008/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f01-r009",
+      "priority": 119,
+      "type": "client-id",
+      "selector": "mqtt-b01-f01-r009",
+      "permissions": [
+        {
+          "topic": "campus/b01/f01/b01-f01-r009/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f01/b01-f01-r009/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f01/b01-f01-r009/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f01/b01-f01-r009/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f01-r010",
+      "priority": 120,
+      "type": "client-id",
+      "selector": "mqtt-b01-f01-r010",
+      "permissions": [
+        {
+          "topic": "campus/b01/f01/b01-f01-r010/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f01/b01-f01-r010/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f01/b01-f01-r010/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f01/b01-f01-r010/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-gateway-floor-01",
+      "priority": 51,
+      "type": "username",
+      "selector": "gateway_floor_01",
+      "permissions": [
+        {
+          "topic": "campus/b01/f01/+/telemetry",
+          "action": "subscribe",
+          "qos": [
+            0,
+            1
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f01/+/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f01/+/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f01/coap-telemetry",
+          "action": "publish",
+          "qos": [
+            1
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f01/coap-responses",
+          "action": "publish",
+          "qos": [
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f01/alerts",
+          "action": "publish",
+          "qos": [
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f01/aggregated",
+          "action": "publish",
+          "qos": [
+            1
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f01/gateway/status",
+          "action": "publish",
+          "qos": [
+            2
+          ],
+          "retain": true
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f02-r001",
+      "priority": 121,
+      "type": "client-id",
+      "selector": "mqtt-b01-f02-r001",
+      "permissions": [
+        {
+          "topic": "campus/b01/f02/b01-f02-r001/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f02/b01-f02-r001/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f02/b01-f02-r001/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f02/b01-f02-r001/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f02-r002",
+      "priority": 122,
+      "type": "client-id",
+      "selector": "mqtt-b01-f02-r002",
+      "permissions": [
+        {
+          "topic": "campus/b01/f02/b01-f02-r002/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f02/b01-f02-r002/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f02/b01-f02-r002/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f02/b01-f02-r002/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f02-r003",
+      "priority": 123,
+      "type": "client-id",
+      "selector": "mqtt-b01-f02-r003",
+      "permissions": [
+        {
+          "topic": "campus/b01/f02/b01-f02-r003/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f02/b01-f02-r003/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f02/b01-f02-r003/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f02/b01-f02-r003/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f02-r004",
+      "priority": 124,
+      "type": "client-id",
+      "selector": "mqtt-b01-f02-r004",
+      "permissions": [
+        {
+          "topic": "campus/b01/f02/b01-f02-r004/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f02/b01-f02-r004/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f02/b01-f02-r004/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f02/b01-f02-r004/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f02-r005",
+      "priority": 125,
+      "type": "client-id",
+      "selector": "mqtt-b01-f02-r005",
+      "permissions": [
+        {
+          "topic": "campus/b01/f02/b01-f02-r005/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f02/b01-f02-r005/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f02/b01-f02-r005/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f02/b01-f02-r005/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f02-r006",
+      "priority": 126,
+      "type": "client-id",
+      "selector": "mqtt-b01-f02-r006",
+      "permissions": [
+        {
+          "topic": "campus/b01/f02/b01-f02-r006/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f02/b01-f02-r006/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f02/b01-f02-r006/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f02/b01-f02-r006/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f02-r007",
+      "priority": 127,
+      "type": "client-id",
+      "selector": "mqtt-b01-f02-r007",
+      "permissions": [
+        {
+          "topic": "campus/b01/f02/b01-f02-r007/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f02/b01-f02-r007/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f02/b01-f02-r007/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f02/b01-f02-r007/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f02-r008",
+      "priority": 128,
+      "type": "client-id",
+      "selector": "mqtt-b01-f02-r008",
+      "permissions": [
+        {
+          "topic": "campus/b01/f02/b01-f02-r008/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f02/b01-f02-r008/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f02/b01-f02-r008/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f02/b01-f02-r008/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f02-r009",
+      "priority": 129,
+      "type": "client-id",
+      "selector": "mqtt-b01-f02-r009",
+      "permissions": [
+        {
+          "topic": "campus/b01/f02/b01-f02-r009/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f02/b01-f02-r009/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f02/b01-f02-r009/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f02/b01-f02-r009/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f02-r010",
+      "priority": 130,
+      "type": "client-id",
+      "selector": "mqtt-b01-f02-r010",
+      "permissions": [
+        {
+          "topic": "campus/b01/f02/b01-f02-r010/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f02/b01-f02-r010/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f02/b01-f02-r010/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f02/b01-f02-r010/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-gateway-floor-02",
+      "priority": 52,
+      "type": "username",
+      "selector": "gateway_floor_02",
+      "permissions": [
+        {
+          "topic": "campus/b01/f02/+/telemetry",
+          "action": "subscribe",
+          "qos": [
+            0,
+            1
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f02/+/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f02/+/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f02/coap-telemetry",
+          "action": "publish",
+          "qos": [
+            1
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f02/coap-responses",
+          "action": "publish",
+          "qos": [
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f02/alerts",
+          "action": "publish",
+          "qos": [
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f02/aggregated",
+          "action": "publish",
+          "qos": [
+            1
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f02/gateway/status",
+          "action": "publish",
+          "qos": [
+            2
+          ],
+          "retain": true
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f03-r001",
+      "priority": 131,
+      "type": "client-id",
+      "selector": "mqtt-b01-f03-r001",
+      "permissions": [
+        {
+          "topic": "campus/b01/f03/b01-f03-r001/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f03/b01-f03-r001/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f03/b01-f03-r001/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f03/b01-f03-r001/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f03-r002",
+      "priority": 132,
+      "type": "client-id",
+      "selector": "mqtt-b01-f03-r002",
+      "permissions": [
+        {
+          "topic": "campus/b01/f03/b01-f03-r002/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f03/b01-f03-r002/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f03/b01-f03-r002/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f03/b01-f03-r002/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f03-r003",
+      "priority": 133,
+      "type": "client-id",
+      "selector": "mqtt-b01-f03-r003",
+      "permissions": [
+        {
+          "topic": "campus/b01/f03/b01-f03-r003/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f03/b01-f03-r003/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f03/b01-f03-r003/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f03/b01-f03-r003/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f03-r004",
+      "priority": 134,
+      "type": "client-id",
+      "selector": "mqtt-b01-f03-r004",
+      "permissions": [
+        {
+          "topic": "campus/b01/f03/b01-f03-r004/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f03/b01-f03-r004/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f03/b01-f03-r004/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f03/b01-f03-r004/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f03-r005",
+      "priority": 135,
+      "type": "client-id",
+      "selector": "mqtt-b01-f03-r005",
+      "permissions": [
+        {
+          "topic": "campus/b01/f03/b01-f03-r005/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f03/b01-f03-r005/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f03/b01-f03-r005/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f03/b01-f03-r005/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f03-r006",
+      "priority": 136,
+      "type": "client-id",
+      "selector": "mqtt-b01-f03-r006",
+      "permissions": [
+        {
+          "topic": "campus/b01/f03/b01-f03-r006/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f03/b01-f03-r006/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f03/b01-f03-r006/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f03/b01-f03-r006/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f03-r007",
+      "priority": 137,
+      "type": "client-id",
+      "selector": "mqtt-b01-f03-r007",
+      "permissions": [
+        {
+          "topic": "campus/b01/f03/b01-f03-r007/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f03/b01-f03-r007/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f03/b01-f03-r007/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f03/b01-f03-r007/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f03-r008",
+      "priority": 138,
+      "type": "client-id",
+      "selector": "mqtt-b01-f03-r008",
+      "permissions": [
+        {
+          "topic": "campus/b01/f03/b01-f03-r008/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f03/b01-f03-r008/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f03/b01-f03-r008/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f03/b01-f03-r008/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f03-r009",
+      "priority": 139,
+      "type": "client-id",
+      "selector": "mqtt-b01-f03-r009",
+      "permissions": [
+        {
+          "topic": "campus/b01/f03/b01-f03-r009/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f03/b01-f03-r009/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f03/b01-f03-r009/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f03/b01-f03-r009/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f03-r010",
+      "priority": 140,
+      "type": "client-id",
+      "selector": "mqtt-b01-f03-r010",
+      "permissions": [
+        {
+          "topic": "campus/b01/f03/b01-f03-r010/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f03/b01-f03-r010/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f03/b01-f03-r010/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f03/b01-f03-r010/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-gateway-floor-03",
+      "priority": 53,
+      "type": "username",
+      "selector": "gateway_floor_03",
+      "permissions": [
+        {
+          "topic": "campus/b01/f03/+/telemetry",
+          "action": "subscribe",
+          "qos": [
+            0,
+            1
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f03/+/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f03/+/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f03/coap-telemetry",
+          "action": "publish",
+          "qos": [
+            1
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f03/coap-responses",
+          "action": "publish",
+          "qos": [
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f03/alerts",
+          "action": "publish",
+          "qos": [
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f03/aggregated",
+          "action": "publish",
+          "qos": [
+            1
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f03/gateway/status",
+          "action": "publish",
+          "qos": [
+            2
+          ],
+          "retain": true
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f04-r001",
+      "priority": 141,
+      "type": "client-id",
+      "selector": "mqtt-b01-f04-r001",
+      "permissions": [
+        {
+          "topic": "campus/b01/f04/b01-f04-r001/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f04/b01-f04-r001/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f04/b01-f04-r001/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f04/b01-f04-r001/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f04-r002",
+      "priority": 142,
+      "type": "client-id",
+      "selector": "mqtt-b01-f04-r002",
+      "permissions": [
+        {
+          "topic": "campus/b01/f04/b01-f04-r002/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f04/b01-f04-r002/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f04/b01-f04-r002/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f04/b01-f04-r002/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f04-r003",
+      "priority": 143,
+      "type": "client-id",
+      "selector": "mqtt-b01-f04-r003",
+      "permissions": [
+        {
+          "topic": "campus/b01/f04/b01-f04-r003/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f04/b01-f04-r003/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f04/b01-f04-r003/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f04/b01-f04-r003/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f04-r004",
+      "priority": 144,
+      "type": "client-id",
+      "selector": "mqtt-b01-f04-r004",
+      "permissions": [
+        {
+          "topic": "campus/b01/f04/b01-f04-r004/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f04/b01-f04-r004/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f04/b01-f04-r004/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f04/b01-f04-r004/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f04-r005",
+      "priority": 145,
+      "type": "client-id",
+      "selector": "mqtt-b01-f04-r005",
+      "permissions": [
+        {
+          "topic": "campus/b01/f04/b01-f04-r005/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f04/b01-f04-r005/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f04/b01-f04-r005/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f04/b01-f04-r005/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f04-r006",
+      "priority": 146,
+      "type": "client-id",
+      "selector": "mqtt-b01-f04-r006",
+      "permissions": [
+        {
+          "topic": "campus/b01/f04/b01-f04-r006/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f04/b01-f04-r006/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f04/b01-f04-r006/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f04/b01-f04-r006/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f04-r007",
+      "priority": 147,
+      "type": "client-id",
+      "selector": "mqtt-b01-f04-r007",
+      "permissions": [
+        {
+          "topic": "campus/b01/f04/b01-f04-r007/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f04/b01-f04-r007/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f04/b01-f04-r007/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f04/b01-f04-r007/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f04-r008",
+      "priority": 148,
+      "type": "client-id",
+      "selector": "mqtt-b01-f04-r008",
+      "permissions": [
+        {
+          "topic": "campus/b01/f04/b01-f04-r008/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f04/b01-f04-r008/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f04/b01-f04-r008/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f04/b01-f04-r008/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f04-r009",
+      "priority": 149,
+      "type": "client-id",
+      "selector": "mqtt-b01-f04-r009",
+      "permissions": [
+        {
+          "topic": "campus/b01/f04/b01-f04-r009/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f04/b01-f04-r009/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f04/b01-f04-r009/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f04/b01-f04-r009/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f04-r010",
+      "priority": 150,
+      "type": "client-id",
+      "selector": "mqtt-b01-f04-r010",
+      "permissions": [
+        {
+          "topic": "campus/b01/f04/b01-f04-r010/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f04/b01-f04-r010/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f04/b01-f04-r010/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f04/b01-f04-r010/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-gateway-floor-04",
+      "priority": 54,
+      "type": "username",
+      "selector": "gateway_floor_04",
+      "permissions": [
+        {
+          "topic": "campus/b01/f04/+/telemetry",
+          "action": "subscribe",
+          "qos": [
+            0,
+            1
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f04/+/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f04/+/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f04/coap-telemetry",
+          "action": "publish",
+          "qos": [
+            1
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f04/coap-responses",
+          "action": "publish",
+          "qos": [
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f04/alerts",
+          "action": "publish",
+          "qos": [
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f04/aggregated",
+          "action": "publish",
+          "qos": [
+            1
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f04/gateway/status",
+          "action": "publish",
+          "qos": [
+            2
+          ],
+          "retain": true
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f05-r001",
+      "priority": 151,
+      "type": "client-id",
+      "selector": "mqtt-b01-f05-r001",
+      "permissions": [
+        {
+          "topic": "campus/b01/f05/b01-f05-r001/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f05/b01-f05-r001/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f05/b01-f05-r001/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f05/b01-f05-r001/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f05-r002",
+      "priority": 152,
+      "type": "client-id",
+      "selector": "mqtt-b01-f05-r002",
+      "permissions": [
+        {
+          "topic": "campus/b01/f05/b01-f05-r002/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f05/b01-f05-r002/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f05/b01-f05-r002/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f05/b01-f05-r002/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f05-r003",
+      "priority": 153,
+      "type": "client-id",
+      "selector": "mqtt-b01-f05-r003",
+      "permissions": [
+        {
+          "topic": "campus/b01/f05/b01-f05-r003/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f05/b01-f05-r003/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f05/b01-f05-r003/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f05/b01-f05-r003/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f05-r004",
+      "priority": 154,
+      "type": "client-id",
+      "selector": "mqtt-b01-f05-r004",
+      "permissions": [
+        {
+          "topic": "campus/b01/f05/b01-f05-r004/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f05/b01-f05-r004/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f05/b01-f05-r004/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f05/b01-f05-r004/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f05-r005",
+      "priority": 155,
+      "type": "client-id",
+      "selector": "mqtt-b01-f05-r005",
+      "permissions": [
+        {
+          "topic": "campus/b01/f05/b01-f05-r005/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f05/b01-f05-r005/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f05/b01-f05-r005/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f05/b01-f05-r005/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f05-r006",
+      "priority": 156,
+      "type": "client-id",
+      "selector": "mqtt-b01-f05-r006",
+      "permissions": [
+        {
+          "topic": "campus/b01/f05/b01-f05-r006/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f05/b01-f05-r006/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f05/b01-f05-r006/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f05/b01-f05-r006/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f05-r007",
+      "priority": 157,
+      "type": "client-id",
+      "selector": "mqtt-b01-f05-r007",
+      "permissions": [
+        {
+          "topic": "campus/b01/f05/b01-f05-r007/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f05/b01-f05-r007/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f05/b01-f05-r007/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f05/b01-f05-r007/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f05-r008",
+      "priority": 158,
+      "type": "client-id",
+      "selector": "mqtt-b01-f05-r008",
+      "permissions": [
+        {
+          "topic": "campus/b01/f05/b01-f05-r008/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f05/b01-f05-r008/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f05/b01-f05-r008/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f05/b01-f05-r008/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f05-r009",
+      "priority": 159,
+      "type": "client-id",
+      "selector": "mqtt-b01-f05-r009",
+      "permissions": [
+        {
+          "topic": "campus/b01/f05/b01-f05-r009/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f05/b01-f05-r009/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f05/b01-f05-r009/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f05/b01-f05-r009/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f05-r010",
+      "priority": 160,
+      "type": "client-id",
+      "selector": "mqtt-b01-f05-r010",
+      "permissions": [
+        {
+          "topic": "campus/b01/f05/b01-f05-r010/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f05/b01-f05-r010/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f05/b01-f05-r010/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f05/b01-f05-r010/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-gateway-floor-05",
+      "priority": 55,
+      "type": "username",
+      "selector": "gateway_floor_05",
+      "permissions": [
+        {
+          "topic": "campus/b01/f05/+/telemetry",
+          "action": "subscribe",
+          "qos": [
+            0,
+            1
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f05/+/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f05/+/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f05/coap-telemetry",
+          "action": "publish",
+          "qos": [
+            1
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f05/coap-responses",
+          "action": "publish",
+          "qos": [
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f05/alerts",
+          "action": "publish",
+          "qos": [
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f05/aggregated",
+          "action": "publish",
+          "qos": [
+            1
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f05/gateway/status",
+          "action": "publish",
+          "qos": [
+            2
+          ],
+          "retain": true
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f06-r001",
+      "priority": 161,
+      "type": "client-id",
+      "selector": "mqtt-b01-f06-r001",
+      "permissions": [
+        {
+          "topic": "campus/b01/f06/b01-f06-r001/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f06/b01-f06-r001/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f06/b01-f06-r001/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f06/b01-f06-r001/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f06-r002",
+      "priority": 162,
+      "type": "client-id",
+      "selector": "mqtt-b01-f06-r002",
+      "permissions": [
+        {
+          "topic": "campus/b01/f06/b01-f06-r002/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f06/b01-f06-r002/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f06/b01-f06-r002/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f06/b01-f06-r002/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f06-r003",
+      "priority": 163,
+      "type": "client-id",
+      "selector": "mqtt-b01-f06-r003",
+      "permissions": [
+        {
+          "topic": "campus/b01/f06/b01-f06-r003/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f06/b01-f06-r003/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f06/b01-f06-r003/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f06/b01-f06-r003/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f06-r004",
+      "priority": 164,
+      "type": "client-id",
+      "selector": "mqtt-b01-f06-r004",
+      "permissions": [
+        {
+          "topic": "campus/b01/f06/b01-f06-r004/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f06/b01-f06-r004/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f06/b01-f06-r004/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f06/b01-f06-r004/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f06-r005",
+      "priority": 165,
+      "type": "client-id",
+      "selector": "mqtt-b01-f06-r005",
+      "permissions": [
+        {
+          "topic": "campus/b01/f06/b01-f06-r005/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f06/b01-f06-r005/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f06/b01-f06-r005/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f06/b01-f06-r005/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f06-r006",
+      "priority": 166,
+      "type": "client-id",
+      "selector": "mqtt-b01-f06-r006",
+      "permissions": [
+        {
+          "topic": "campus/b01/f06/b01-f06-r006/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f06/b01-f06-r006/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f06/b01-f06-r006/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f06/b01-f06-r006/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f06-r007",
+      "priority": 167,
+      "type": "client-id",
+      "selector": "mqtt-b01-f06-r007",
+      "permissions": [
+        {
+          "topic": "campus/b01/f06/b01-f06-r007/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f06/b01-f06-r007/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f06/b01-f06-r007/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f06/b01-f06-r007/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f06-r008",
+      "priority": 168,
+      "type": "client-id",
+      "selector": "mqtt-b01-f06-r008",
+      "permissions": [
+        {
+          "topic": "campus/b01/f06/b01-f06-r008/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f06/b01-f06-r008/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f06/b01-f06-r008/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f06/b01-f06-r008/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f06-r009",
+      "priority": 169,
+      "type": "client-id",
+      "selector": "mqtt-b01-f06-r009",
+      "permissions": [
+        {
+          "topic": "campus/b01/f06/b01-f06-r009/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f06/b01-f06-r009/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f06/b01-f06-r009/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f06/b01-f06-r009/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f06-r010",
+      "priority": 170,
+      "type": "client-id",
+      "selector": "mqtt-b01-f06-r010",
+      "permissions": [
+        {
+          "topic": "campus/b01/f06/b01-f06-r010/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f06/b01-f06-r010/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f06/b01-f06-r010/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f06/b01-f06-r010/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-gateway-floor-06",
+      "priority": 56,
+      "type": "username",
+      "selector": "gateway_floor_06",
+      "permissions": [
+        {
+          "topic": "campus/b01/f06/+/telemetry",
+          "action": "subscribe",
+          "qos": [
+            0,
+            1
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f06/+/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f06/+/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f06/coap-telemetry",
+          "action": "publish",
+          "qos": [
+            1
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f06/coap-responses",
+          "action": "publish",
+          "qos": [
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f06/alerts",
+          "action": "publish",
+          "qos": [
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f06/aggregated",
+          "action": "publish",
+          "qos": [
+            1
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f06/gateway/status",
+          "action": "publish",
+          "qos": [
+            2
+          ],
+          "retain": true
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f07-r001",
+      "priority": 171,
+      "type": "client-id",
+      "selector": "mqtt-b01-f07-r001",
+      "permissions": [
+        {
+          "topic": "campus/b01/f07/b01-f07-r001/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f07/b01-f07-r001/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f07/b01-f07-r001/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f07/b01-f07-r001/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f07-r002",
+      "priority": 172,
+      "type": "client-id",
+      "selector": "mqtt-b01-f07-r002",
+      "permissions": [
+        {
+          "topic": "campus/b01/f07/b01-f07-r002/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f07/b01-f07-r002/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f07/b01-f07-r002/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f07/b01-f07-r002/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f07-r003",
+      "priority": 173,
+      "type": "client-id",
+      "selector": "mqtt-b01-f07-r003",
+      "permissions": [
+        {
+          "topic": "campus/b01/f07/b01-f07-r003/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f07/b01-f07-r003/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f07/b01-f07-r003/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f07/b01-f07-r003/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f07-r004",
+      "priority": 174,
+      "type": "client-id",
+      "selector": "mqtt-b01-f07-r004",
+      "permissions": [
+        {
+          "topic": "campus/b01/f07/b01-f07-r004/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f07/b01-f07-r004/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f07/b01-f07-r004/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f07/b01-f07-r004/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f07-r005",
+      "priority": 175,
+      "type": "client-id",
+      "selector": "mqtt-b01-f07-r005",
+      "permissions": [
+        {
+          "topic": "campus/b01/f07/b01-f07-r005/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f07/b01-f07-r005/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f07/b01-f07-r005/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f07/b01-f07-r005/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f07-r006",
+      "priority": 176,
+      "type": "client-id",
+      "selector": "mqtt-b01-f07-r006",
+      "permissions": [
+        {
+          "topic": "campus/b01/f07/b01-f07-r006/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f07/b01-f07-r006/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f07/b01-f07-r006/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f07/b01-f07-r006/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f07-r007",
+      "priority": 177,
+      "type": "client-id",
+      "selector": "mqtt-b01-f07-r007",
+      "permissions": [
+        {
+          "topic": "campus/b01/f07/b01-f07-r007/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f07/b01-f07-r007/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f07/b01-f07-r007/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f07/b01-f07-r007/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f07-r008",
+      "priority": 178,
+      "type": "client-id",
+      "selector": "mqtt-b01-f07-r008",
+      "permissions": [
+        {
+          "topic": "campus/b01/f07/b01-f07-r008/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f07/b01-f07-r008/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f07/b01-f07-r008/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f07/b01-f07-r008/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f07-r009",
+      "priority": 179,
+      "type": "client-id",
+      "selector": "mqtt-b01-f07-r009",
+      "permissions": [
+        {
+          "topic": "campus/b01/f07/b01-f07-r009/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f07/b01-f07-r009/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f07/b01-f07-r009/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f07/b01-f07-r009/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f07-r010",
+      "priority": 180,
+      "type": "client-id",
+      "selector": "mqtt-b01-f07-r010",
+      "permissions": [
+        {
+          "topic": "campus/b01/f07/b01-f07-r010/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f07/b01-f07-r010/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f07/b01-f07-r010/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f07/b01-f07-r010/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-gateway-floor-07",
+      "priority": 57,
+      "type": "username",
+      "selector": "gateway_floor_07",
+      "permissions": [
+        {
+          "topic": "campus/b01/f07/+/telemetry",
+          "action": "subscribe",
+          "qos": [
+            0,
+            1
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f07/+/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f07/+/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f07/coap-telemetry",
+          "action": "publish",
+          "qos": [
+            1
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f07/coap-responses",
+          "action": "publish",
+          "qos": [
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f07/alerts",
+          "action": "publish",
+          "qos": [
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f07/aggregated",
+          "action": "publish",
+          "qos": [
+            1
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f07/gateway/status",
+          "action": "publish",
+          "qos": [
+            2
+          ],
+          "retain": true
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f08-r001",
+      "priority": 181,
+      "type": "client-id",
+      "selector": "mqtt-b01-f08-r001",
+      "permissions": [
+        {
+          "topic": "campus/b01/f08/b01-f08-r001/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f08/b01-f08-r001/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f08/b01-f08-r001/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f08/b01-f08-r001/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f08-r002",
+      "priority": 182,
+      "type": "client-id",
+      "selector": "mqtt-b01-f08-r002",
+      "permissions": [
+        {
+          "topic": "campus/b01/f08/b01-f08-r002/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f08/b01-f08-r002/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f08/b01-f08-r002/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f08/b01-f08-r002/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f08-r003",
+      "priority": 183,
+      "type": "client-id",
+      "selector": "mqtt-b01-f08-r003",
+      "permissions": [
+        {
+          "topic": "campus/b01/f08/b01-f08-r003/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f08/b01-f08-r003/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f08/b01-f08-r003/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f08/b01-f08-r003/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f08-r004",
+      "priority": 184,
+      "type": "client-id",
+      "selector": "mqtt-b01-f08-r004",
+      "permissions": [
+        {
+          "topic": "campus/b01/f08/b01-f08-r004/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f08/b01-f08-r004/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f08/b01-f08-r004/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f08/b01-f08-r004/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f08-r005",
+      "priority": 185,
+      "type": "client-id",
+      "selector": "mqtt-b01-f08-r005",
+      "permissions": [
+        {
+          "topic": "campus/b01/f08/b01-f08-r005/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f08/b01-f08-r005/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f08/b01-f08-r005/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f08/b01-f08-r005/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f08-r006",
+      "priority": 186,
+      "type": "client-id",
+      "selector": "mqtt-b01-f08-r006",
+      "permissions": [
+        {
+          "topic": "campus/b01/f08/b01-f08-r006/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f08/b01-f08-r006/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f08/b01-f08-r006/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f08/b01-f08-r006/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f08-r007",
+      "priority": 187,
+      "type": "client-id",
+      "selector": "mqtt-b01-f08-r007",
+      "permissions": [
+        {
+          "topic": "campus/b01/f08/b01-f08-r007/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f08/b01-f08-r007/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f08/b01-f08-r007/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f08/b01-f08-r007/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f08-r008",
+      "priority": 188,
+      "type": "client-id",
+      "selector": "mqtt-b01-f08-r008",
+      "permissions": [
+        {
+          "topic": "campus/b01/f08/b01-f08-r008/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f08/b01-f08-r008/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f08/b01-f08-r008/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f08/b01-f08-r008/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f08-r009",
+      "priority": 189,
+      "type": "client-id",
+      "selector": "mqtt-b01-f08-r009",
+      "permissions": [
+        {
+          "topic": "campus/b01/f08/b01-f08-r009/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f08/b01-f08-r009/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f08/b01-f08-r009/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f08/b01-f08-r009/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f08-r010",
+      "priority": 190,
+      "type": "client-id",
+      "selector": "mqtt-b01-f08-r010",
+      "permissions": [
+        {
+          "topic": "campus/b01/f08/b01-f08-r010/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f08/b01-f08-r010/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f08/b01-f08-r010/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f08/b01-f08-r010/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-gateway-floor-08",
+      "priority": 58,
+      "type": "username",
+      "selector": "gateway_floor_08",
+      "permissions": [
+        {
+          "topic": "campus/b01/f08/+/telemetry",
+          "action": "subscribe",
+          "qos": [
+            0,
+            1
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f08/+/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f08/+/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f08/coap-telemetry",
+          "action": "publish",
+          "qos": [
+            1
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f08/coap-responses",
+          "action": "publish",
+          "qos": [
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f08/alerts",
+          "action": "publish",
+          "qos": [
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f08/aggregated",
+          "action": "publish",
+          "qos": [
+            1
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f08/gateway/status",
+          "action": "publish",
+          "qos": [
+            2
+          ],
+          "retain": true
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f09-r001",
+      "priority": 191,
+      "type": "client-id",
+      "selector": "mqtt-b01-f09-r001",
+      "permissions": [
+        {
+          "topic": "campus/b01/f09/b01-f09-r001/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f09/b01-f09-r001/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f09/b01-f09-r001/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f09/b01-f09-r001/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f09-r002",
+      "priority": 192,
+      "type": "client-id",
+      "selector": "mqtt-b01-f09-r002",
+      "permissions": [
+        {
+          "topic": "campus/b01/f09/b01-f09-r002/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f09/b01-f09-r002/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f09/b01-f09-r002/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f09/b01-f09-r002/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f09-r003",
+      "priority": 193,
+      "type": "client-id",
+      "selector": "mqtt-b01-f09-r003",
+      "permissions": [
+        {
+          "topic": "campus/b01/f09/b01-f09-r003/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f09/b01-f09-r003/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f09/b01-f09-r003/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f09/b01-f09-r003/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f09-r004",
+      "priority": 194,
+      "type": "client-id",
+      "selector": "mqtt-b01-f09-r004",
+      "permissions": [
+        {
+          "topic": "campus/b01/f09/b01-f09-r004/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f09/b01-f09-r004/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f09/b01-f09-r004/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f09/b01-f09-r004/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f09-r005",
+      "priority": 195,
+      "type": "client-id",
+      "selector": "mqtt-b01-f09-r005",
+      "permissions": [
+        {
+          "topic": "campus/b01/f09/b01-f09-r005/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f09/b01-f09-r005/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f09/b01-f09-r005/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f09/b01-f09-r005/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f09-r006",
+      "priority": 196,
+      "type": "client-id",
+      "selector": "mqtt-b01-f09-r006",
+      "permissions": [
+        {
+          "topic": "campus/b01/f09/b01-f09-r006/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f09/b01-f09-r006/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f09/b01-f09-r006/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f09/b01-f09-r006/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f09-r007",
+      "priority": 197,
+      "type": "client-id",
+      "selector": "mqtt-b01-f09-r007",
+      "permissions": [
+        {
+          "topic": "campus/b01/f09/b01-f09-r007/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f09/b01-f09-r007/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f09/b01-f09-r007/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f09/b01-f09-r007/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f09-r008",
+      "priority": 198,
+      "type": "client-id",
+      "selector": "mqtt-b01-f09-r008",
+      "permissions": [
+        {
+          "topic": "campus/b01/f09/b01-f09-r008/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f09/b01-f09-r008/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f09/b01-f09-r008/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f09/b01-f09-r008/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f09-r009",
+      "priority": 199,
+      "type": "client-id",
+      "selector": "mqtt-b01-f09-r009",
+      "permissions": [
+        {
+          "topic": "campus/b01/f09/b01-f09-r009/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f09/b01-f09-r009/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f09/b01-f09-r009/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f09/b01-f09-r009/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f09-r010",
+      "priority": 200,
+      "type": "client-id",
+      "selector": "mqtt-b01-f09-r010",
+      "permissions": [
+        {
+          "topic": "campus/b01/f09/b01-f09-r010/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f09/b01-f09-r010/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f09/b01-f09-r010/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f09/b01-f09-r010/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-gateway-floor-09",
+      "priority": 59,
+      "type": "username",
+      "selector": "gateway_floor_09",
+      "permissions": [
+        {
+          "topic": "campus/b01/f09/+/telemetry",
+          "action": "subscribe",
+          "qos": [
+            0,
+            1
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f09/+/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f09/+/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f09/coap-telemetry",
+          "action": "publish",
+          "qos": [
+            1
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f09/coap-responses",
+          "action": "publish",
+          "qos": [
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f09/alerts",
+          "action": "publish",
+          "qos": [
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f09/aggregated",
+          "action": "publish",
+          "qos": [
+            1
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f09/gateway/status",
+          "action": "publish",
+          "qos": [
+            2
+          ],
+          "retain": true
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f10-r001",
+      "priority": 201,
+      "type": "client-id",
+      "selector": "mqtt-b01-f10-r001",
+      "permissions": [
+        {
+          "topic": "campus/b01/f10/b01-f10-r001/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f10/b01-f10-r001/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f10/b01-f10-r001/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f10/b01-f10-r001/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f10-r002",
+      "priority": 202,
+      "type": "client-id",
+      "selector": "mqtt-b01-f10-r002",
+      "permissions": [
+        {
+          "topic": "campus/b01/f10/b01-f10-r002/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f10/b01-f10-r002/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f10/b01-f10-r002/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f10/b01-f10-r002/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f10-r003",
+      "priority": 203,
+      "type": "client-id",
+      "selector": "mqtt-b01-f10-r003",
+      "permissions": [
+        {
+          "topic": "campus/b01/f10/b01-f10-r003/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f10/b01-f10-r003/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f10/b01-f10-r003/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f10/b01-f10-r003/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f10-r004",
+      "priority": 204,
+      "type": "client-id",
+      "selector": "mqtt-b01-f10-r004",
+      "permissions": [
+        {
+          "topic": "campus/b01/f10/b01-f10-r004/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f10/b01-f10-r004/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f10/b01-f10-r004/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f10/b01-f10-r004/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f10-r005",
+      "priority": 205,
+      "type": "client-id",
+      "selector": "mqtt-b01-f10-r005",
+      "permissions": [
+        {
+          "topic": "campus/b01/f10/b01-f10-r005/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f10/b01-f10-r005/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f10/b01-f10-r005/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f10/b01-f10-r005/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f10-r006",
+      "priority": 206,
+      "type": "client-id",
+      "selector": "mqtt-b01-f10-r006",
+      "permissions": [
+        {
+          "topic": "campus/b01/f10/b01-f10-r006/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f10/b01-f10-r006/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f10/b01-f10-r006/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f10/b01-f10-r006/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f10-r007",
+      "priority": 207,
+      "type": "client-id",
+      "selector": "mqtt-b01-f10-r007",
+      "permissions": [
+        {
+          "topic": "campus/b01/f10/b01-f10-r007/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f10/b01-f10-r007/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f10/b01-f10-r007/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f10/b01-f10-r007/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f10-r008",
+      "priority": 208,
+      "type": "client-id",
+      "selector": "mqtt-b01-f10-r008",
+      "permissions": [
+        {
+          "topic": "campus/b01/f10/b01-f10-r008/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f10/b01-f10-r008/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f10/b01-f10-r008/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f10/b01-f10-r008/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f10-r009",
+      "priority": 209,
+      "type": "client-id",
+      "selector": "mqtt-b01-f10-r009",
+      "permissions": [
+        {
+          "topic": "campus/b01/f10/b01-f10-r009/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f10/b01-f10-r009/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f10/b01-f10-r009/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f10/b01-f10-r009/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-mqtt-b01-f10-r010",
+      "priority": 210,
+      "type": "client-id",
+      "selector": "mqtt-b01-f10-r010",
+      "permissions": [
+        {
+          "topic": "campus/b01/f10/b01-f10-r010/telemetry",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f10/b01-f10-r010/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f10/b01-f10-r010/heartbeat",
+          "action": "publish",
+          "qos": [
+            0
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f10/b01-f10-r010/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    },
+    {
+      "id": "acl-gateway-floor-10",
+      "priority": 60,
+      "type": "username",
+      "selector": "gateway_floor_10",
+      "permissions": [
+        {
+          "topic": "campus/b01/f10/+/telemetry",
+          "action": "subscribe",
+          "qos": [
+            0,
+            1
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f10/+/cmd",
+          "action": "subscribe",
+          "qos": [
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f10/+/status",
+          "action": "publish",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": true
+        },
+        {
+          "topic": "campus/b01/f10/coap-telemetry",
+          "action": "publish",
+          "qos": [
+            1
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f10/coap-responses",
+          "action": "publish",
+          "qos": [
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f10/alerts",
+          "action": "publish",
+          "qos": [
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f10/aggregated",
+          "action": "publish",
+          "qos": [
+            1
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/f10/gateway/status",
+          "action": "publish",
+          "qos": [
+            2
+          ],
+          "retain": true
+        }
+      ]
+    },
+    {
+      "id": "acl-thingsboard",
+      "priority": 10,
+      "type": "username",
+      "selector": "thingsboard_integration",
+      "permissions": [
+        {
+          "topic": "campus/b01/+/+/telemetry",
+          "action": "subscribe",
+          "qos": [
+            0,
+            1
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/+/+/status",
+          "action": "subscribe",
+          "qos": [
+            0,
+            1,
+            2
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/+/coap-telemetry",
+          "action": "subscribe",
+          "qos": [
+            1
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/+/aggregated",
+          "action": "subscribe",
+          "qos": [
+            1
+          ],
+          "retain": false
+        },
+        {
+          "topic": "campus/b01/+/+/cmd",
+          "action": "publish",
+          "qos": [
+            2
+          ],
+          "retain": false
+        }
+      ]
+    }
+  ]
+}

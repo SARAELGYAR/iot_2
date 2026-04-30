@@ -1,0 +1,661 @@
+[
+  {
+    "id": "phase2-floor-01-tab",
+    "type": "tab",
+    "label": "Phase 2 - Floor 01 Gateway",
+    "disabled": false,
+    "info": "Enterprise-grade Floor 01 Gateway with MQTT↔CoAP translation, edge thinning, and QoS 2/CON support"
+  },
+  {
+    "id": "mqtt-broker-config",
+    "type": "mqtt-broker",
+    "name": "HiveMQ Enterprise Broker",
+    "broker": "hivemq",
+    "port": "1883",
+    "tls": "",
+    "clientid": "gateway-floor-01",
+    "autoConnect": true,
+    "credentials": {
+      "username": "gateway_floor_01",
+      "password": "secure_pass_floor_01"
+    },
+    "usetls": false,
+    "protocol": "mqtt",
+    "keepalive": "60",
+    "cleansession": false,
+    "birthTopic": "campus/b01/f01/gateway/status",
+    "birthQos": "2",
+    "birthPayload": "{\"status\":\"ONLINE\",\"gateway\":\"floor-01\",\"timestamp\":{{timestamp}}}",
+    "closeTopic": "campus/b01/f01/gateway/status",
+    "closeQos": "2",
+    "closePayload": "{\"status\":\"OFFLINE\",\"gateway\":\"floor-01\",\"reason\":\"graceful_shutdown\",\"timestamp\":{{timestamp}}}",
+    "willTopic": "campus/b01/f01/gateway/status",
+    "willQos": "2",
+    "willPayload": "{\"status\":\"OFFLINE\",\"gateway\":\"floor-01\",\"reason\":\"unexpected_disconnect\",\"timestamp\":{{timestamp}}}",
+    "sessionExpiry": ""
+  },
+  {
+    "id": "mqtt-telemetry-sub",
+    "type": "mqtt in",
+    "z": "phase2-floor-01-tab",
+    "name": "MQTT Telemetry Subscription",
+    "topic": "campus/b01/f01/r00[1-9]/telemetry",
+    "qos": "1",
+    "datatype": "json",
+    "broker": "mqtt-broker-config",
+    "nl": false,
+    "rap": false,
+    "inputs": 0,
+    "x": 150,
+    "y": 100,
+    "wires": [
+      [
+        "mqtt-telemetry-parser",
+        "edge-aggregator"
+      ]
+    ]
+  },
+  {
+    "id": "mqtt-telemetry-parser",
+    "type": "function",
+    "z": "phase2-floor-01-tab",
+    "name": "Parse MQTT Telemetry",
+    "func": "// Enhanced MQTT telemetry parser for Phase 2\nconst telemetry = msg.payload;\nconst topic_parts = msg.topic.split('/');\n\n// Create enriched message\nmsg.enriched = {\n  protocol: 'MQTT',\n  gateway: 'floor-01',\n  floor: '01',\n  room_id: topic_parts[3],\n  timestamp: telemetry.timestamp || Date.now(),\n  temperature: telemetry.temperature,\n  humidity: telemetry.humidity || 0,\n  occupancy: telemetry.occupancy || false,\n  hvac_mode: telemetry.hvac_mode || 'OFF',\n  lighting_level: telemetry.lighting_level || 0,\n  message_id: telemetry.message_id,\n  qos: 1,\n  source_topic: msg.topic,\n  client_id: telemetry.client_id\n};\n\n// Add ThingsBoard compatibility\nmsg.thingsboard = {\n  ts: telemetry.timestamp * 1000, // ThingsBoard expects milliseconds\n  values: {\n    temperature: telemetry.temperature,\n    humidity: telemetry.humidity || 0,\n    occupancy: telemetry.occupancy || false,\n    hvac_mode: telemetry.hvac_mode || 'OFF',\n    lighting_level: telemetry.lighting_level || 0\n  }\n};\n\nreturn msg;",
+    "outputs": 1,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 400,
+    "y": 100,
+    "wires": [
+      [
+        "thingsboard-telemetry-publisher"
+      ]
+    ]
+  },
+  {
+    "id": "thingsboard-telemetry-publisher",
+    "type": "http request",
+    "z": "phase2-floor-01-tab",
+    "name": "Publish to ThingsBoard",
+    "method": "POST",
+    "ret": "obj",
+    "paytoqs": "ignore",
+    "url": "http://thingsboard:9090/api/v1/telemetry",
+    "tls": "",
+    "persist": false,
+    "proxy": "",
+    "authType": "bearer",
+    "senderr": false,
+    "x": 650,
+    "y": 100,
+    "wires": [
+      [
+        "thingsboard-response-handler"
+      ]
+    ]
+  },
+  {
+    "id": "thingsboard-response-handler",
+    "type": "function",
+    "z": "phase2-floor-01-tab",
+    "name": "Handle ThingsBoard Response",
+    "func": "// Handle ThingsBoard response\nif (msg.statusCode === 200 || msg.statusCode === 201) {\n  msg.status = 'success';\n  msg.response = 'Telemetry published to ThingsBoard';\n} else {\n  msg.status = 'error';\n  msg.error = `ThingsBoard error: ${msg.statusCode} - ${msg.payload}`;\n  node.error(`ThingsBoard publishing failed: ${msg.error}`);\n}\nreturn msg;",
+    "outputs": 1,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 900,
+    "y": 100,
+    "wires": [
+      [
+        "debug-thingsboard"
+      ]
+    ]
+  },
+  {
+    "id": "debug-thingsboard",
+    "type": "debug",
+    "z": "phase2-floor-01-tab",
+    "name": "ThingsBoard Debug",
+    "active": true,
+    "tosidebar": true,
+    "console": false,
+    "tostatus": false,
+    "complete": "payload",
+    "targetType": "msg",
+    "statusVal": "",
+    "statusType": "auto",
+    "x": 1100,
+    "y": 100,
+    "wires": []
+  },
+  {
+    "id": "mqtt-commands-sub",
+    "type": "mqtt in",
+    "z": "phase2-floor-01-tab",
+    "name": "MQTT Commands (QoS 2)",
+    "topic": "campus/b01/f01/r00[1-9]/cmd",
+    "qos": "2",
+    "datatype": "json",
+    "broker": "mqtt-broker-config",
+    "nl": false,
+    "rap": false,
+    "inputs": 0,
+    "x": 150,
+    "y": 200,
+    "wires": [
+      [
+        "command-router"
+      ]
+    ]
+  },
+  {
+    "id": "command-router",
+    "type": "switch",
+    "z": "phase2-floor-01-tab",
+    "name": "Route Commands by Protocol",
+    "property": "payload",
+    "propertyType": "msg",
+    "rules": [
+      {
+        "t": "regex",
+        "v": "r00[1-9]$",
+        "vt": "topic"
+      },
+      {
+        "t": "else"
+      }
+    ],
+    "checkall": "true",
+    "repair": false,
+    "outputs": 2,
+    "x": 400,
+    "y": 200,
+    "wires": [
+      [
+        "mqtt-command-handler"
+      ],
+      [
+        "debug-invalid-command"
+      ]
+    ]
+  },
+  {
+    "id": "mqtt-command-handler",
+    "type": "function",
+    "z": "phase2-floor-01-tab",
+    "name": "MQTT Command Processor",
+    "func": "// Process MQTT commands for MQTT nodes\nconst topic_parts = msg.topic.split('/');\nconst room_id = topic_parts[3];\nconst room_num = parseInt(room_id.replace('r', ''));\n\n// Determine if this is an MQTT room (1-10) or CoAP room (11-20)\nconst is_mqtt_room = room_num <= 10;\n\nmsg.command_info = {\n  target_room: room_id,\n  room_number: room_num,\n  is_mqtt_target: is_mqtt_room,\n  protocol: is_mqtt_room ? 'MQTT' : 'CoAP',\n  command: msg.payload,\n  timestamp: Date.now(),\n  qos: 2\n};\n\n// Add command metadata\nmsg.payload.command_id = `cmd_${Date.now()}_${Math.random().toString(36).substr(2, 9)}`;\nmsg.payload.gateway_timestamp = Date.now();\nmsg.payload.gateway = 'floor-01';\n\nreturn msg;",
+    "outputs": 1,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 650,
+    "y": 200,
+    "wires": [
+      [
+        "protocol-translator"
+      ]
+    ]
+  },
+  {
+    "id": "protocol-translator",
+    "type": "switch",
+    "z": "phase2-floor-01-tab",
+    "name": "Protocol Translation",
+    "property": "command_info.is_mqtt_target",
+    "propertyType": "msg",
+    "rules": [
+      {
+        "t": "true"
+      },
+      {
+        "t": "false"
+      }
+    ],
+    "checkall": "true",
+    "repair": false,
+    "outputs": 2,
+    "x": 900,
+    "y": 200,
+    "wires": [
+      [
+        "mqtt-command-forward"
+      ],
+      [
+        "coap-command-translator"
+      ]
+    ]
+  },
+  {
+    "id": "mqtt-command-forward",
+    "type": "mqtt out",
+    "z": "phase2-floor-01-tab",
+    "name": "Forward MQTT Command",
+    "topic": "",
+    "qos": "2",
+    "retain": "false",
+    "broker": "mqtt-broker-config",
+    "x": 1150,
+    "y": 150,
+    "wires": [
+      [
+        "command-ack-handler"
+      ]
+    ]
+  },
+  {
+    "id": "coap-command-translator",
+    "type": "function",
+    "z": "phase2-floor-01-tab",
+    "name": "MQTT to CoAP Translator",
+    "func": "// Translate MQTT command to CoAP PUT request\nconst room_num = msg.command_info.room_number;\nconst coap_port = 5683 + (room_num - 11); // CoAP rooms start at r011\n\nmsg.coap_request = {\n  method: 'PUT',\n  url: `coap://localhost:${coap_port}/actuators`,\n  payload: msg.command_info.command,\n  content_type: 'application/json',\n  confirmable: true, // CON message for reliability\n  observe: false\n};\n\n// Add CoAP-specific metadata\nmsg.coap_request.room_id = msg.command_info.target_room;\nmsg.coap_request.command_id = msg.payload.command_id;\nmsg.coap_request.timestamp = Date.now();\n\nreturn msg;",
+    "outputs": 1,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1150,
+    "y": 250,
+    "wires": [
+      [
+        "coap-request-executor"
+      ]
+    ]
+  },
+  {
+    "id": "coap-request-executor",
+    "type": "coap request",
+    "z": "phase2-floor-01-tab",
+    "name": "Execute CoAP Request",
+    "method": "PUT",
+    "url": "",
+    "payload": "coap_request.payload",
+    "contentType": "application/json",
+    "confirmable": true,
+    "observe": false,
+    "block1": false,
+    "block2": false,
+    "size1": 1024,
+    "size2": 1024,
+    "x": 1400,
+    "y": 250,
+    "wires": [
+      [
+        "coap-response-handler"
+      ]
+    ]
+  },
+  {
+    "id": "coap-response-handler",
+    "type": "function",
+    "z": "phase2-floor-01-tab",
+    "name": "Handle CoAP Response",
+    "func": "// Handle CoAP response and publish acknowledgment\nconst response = msg.payload;\nconst request_info = msg.coap_request;\n\nif (msg.statusCode === 204 || msg.statusCode === 205) {\n  // Success - publish acknowledgment\n  msg.acknowledgment = {\n    command_id: request_info.command_id,\n    room_id: request_info.room_id,\n    status: 'SUCCESS',\n    protocol: 'CoAP',\n    response_code: msg.statusCode,\n    timestamp: Date.now(),\n    gateway: 'floor-01'\n  };\n  \n  // Publish to ThingsBoard for tracking\n  msg.thingsboard = {\n    ts: Date.now(),\n    values: {\n      command_status: 'delivered',\n      command_protocol: 'CoAP',\n      room_id: request_info.room_id\n    }\n  };\n  \n  return msg;\n} else {\n  // Error handling\n  msg.error = {\n    command_id: request_info.command_id,\n    room_id: request_info.room_id,\n    status: 'ERROR',\n    protocol: 'CoAP',\n    error_code: msg.statusCode,\n    error_message: response,\n    timestamp: Date.now()\n  };\n  node.error(`CoAP command failed: ${JSON.stringify(msg.error)}`);\n  return msg;\n}",
+    "outputs": 1,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1650,
+    "y": 250,
+    "wires": [
+      [
+        "coap-ack-publisher"
+      ]
+    ]
+  },
+  {
+    "id": "coap-ack-publisher",
+    "type": "mqtt out",
+    "z": "phase2-floor-01-tab",
+    "name": "Publish CoAP Acknowledgment",
+    "topic": "campus/b01/f01/coap-responses",
+    "qos": "2",
+    "retain": "false",
+    "broker": "mqtt-broker-config",
+    "x": 1900,
+    "y": 250,
+    "wires": []
+  },
+  {
+    "id": "command-ack-handler",
+    "type": "function",
+    "z": "phase2-floor-01-tab",
+    "name": "MQTT Command Ack",
+    "func": "// Handle MQTT command acknowledgment\nconst command_info = msg.command_info;\n\nmsg.acknowledgment = {\n  command_id: msg.payload.command_id,\n  room_id: command_info.target_room,\n  status: 'FORWARDED',\n  protocol: 'MQTT',\n  timestamp: Date.now(),\n  gateway: 'floor-01'\n};\n\nreturn msg;",
+    "outputs": 1,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1400,
+    "y": 150,
+    "wires": [
+      [
+        "debug-command-ack"
+      ]
+    ]
+  },
+  {
+    "id": "debug-command-ack",
+    "type": "debug",
+    "z": "phase2-floor-01-tab",
+    "name": "Command Ack Debug",
+    "active": true,
+    "tosidebar": true,
+    "console": false,
+    "tostatus": false,
+    "complete": "acknowledgment",
+    "targetType": "msg",
+    "statusVal": "",
+    "statusType": "auto",
+    "x": 1650,
+    "y": 150,
+    "wires": []
+  },
+  {
+    "id": "debug-invalid-command",
+    "type": "debug",
+    "z": "phase2-floor-01-tab",
+    "name": "Invalid Command Debug",
+    "active": true,
+    "tosidebar": true,
+    "console": false,
+    "tostatus": false,
+    "complete": "payload",
+    "targetType": "msg",
+    "statusVal": "",
+    "statusType": "auto",
+    "x": 650,
+    "y": 300,
+    "wires": []
+  },
+  {
+    "id": "coap-observation-manager",
+    "type": "function",
+    "z": "phase2-floor-01-tab",
+    "name": "CoAP Observation Manager",
+    "func": "// Manage CoAP observations for all CoAP rooms on this floor\nconst coap_rooms = [\n  { room_id: 'b01-f01-r011', port: 5683 },\n  { room_id: 'b01-f01-r012', port: 5684 },\n  { room_id: 'b01-f01-r013', port: 5685 },\n  { room_id: 'b01-f01-r014', port: 5686 },\n  { room_id: 'b01-f01-r015', port: 5687 },\n  { room_id: 'b01-f01-r016', port: 5688 },\n  { room_id: 'b01-f01-r017', port: 5689 },\n  { room_id: 'b01-f01-r018', port: 5690 },\n  { room_id: 'b01-f01-r019', port: 5691 },\n  { room_id: 'b01-f01-r020', port: 5692 }\n];\n\n// Create observation requests for each room\nconst observations = coap_rooms.map(room => ({\n  room_id: room.room_id,\n  url: `coap://localhost:${room.port}/telemetry`,\n  observe: true,\n  confirmable: true\n}));\n\nmsg.coap_observations = observations;\nreturn msg;",
+    "outputs": 1,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 150,
+    "y": 400,
+    "wires": [
+      [
+        "coap-observation-executor"
+      ]
+    ]
+  },
+  {
+    "id": "coap-observation-executor",
+    "type": "function",
+    "z": "phase2-floor-01-tab",
+    "name": "Execute Observations",
+    "func": "// Execute CoAP observations (RFC 7641)\nconst observations = msg.coap_observations;\nconst results = [];\n\nfor (const obs of observations) {\n  // Create individual observation request\n  results.push({\n    type: 'coap-request',\n    method: 'GET',\n    url: obs.url,\n    observe: true,\n    confirmable: true,\n    room_id: obs.room_id\n  });\n}\n\nmsg.observation_requests = results;\nreturn msg;",
+    "outputs": 10,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 400,
+    "y": 400,
+    "wires": [
+      [
+        "coap-telemetry-parser"
+      ],
+      [
+        "coap-telemetry-parser"
+      ],
+      [
+        "coap-telemetry-parser"
+      ],
+      [
+        "coap-telemetry-parser"
+      ],
+      [
+        "coap-telemetry-parser"
+      ],
+      [
+        "coap-telemetry-parser"
+      ],
+      [
+        "coap-telemetry-parser"
+      ],
+      [
+        "coap-telemetry-parser"
+      ],
+      [
+        "coap-telemetry-parser"
+      ],
+      [
+        "coap-telemetry-parser"
+      ]
+    ]
+  },
+  {
+    "id": "coap-telemetry-parser",
+    "type": "function",
+    "z": "phase2-floor-01-tab",
+    "name": "Parse CoAP Telemetry",
+    "func": "// Parse CoAP telemetry and convert to MQTT format\nconst coap_data = msg.payload;\nconst observation = msg.observation_requests || {};\n\n// Create enriched telemetry\nmsg.enriched = {\n  protocol: 'CoAP',\n  gateway: 'floor-01',\n  floor: '01',\n  room_id: coap_data.coap_node || observation.room_id,\n  timestamp: coap_data.timestamp || Date.now(),\n  temperature: coap_data.temperature,\n  humidity: coap_data.humidity || 0,\n  occupancy: coap_data.occupancy || false,\n  hvac_mode: coap_data.hvac_mode || 'OFF',\n  lighting_level: coap_data.lighting_level || 0,\n  message_type: coap_data.message_type || 'telemetry',\n  notification_count: coap_data.notification_count || 0,\n  change_detected: coap_data.change_detected || false\n};\n\n// Add ThingsBoard compatibility\nmsg.thingsboard = {\n  ts: (coap_data.timestamp || Date.now()) * 1000,\n  values: {\n    temperature: coap_data.temperature,\n    humidity: coap_data.humidity || 0,\n    occupancy: coap_data.occupancy || false,\n    hvac_mode: coap_data.hvac_mode || 'OFF',\n    lighting_level: coap_data.lighting_level || 0,\n    protocol: 'CoAP',\n    notification_count: coap_data.notification_count || 0\n  }\n};\n\nreturn msg;",
+    "outputs": 1,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 650,
+    "y": 400,
+    "wires": [
+      [
+        "coap-to-mqtt-bridge"
+      ]
+    ]
+  },
+  {
+    "id": "coap-to-mqtt-bridge",
+    "type": "mqtt out",
+    "z": "phase2-floor-01-tab",
+    "name": "CoAP to MQTT Bridge",
+    "topic": "campus/b01/f01/coap-telemetry",
+    "qos": "1",
+    "retain": "false",
+    "broker": "mqtt-broker-config",
+    "x": 900,
+    "y": 400,
+    "wires": [
+      [
+        "coap-thingsboard-publisher"
+      ]
+    ]
+  },
+  {
+    "id": "coap-thingsboard-publisher",
+    "type": "http request",
+    "z": "phase2-floor-01-tab",
+    "name": "CoAP to ThingsBoard",
+    "method": "POST",
+    "ret": "obj",
+    "paytoqs": "ignore",
+    "url": "http://thingsboard:9090/api/v1/telemetry",
+    "tls": "",
+    "persist": false,
+    "proxy": "",
+    "authType": "bearer",
+    "senderr": false,
+    "x": 1150,
+    "y": 400,
+    "wires": [
+      [
+        "debug-coap-thingsboard"
+      ]
+    ]
+  },
+  {
+    "id": "debug-coap-thingsboard",
+    "type": "debug",
+    "z": "phase2-floor-01-tab",
+    "name": "CoAP ThingsBoard Debug",
+    "active": true,
+    "tosidebar": true,
+    "console": false,
+    "tostatus": false,
+    "complete": "payload",
+    "targetType": "msg",
+    "statusVal": "",
+    "statusType": "auto",
+    "x": 1400,
+    "y": 400,
+    "wires": []
+  },
+  {
+    "id": "edge-aggregator",
+    "type": "function",
+    "z": "phase2-floor-01-tab",
+    "name": "Edge Intelligence (60s)",
+    "func": "// Advanced edge intelligence with data thinning and offline autonomy\nconst context = this || {};\n\nif (!context.floorState) {\n  context.floorState = {\n    temperatures: [],\n    humidity: [],\n    occupancy: [],\n    hvac_modes: [],\n    lighting_levels: [],\n    lastAggregation: Date.now(),\n    totalSamples: 0,\n    alerts: []\n  };\n}\n\nconst now = Date.now();\nconst state = context.floorState;\nconst telemetry = msg.payload;\n\n// Add current data to buffers\nstate.temperatures.push(telemetry.temperature);\nstate.humidity.push(telemetry.humidity || 0);\nstate.occupancy.push(telemetry.occupancy ? 1 : 0);\nstate.hvac_modes.push(telemetry.hvac_mode || 'OFF');\nstate.lighting_levels.push(telemetry.lighting_level || 0);\nstate.totalSamples++;\n\n// Check for critical alerts (immediate processing)\nif (telemetry.temperature > 30 || telemetry.temperature < 15) {\n  const alert = {\n    type: 'TEMPERATURE_ALERT',\n    room_id: telemetry.client_id,\n    temperature: telemetry.temperature,\n    timestamp: now,\n    severity: telemetry.temperature > 30 ? 'HIGH' : 'LOW'\n  };\n  state.alerts.push(alert);\n  msg.immediate_alert = alert;\n}\n\n// Check for occupancy-based automation (offline autonomy)\nif (!telemetry.occupancy && telemetry.lighting_level > 20) {\n  msg.automation_command = {\n    room_id: telemetry.client_id,\n    command: { lighting_dimmer: 10 },\n    reason: 'occupancy_based_lighting_control',\n    timestamp: now\n  };\n}\n\n// Aggregation every 60 seconds\nif (now - state.lastAggregation >= 60000) {\n  // Calculate statistics\n  const avgTemp = state.temperatures.reduce((a, b) => a + b, 0) / state.temperatures.length;\n  const avgHumidity = state.humidity.reduce((a, b) => a + b, 0) / state.humidity.length;\n  const avgOccupancy = state.occupancy.reduce((a, b) => a + b, 0) / state.occupancy.length;\n  const avgLighting = state.lighting_levels.reduce((a, b) => a + b, 0) / state.lighting_levels.length;\n  \n  // Find most common HVAC mode\n  const hvacCounts = {};\n  state.hvac_modes.forEach(mode => {\n    hvacCounts[mode] = (hvacCounts[mode] || 0) + 1;\n  });\n  const dominantHvacMode = Object.keys(hvacCounts).reduce((a, b) => \n    hvacCounts[a] > hvacCounts[b] ? a : b\n  );\n  \n  // Create aggregated message\n  msg.aggregated = {\n    floor: '01',\n    gateway: 'floor-01',\n    timestamp: now,\n    aggregation_period: 60,\n    sample_count: state.totalSamples,\n    avg_temperature: Math.round(avgTemp * 10) / 10,\n    avg_humidity: Math.round(avgHumidity * 10) / 10,\n    avg_occupancy: Math.round(avgOccupancy * 100),\n    avg_lighting_level: Math.round(avgLighting),\n    dominant_hvac_mode: dominantHvacMode,\n    alerts_count: state.alerts.length,\n    alerts: state.alerts.slice(-5), // Last 5 alerts\n    uptime: Math.round((now - state.startTime) / 1000) // Gateway uptime\n  };\n  \n  // Create ThingsBoard aggregated payload\n  msg.thingsboard = {\n    ts: now * 1000,\n    values: {\n      avg_temperature: msg.aggregated.avg_temperature,\n      avg_humidity: msg.aggregated.avg_humidity,\n      avg_occupancy: msg.aggregated.avg_occupancy,\n      avg_lighting_level: msg.aggregated.avg_lighting_level,\n      alerts_count: msg.aggregated.alerts_count,\n      sample_count: msg.aggregated.sample_count\n    }\n  };\n  \n  // Reset buffers\n  state.temperatures = [];\n  state.humidity = [];\n  state.occupancy = [];\n  state.hvac_modes = [];\n  state.lighting_levels = [];\n  state.totalSamples = 0;\n  state.lastAggregation = now;\n  \n  return msg;\n}\n\n// Don't send message if not aggregation time\nreturn null;",
+    "outputs": 1,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 400,
+    "y": 550,
+    "wires": [
+      [
+        "aggregated-publisher"
+      ]
+    ]
+  },
+  {
+    "id": "aggregated-publisher",
+    "type": "mqtt out",
+    "z": "phase2-floor-01-tab",
+    "name": "Publish Aggregated Data",
+    "topic": "campus/b01/f01/aggregated",
+    "qos": "1",
+    "retain": "false",
+    "broker": "mqtt-broker-config",
+    "x": 650,
+    "y": 550,
+    "wires": [
+      [
+        "aggregated-thingsboard"
+      ]
+    ]
+  },
+  {
+    "id": "aggregated-thingsboard",
+    "type": "http request",
+    "z": "phase2-floor-01-tab",
+    "name": "Aggregated to ThingsBoard",
+    "method": "POST",
+    "ret": "obj",
+    "paytoqs": "ignore",
+    "url": "http://thingsboard:9090/api/v1/telemetry",
+    "tls": "",
+    "persist": false,
+    "proxy": "",
+    "authType": "bearer",
+    "senderr": false,
+    "x": 900,
+    "y": 550,
+    "wires": [
+      [
+        "debug-aggregated"
+      ]
+    ]
+  },
+  {
+    "id": "debug-aggregated",
+    "type": "debug",
+    "z": "phase2-floor-01-tab",
+    "name": "Aggregated Debug",
+    "active": true,
+    "tosidebar": true,
+    "console": false,
+    "tostatus": false,
+    "complete": "aggregated",
+    "targetType": "msg",
+    "statusVal": "",
+    "statusType": "auto",
+    "x": 1150,
+    "y": 550,
+    "wires": []
+  },
+  {
+    "id": "automation-command-executor",
+    "type": "mqtt out",
+    "z": "phase2-floor-01-tab",
+    "name": "Execute Automation",
+    "topic": "",
+    "qos": "2",
+    "retain": "false",
+    "broker": "mqtt-broker-config",
+    "x": 650,
+    "y": 650,
+    "wires": [
+      [
+        "debug-automation"
+      ]
+    ]
+  },
+  {
+    "id": "debug-automation",
+    "type": "debug",
+    "z": "phase2-floor-01-tab",
+    "name": "Automation Debug",
+    "active": true,
+    "tosidebar": true,
+    "console": false,
+    "tostatus": false,
+    "complete": "automation_command",
+    "targetType": "msg",
+    "statusVal": "",
+    "statusType": "auto",
+    "x": 900,
+    "y": 650,
+    "wires": []
+  },
+  {
+    "id": "immediate-alert-publisher",
+    "type": "mqtt out",
+    "z": "phase2-floor-01-tab",
+    "name": "Publish Immediate Alert",
+    "topic": "campus/b01/f01/alerts",
+    "qos": "2",
+    "retain": "false",
+    "broker": "mqtt-broker-config",
+    "x": 400,
+    "y": 750,
+    "wires": [
+      [
+        "debug-alerts"
+      ]
+    ]
+  },
+  {
+    "id": "debug-alerts",
+    "type": "debug",
+    "z": "phase2-floor-01-tab",
+    "name": "Alerts Debug",
+    "active": true,
+    "tosidebar": true,
+    "console": false,
+    "tostatus": false,
+    "complete": "immediate_alert",
+    "targetType": "msg",
+    "statusVal": "",
+    "statusType": "auto",
+    "x": 650,
+    "y": 750,
+    "wires": []
+  }
+]

@@ -127,22 +127,73 @@ class Room:
         }
 
     def process_command(self, command):
-        """Process incoming actuator commands"""
+        """Process incoming actuator commands - Enhanced for Phase 2"""
         try:
+            response = {"status": "success", "room_id": self.room_id, "timestamp": int(time.time())}
+            
+            # HVAC Control
             if "hvac_mode" in command:
+                old_mode = self.hvac_mode
                 self.hvac_mode = command["hvac_mode"]
-                logging.info(f"{self.room_id}: HVAC set to {self.hvac_mode}")
+                response["hvac_mode"] = self.hvac_mode
+                logging.info(f"{self.room_id}: HVAC changed from {old_mode} to {self.hvac_mode}")
                 
+            # Lighting Control
             if "lighting_dimmer" in command:
+                old_dimmer = self.lighting_dimmer
                 self.lighting_dimmer = max(0, min(100, command["lighting_dimmer"]))
-                logging.info(f"{self.room_id}: Lighting set to {self.lighting_dimmer}%")
+                response["lighting_dimmer"] = self.lighting_dimmer
+                logging.info(f"{self.room_id}: Lighting changed from {old_dimmer}% to {self.lighting_dimmer}%")
                 
+            # Target Temperature Control
             if "target_temp" in command:
+                old_target = self.target_temp
                 self.target_temp = max(15, min(50, command["target_temp"]))
-                logging.info(f"{self.room_id}: Target temp set to {self.target_temp}°C")
+                response["target_temp"] = self.target_temp
+                logging.info(f"{self.room_id}: Target temp changed from {old_target}°C to {self.target_temp}°C")
                 
-            return {"status": "success", "room_id": self.room_id}
+            # Occupancy Control (for testing)
+            if "occupancy" in command:
+                old_occupancy = self.occupancy
+                self.occupancy = bool(command["occupancy"])
+                response["occupancy"] = self.occupancy
+                logging.info(f"{self.room_id}: Occupancy changed from {old_occupancy} to {self.occupancy}")
+                
+            # Multi-actuator command support
+            if "hvac" in command:
+                hvac_cmd = command["hvac"].upper()
+                if hvac_cmd == "ON":
+                    self.hvac_mode = "ON"
+                elif hvac_cmd == "OFF":
+                    self.hvac_mode = "OFF"
+                elif hvac_cmd == "ECO":
+                    self.hvac_mode = "ECO"
+                response["hvac_mode"] = self.hvac_mode
+                
+            return response
             
         except Exception as e:
             logging.error(f"Error processing command for {self.room_id}: {e}")
-            return {"status": "error", "room_id": self.room_id, "message": str(e)}
+            return {"status": "error", "room_id": self.room_id, "message": str(e), "timestamp": int(time.time())}
+    
+    def get_actuator_status(self):
+        """Get current actuator states - Virtual Actuator Interface"""
+        return {
+            "room_id": self.room_id,
+            "timestamp": int(time.time()),
+            "actuators": {
+                "hvac": {
+                    "mode": self.hvac_mode,
+                    "target_temp": self.target_temp,
+                    "status": "active" if self.hvac_mode != "OFF" else "inactive"
+                },
+                "lighting": {
+                    "dimmer_level": self.lighting_dimmer,
+                    "status": "on" if self.lighting_dimmer > 0 else "off"
+                },
+                "occupancy": {
+                    "detected": self.occupancy,
+                    "last_update": self.last_update
+                }
+            }
+        }

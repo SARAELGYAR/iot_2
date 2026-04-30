@@ -1,0 +1,56 @@
+{
+  "security_framework": "Phase 2 Enterprise IoT Security",
+  "components": {
+    "certificate_authority": {
+      "file": "security/certificates/iot-campus-ca.crt",
+      "key": "security/keys/iot-campus-ca.key",
+      "algorithm": "RSA-4096",
+      "hash": "SHA512",
+      "validity": "10 years"
+    },
+    "hivemq_broker": {
+      "certificate": "security/hivemq/hivemq-server.crt",
+      "key": "security/hivemq/hivemq-server.key",
+      "keystore": "security/hivemq/hivemq.jks",
+      "tls_port": 8883,
+      "client_auth": "required"
+    },
+    "mqtt_clients": {
+      "total_certificates": 200,
+      "certificate_dir": "security/certificates/clients/",
+      "key_dir": "security/keys/clients/",
+      "algorithm": "RSA-2048",
+      "hash": "SHA256",
+      "validity": "1 year"
+    },
+    "coap_dtls": {
+      "psk_file": "security/coap/coap-psk-credentials.json",
+      "certificate_dir": "security/coap/certificates/",
+      "key_dir": "security/coap/keys/",
+      "supported_algorithms": [
+        "PSK-AES128-CBC-SHA256",
+        "ECDHE-RSA-AES256-GCM-SHA384"
+      ]
+    },
+    "access_control": {
+      "hivemq_acls": "security/hivemq/hivemq-acls.json",
+      "floor_isolation": "enabled",
+      "gateway_permissions": "restricted",
+      "thingsboard_integration": "separated"
+    },
+    "thingsboard_integration": {
+      "credentials_file": "security/thingsboard-credentials.json",
+      "authentication": "token-based",
+      "encryption": "TLS 1.3"
+    }
+  },
+  "security_features": {
+    "mutual_tls": "enabled for MQTT",
+    "dtls": "enabled for CoAP",
+    "certificate_revocation": "planned",
+    "key_rotation": "annual",
+    "access_control": "floor-level isolation",
+    "message_encryption": "end-to-end",
+    "integrity_protection": "digital signatures"
+  }
+}

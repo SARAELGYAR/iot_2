@@ -1,0 +1,3378 @@
+[
+  {
+    "id": "e6f2c6bf-2ed3-4739-b310-054773fd5b4e",
+    "name": "IoT Campus",
+    "type": "campus",
+    "label": "IoT Campus Building B01",
+    "additional_info": {
+      "location": "San Francisco, CA",
+      "total_floors": 10,
+      "total_rooms": 200,
+      "building_code": "b01",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "fd9d4cab-626f-46a1-b266-16868cf926ec",
+    "name": "Building B01",
+    "type": "building",
+    "label": "Building B01",
+    "additional_info": {
+      "building_code": "b01",
+      "total_floors": 10,
+      "total_rooms": 200,
+      "parent_id": "e6f2c6bf-2ed3-4739-b310-054773fd5b4e",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "3b35f4e1-14e5-44e5-8f9d-b200bc21a133",
+    "name": "Floor 01",
+    "type": "floor",
+    "label": "Floor 01",
+    "additional_info": {
+      "floor_number": "01",
+      "total_rooms": 20,
+      "mqtt_rooms": 10,
+      "coap_rooms": 10,
+      "parent_id": "fd9d4cab-626f-46a1-b266-16868cf926ec",
+      "gateway": "floor-01",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "b462465d-78b4-415e-8c61-811c3120da2b",
+    "name": "Floor 02",
+    "type": "floor",
+    "label": "Floor 02",
+    "additional_info": {
+      "floor_number": "02",
+      "total_rooms": 20,
+      "mqtt_rooms": 10,
+      "coap_rooms": 10,
+      "parent_id": "fd9d4cab-626f-46a1-b266-16868cf926ec",
+      "gateway": "floor-02",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "9ef7988d-ce5c-432d-ac38-f39259d020d2",
+    "name": "Floor 03",
+    "type": "floor",
+    "label": "Floor 03",
+    "additional_info": {
+      "floor_number": "03",
+      "total_rooms": 20,
+      "mqtt_rooms": 10,
+      "coap_rooms": 10,
+      "parent_id": "fd9d4cab-626f-46a1-b266-16868cf926ec",
+      "gateway": "floor-03",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "6aaeefc7-12aa-4e0b-a0c6-dbfe1275040f",
+    "name": "Floor 04",
+    "type": "floor",
+    "label": "Floor 04",
+    "additional_info": {
+      "floor_number": "04",
+      "total_rooms": 20,
+      "mqtt_rooms": 10,
+      "coap_rooms": 10,
+      "parent_id": "fd9d4cab-626f-46a1-b266-16868cf926ec",
+      "gateway": "floor-04",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "bc303ab7-833d-4c14-ab87-681703a0ba17",
+    "name": "Floor 05",
+    "type": "floor",
+    "label": "Floor 05",
+    "additional_info": {
+      "floor_number": "05",
+      "total_rooms": 20,
+      "mqtt_rooms": 10,
+      "coap_rooms": 10,
+      "parent_id": "fd9d4cab-626f-46a1-b266-16868cf926ec",
+      "gateway": "floor-05",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "5df42c4c-3570-4d39-a7ae-4cddb13b4e74",
+    "name": "Floor 06",
+    "type": "floor",
+    "label": "Floor 06",
+    "additional_info": {
+      "floor_number": "06",
+      "total_rooms": 20,
+      "mqtt_rooms": 10,
+      "coap_rooms": 10,
+      "parent_id": "fd9d4cab-626f-46a1-b266-16868cf926ec",
+      "gateway": "floor-06",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "3e8e2759-b29f-4088-9858-ce20e28202a8",
+    "name": "Floor 07",
+    "type": "floor",
+    "label": "Floor 07",
+    "additional_info": {
+      "floor_number": "07",
+      "total_rooms": 20,
+      "mqtt_rooms": 10,
+      "coap_rooms": 10,
+      "parent_id": "fd9d4cab-626f-46a1-b266-16868cf926ec",
+      "gateway": "floor-07",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "6ff16271-b8de-4947-a04b-802e45152ab7",
+    "name": "Floor 08",
+    "type": "floor",
+    "label": "Floor 08",
+    "additional_info": {
+      "floor_number": "08",
+      "total_rooms": 20,
+      "mqtt_rooms": 10,
+      "coap_rooms": 10,
+      "parent_id": "fd9d4cab-626f-46a1-b266-16868cf926ec",
+      "gateway": "floor-08",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "912f8dc9-572a-45cd-9dbc-ef4c6724cb8d",
+    "name": "Floor 09",
+    "type": "floor",
+    "label": "Floor 09",
+    "additional_info": {
+      "floor_number": "09",
+      "total_rooms": 20,
+      "mqtt_rooms": 10,
+      "coap_rooms": 10,
+      "parent_id": "fd9d4cab-626f-46a1-b266-16868cf926ec",
+      "gateway": "floor-09",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "c6d26f44-a6f3-405a-b214-ff44cdd00946",
+    "name": "Floor 10",
+    "type": "floor",
+    "label": "Floor 10",
+    "additional_info": {
+      "floor_number": "10",
+      "total_rooms": 20,
+      "mqtt_rooms": 10,
+      "coap_rooms": 10,
+      "parent_id": "fd9d4cab-626f-46a1-b266-16868cf926ec",
+      "gateway": "floor-10",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "fe717eed-5c4e-4df8-a44d-41b375619c89",
+    "name": "Room b01-f01-r001",
+    "type": "room",
+    "label": "Room b01-f01-r001",
+    "additional_info": {
+      "room_id": "b01-f01-r001",
+      "room_number": 1,
+      "floor": "01",
+      "protocol": "MQTT",
+      "parent_id": "3b35f4e1-14e5-44e5-8f9d-b200bc21a133",
+      "building": "b01",
+      "gateway": "floor-01",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "ef124f5e-fdd5-4b80-874b-af5c8cabb000",
+    "name": "Room b01-f01-r002",
+    "type": "room",
+    "label": "Room b01-f01-r002",
+    "additional_info": {
+      "room_id": "b01-f01-r002",
+      "room_number": 2,
+      "floor": "01",
+      "protocol": "MQTT",
+      "parent_id": "3b35f4e1-14e5-44e5-8f9d-b200bc21a133",
+      "building": "b01",
+      "gateway": "floor-01",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "de047bac-8359-431a-b266-62a4665b5359",
+    "name": "Room b01-f01-r003",
+    "type": "room",
+    "label": "Room b01-f01-r003",
+    "additional_info": {
+      "room_id": "b01-f01-r003",
+      "room_number": 3,
+      "floor": "01",
+      "protocol": "MQTT",
+      "parent_id": "3b35f4e1-14e5-44e5-8f9d-b200bc21a133",
+      "building": "b01",
+      "gateway": "floor-01",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "8d2912b9-d7a8-44c7-8f21-4a66dcbb5574",
+    "name": "Room b01-f01-r004",
+    "type": "room",
+    "label": "Room b01-f01-r004",
+    "additional_info": {
+      "room_id": "b01-f01-r004",
+      "room_number": 4,
+      "floor": "01",
+      "protocol": "MQTT",
+      "parent_id": "3b35f4e1-14e5-44e5-8f9d-b200bc21a133",
+      "building": "b01",
+      "gateway": "floor-01",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "61ee51e4-eb36-46db-a87a-791eb69308d2",
+    "name": "Room b01-f01-r005",
+    "type": "room",
+    "label": "Room b01-f01-r005",
+    "additional_info": {
+      "room_id": "b01-f01-r005",
+      "room_number": 5,
+      "floor": "01",
+      "protocol": "MQTT",
+      "parent_id": "3b35f4e1-14e5-44e5-8f9d-b200bc21a133",
+      "building": "b01",
+      "gateway": "floor-01",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "d57319f7-2745-4c3a-9ad7-eebc2c21277e",
+    "name": "Room b01-f01-r006",
+    "type": "room",
+    "label": "Room b01-f01-r006",
+    "additional_info": {
+      "room_id": "b01-f01-r006",
+      "room_number": 6,
+      "floor": "01",
+      "protocol": "MQTT",
+      "parent_id": "3b35f4e1-14e5-44e5-8f9d-b200bc21a133",
+      "building": "b01",
+      "gateway": "floor-01",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "660155ce-6309-46c9-a1ac-5708f46f0845",
+    "name": "Room b01-f01-r007",
+    "type": "room",
+    "label": "Room b01-f01-r007",
+    "additional_info": {
+      "room_id": "b01-f01-r007",
+      "room_number": 7,
+      "floor": "01",
+      "protocol": "MQTT",
+      "parent_id": "3b35f4e1-14e5-44e5-8f9d-b200bc21a133",
+      "building": "b01",
+      "gateway": "floor-01",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "fb3ddc13-e8ed-4776-94ca-d217a17469a2",
+    "name": "Room b01-f01-r008",
+    "type": "room",
+    "label": "Room b01-f01-r008",
+    "additional_info": {
+      "room_id": "b01-f01-r008",
+      "room_number": 8,
+      "floor": "01",
+      "protocol": "MQTT",
+      "parent_id": "3b35f4e1-14e5-44e5-8f9d-b200bc21a133",
+      "building": "b01",
+      "gateway": "floor-01",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "8db8fd21-4b0e-4848-b2d8-a419c74c7ff4",
+    "name": "Room b01-f01-r009",
+    "type": "room",
+    "label": "Room b01-f01-r009",
+    "additional_info": {
+      "room_id": "b01-f01-r009",
+      "room_number": 9,
+      "floor": "01",
+      "protocol": "MQTT",
+      "parent_id": "3b35f4e1-14e5-44e5-8f9d-b200bc21a133",
+      "building": "b01",
+      "gateway": "floor-01",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "0ce10506-0f55-40ba-853a-751cc4a0d6c3",
+    "name": "Room b01-f01-r010",
+    "type": "room",
+    "label": "Room b01-f01-r010",
+    "additional_info": {
+      "room_id": "b01-f01-r010",
+      "room_number": 10,
+      "floor": "01",
+      "protocol": "MQTT",
+      "parent_id": "3b35f4e1-14e5-44e5-8f9d-b200bc21a133",
+      "building": "b01",
+      "gateway": "floor-01",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "df2b084c-5009-4b49-9f18-88e6aa620596",
+    "name": "Room b01-f01-r011",
+    "type": "room",
+    "label": "Room b01-f01-r011",
+    "additional_info": {
+      "room_id": "b01-f01-r011",
+      "room_number": 11,
+      "floor": "01",
+      "protocol": "CoAP",
+      "parent_id": "3b35f4e1-14e5-44e5-8f9d-b200bc21a133",
+      "building": "b01",
+      "gateway": "floor-01",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "330c74df-30ea-48ed-bfd3-fcf4f278395f",
+    "name": "Room b01-f01-r012",
+    "type": "room",
+    "label": "Room b01-f01-r012",
+    "additional_info": {
+      "room_id": "b01-f01-r012",
+      "room_number": 12,
+      "floor": "01",
+      "protocol": "CoAP",
+      "parent_id": "3b35f4e1-14e5-44e5-8f9d-b200bc21a133",
+      "building": "b01",
+      "gateway": "floor-01",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "f4a885b0-0e0b-47c3-9946-01faa9182aca",
+    "name": "Room b01-f01-r013",
+    "type": "room",
+    "label": "Room b01-f01-r013",
+    "additional_info": {
+      "room_id": "b01-f01-r013",
+      "room_number": 13,
+      "floor": "01",
+      "protocol": "CoAP",
+      "parent_id": "3b35f4e1-14e5-44e5-8f9d-b200bc21a133",
+      "building": "b01",
+      "gateway": "floor-01",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "92ab8b9b-a38a-43dc-8b42-ca8bb34572d1",
+    "name": "Room b01-f01-r014",
+    "type": "room",
+    "label": "Room b01-f01-r014",
+    "additional_info": {
+      "room_id": "b01-f01-r014",
+      "room_number": 14,
+      "floor": "01",
+      "protocol": "CoAP",
+      "parent_id": "3b35f4e1-14e5-44e5-8f9d-b200bc21a133",
+      "building": "b01",
+      "gateway": "floor-01",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "139fae82-35e5-4143-8a67-e021fb3662bc",
+    "name": "Room b01-f01-r015",
+    "type": "room",
+    "label": "Room b01-f01-r015",
+    "additional_info": {
+      "room_id": "b01-f01-r015",
+      "room_number": 15,
+      "floor": "01",
+      "protocol": "CoAP",
+      "parent_id": "3b35f4e1-14e5-44e5-8f9d-b200bc21a133",
+      "building": "b01",
+      "gateway": "floor-01",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "e1f4f5b4-14b3-467c-8e9f-8fffd7bfd653",
+    "name": "Room b01-f01-r016",
+    "type": "room",
+    "label": "Room b01-f01-r016",
+    "additional_info": {
+      "room_id": "b01-f01-r016",
+      "room_number": 16,
+      "floor": "01",
+      "protocol": "CoAP",
+      "parent_id": "3b35f4e1-14e5-44e5-8f9d-b200bc21a133",
+      "building": "b01",
+      "gateway": "floor-01",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "dade7046-3830-4c09-80da-ee3e625cba9b",
+    "name": "Room b01-f01-r017",
+    "type": "room",
+    "label": "Room b01-f01-r017",
+    "additional_info": {
+      "room_id": "b01-f01-r017",
+      "room_number": 17,
+      "floor": "01",
+      "protocol": "CoAP",
+      "parent_id": "3b35f4e1-14e5-44e5-8f9d-b200bc21a133",
+      "building": "b01",
+      "gateway": "floor-01",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "136f26ee-a9a0-4ef4-b56e-5c230b8394fe",
+    "name": "Room b01-f01-r018",
+    "type": "room",
+    "label": "Room b01-f01-r018",
+    "additional_info": {
+      "room_id": "b01-f01-r018",
+      "room_number": 18,
+      "floor": "01",
+      "protocol": "CoAP",
+      "parent_id": "3b35f4e1-14e5-44e5-8f9d-b200bc21a133",
+      "building": "b01",
+      "gateway": "floor-01",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "628a62e8-ac7b-43df-9a37-a6af5cc04dea",
+    "name": "Room b01-f01-r019",
+    "type": "room",
+    "label": "Room b01-f01-r019",
+    "additional_info": {
+      "room_id": "b01-f01-r019",
+      "room_number": 19,
+      "floor": "01",
+      "protocol": "CoAP",
+      "parent_id": "3b35f4e1-14e5-44e5-8f9d-b200bc21a133",
+      "building": "b01",
+      "gateway": "floor-01",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "2ba81420-0845-4ab3-9817-db11d21c9497",
+    "name": "Room b01-f01-r020",
+    "type": "room",
+    "label": "Room b01-f01-r020",
+    "additional_info": {
+      "room_id": "b01-f01-r020",
+      "room_number": 20,
+      "floor": "01",
+      "protocol": "CoAP",
+      "parent_id": "3b35f4e1-14e5-44e5-8f9d-b200bc21a133",
+      "building": "b01",
+      "gateway": "floor-01",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "51241ba5-c8c7-430d-9e6e-4835ac159179",
+    "name": "Room b01-f02-r001",
+    "type": "room",
+    "label": "Room b01-f02-r001",
+    "additional_info": {
+      "room_id": "b01-f02-r001",
+      "room_number": 1,
+      "floor": "02",
+      "protocol": "MQTT",
+      "parent_id": "b462465d-78b4-415e-8c61-811c3120da2b",
+      "building": "b01",
+      "gateway": "floor-02",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "3fead07a-0785-4960-9ea2-69f96a4a0ced",
+    "name": "Room b01-f02-r002",
+    "type": "room",
+    "label": "Room b01-f02-r002",
+    "additional_info": {
+      "room_id": "b01-f02-r002",
+      "room_number": 2,
+      "floor": "02",
+      "protocol": "MQTT",
+      "parent_id": "b462465d-78b4-415e-8c61-811c3120da2b",
+      "building": "b01",
+      "gateway": "floor-02",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "848b9905-49b4-4615-ace0-bfc721c50a7d",
+    "name": "Room b01-f02-r003",
+    "type": "room",
+    "label": "Room b01-f02-r003",
+    "additional_info": {
+      "room_id": "b01-f02-r003",
+      "room_number": 3,
+      "floor": "02",
+      "protocol": "MQTT",
+      "parent_id": "b462465d-78b4-415e-8c61-811c3120da2b",
+      "building": "b01",
+      "gateway": "floor-02",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "b1982cae-5e44-448c-a2b0-9baf403c3a24",
+    "name": "Room b01-f02-r004",
+    "type": "room",
+    "label": "Room b01-f02-r004",
+    "additional_info": {
+      "room_id": "b01-f02-r004",
+      "room_number": 4,
+      "floor": "02",
+      "protocol": "MQTT",
+      "parent_id": "b462465d-78b4-415e-8c61-811c3120da2b",
+      "building": "b01",
+      "gateway": "floor-02",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "d125b94b-e482-418c-85fd-3e73c3eea6a1",
+    "name": "Room b01-f02-r005",
+    "type": "room",
+    "label": "Room b01-f02-r005",
+    "additional_info": {
+      "room_id": "b01-f02-r005",
+      "room_number": 5,
+      "floor": "02",
+      "protocol": "MQTT",
+      "parent_id": "b462465d-78b4-415e-8c61-811c3120da2b",
+      "building": "b01",
+      "gateway": "floor-02",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "1769d5a4-9fee-438c-9110-048f03825ffe",
+    "name": "Room b01-f02-r006",
+    "type": "room",
+    "label": "Room b01-f02-r006",
+    "additional_info": {
+      "room_id": "b01-f02-r006",
+      "room_number": 6,
+      "floor": "02",
+      "protocol": "MQTT",
+      "parent_id": "b462465d-78b4-415e-8c61-811c3120da2b",
+      "building": "b01",
+      "gateway": "floor-02",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "a55554bb-00bc-42a7-9458-cac495265c9b",
+    "name": "Room b01-f02-r007",
+    "type": "room",
+    "label": "Room b01-f02-r007",
+    "additional_info": {
+      "room_id": "b01-f02-r007",
+      "room_number": 7,
+      "floor": "02",
+      "protocol": "MQTT",
+      "parent_id": "b462465d-78b4-415e-8c61-811c3120da2b",
+      "building": "b01",
+      "gateway": "floor-02",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "da8d0654-69dd-47fb-80b9-cda8627739a4",
+    "name": "Room b01-f02-r008",
+    "type": "room",
+    "label": "Room b01-f02-r008",
+    "additional_info": {
+      "room_id": "b01-f02-r008",
+      "room_number": 8,
+      "floor": "02",
+      "protocol": "MQTT",
+      "parent_id": "b462465d-78b4-415e-8c61-811c3120da2b",
+      "building": "b01",
+      "gateway": "floor-02",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "6039ab7e-da53-4bbd-a1e3-5527f289f69d",
+    "name": "Room b01-f02-r009",
+    "type": "room",
+    "label": "Room b01-f02-r009",
+    "additional_info": {
+      "room_id": "b01-f02-r009",
+      "room_number": 9,
+      "floor": "02",
+      "protocol": "MQTT",
+      "parent_id": "b462465d-78b4-415e-8c61-811c3120da2b",
+      "building": "b01",
+      "gateway": "floor-02",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "f30b4ae2-82c2-4ec0-8edc-def4d8553bd9",
+    "name": "Room b01-f02-r010",
+    "type": "room",
+    "label": "Room b01-f02-r010",
+    "additional_info": {
+      "room_id": "b01-f02-r010",
+      "room_number": 10,
+      "floor": "02",
+      "protocol": "MQTT",
+      "parent_id": "b462465d-78b4-415e-8c61-811c3120da2b",
+      "building": "b01",
+      "gateway": "floor-02",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "97d8b1d7-2ef0-4ccc-8a71-c236d5a58424",
+    "name": "Room b01-f02-r011",
+    "type": "room",
+    "label": "Room b01-f02-r011",
+    "additional_info": {
+      "room_id": "b01-f02-r011",
+      "room_number": 11,
+      "floor": "02",
+      "protocol": "CoAP",
+      "parent_id": "b462465d-78b4-415e-8c61-811c3120da2b",
+      "building": "b01",
+      "gateway": "floor-02",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "dab19316-7a96-4b5b-98e1-a247e883e817",
+    "name": "Room b01-f02-r012",
+    "type": "room",
+    "label": "Room b01-f02-r012",
+    "additional_info": {
+      "room_id": "b01-f02-r012",
+      "room_number": 12,
+      "floor": "02",
+      "protocol": "CoAP",
+      "parent_id": "b462465d-78b4-415e-8c61-811c3120da2b",
+      "building": "b01",
+      "gateway": "floor-02",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "fd5eaa64-6166-4e72-b104-a69287013afd",
+    "name": "Room b01-f02-r013",
+    "type": "room",
+    "label": "Room b01-f02-r013",
+    "additional_info": {
+      "room_id": "b01-f02-r013",
+      "room_number": 13,
+      "floor": "02",
+      "protocol": "CoAP",
+      "parent_id": "b462465d-78b4-415e-8c61-811c3120da2b",
+      "building": "b01",
+      "gateway": "floor-02",
+      "created_timestamp": 1777532533176
+    }
+  },
+  {
+    "id": "de1cf11e-81ec-44e8-84cc-b106b438f11a",
+    "name": "Room b01-f02-r014",
+    "type": "room",
+    "label": "Room b01-f02-r014",
+    "additional_info": {
+      "room_id": "b01-f02-r014",
+      "room_number": 14,
+      "floor": "02",
+      "protocol": "CoAP",
+      "parent_id": "b462465d-78b4-415e-8c61-811c3120da2b",
+      "building": "b01",
+      "gateway": "floor-02",
+      "created_timestamp": 1777532533180
+    }
+  },
+  {
+    "id": "ffb430c7-2fb1-4a0e-af39-ca740757085b",
+    "name": "Room b01-f02-r015",
+    "type": "room",
+    "label": "Room b01-f02-r015",
+    "additional_info": {
+      "room_id": "b01-f02-r015",
+      "room_number": 15,
+      "floor": "02",
+      "protocol": "CoAP",
+      "parent_id": "b462465d-78b4-415e-8c61-811c3120da2b",
+      "building": "b01",
+      "gateway": "floor-02",
+      "created_timestamp": 1777532533180
+    }
+  },
+  {
+    "id": "0a71ad5c-d6ed-44bb-8d33-c2423b602883",
+    "name": "Room b01-f02-r016",
+    "type": "room",
+    "label": "Room b01-f02-r016",
+    "additional_info": {
+      "room_id": "b01-f02-r016",
+      "room_number": 16,
+      "floor": "02",
+      "protocol": "CoAP",
+      "parent_id": "b462465d-78b4-415e-8c61-811c3120da2b",
+      "building": "b01",
+      "gateway": "floor-02",
+      "created_timestamp": 1777532533180
+    }
+  },
+  {
+    "id": "49ba22af-3646-416c-a41f-0d825a09cc9e",
+    "name": "Room b01-f02-r017",
+    "type": "room",
+    "label": "Room b01-f02-r017",
+    "additional_info": {
+      "room_id": "b01-f02-r017",
+      "room_number": 17,
+      "floor": "02",
+      "protocol": "CoAP",
+      "parent_id": "b462465d-78b4-415e-8c61-811c3120da2b",
+      "building": "b01",
+      "gateway": "floor-02",
+      "created_timestamp": 1777532533180
+    }
+  },
+  {
+    "id": "aec7546e-63f7-4287-a4d1-9408c9d273b4",
+    "name": "Room b01-f02-r018",
+    "type": "room",
+    "label": "Room b01-f02-r018",
+    "additional_info": {
+      "room_id": "b01-f02-r018",
+      "room_number": 18,
+      "floor": "02",
+      "protocol": "CoAP",
+      "parent_id": "b462465d-78b4-415e-8c61-811c3120da2b",
+      "building": "b01",
+      "gateway": "floor-02",
+      "created_timestamp": 1777532533180
+    }
+  },
+  {
+    "id": "09aebe3c-73d1-408e-9d79-ed16ee232e0f",
+    "name": "Room b01-f02-r019",
+    "type": "room",
+    "label": "Room b01-f02-r019",
+    "additional_info": {
+      "room_id": "b01-f02-r019",
+      "room_number": 19,
+      "floor": "02",
+      "protocol": "CoAP",
+      "parent_id": "b462465d-78b4-415e-8c61-811c3120da2b",
+      "building": "b01",
+      "gateway": "floor-02",
+      "created_timestamp": 1777532533180
+    }
+  },
+  {
+    "id": "e6dace93-dfcf-4f69-916f-a02f08aa8245",
+    "name": "Room b01-f02-r020",
+    "type": "room",
+    "label": "Room b01-f02-r020",
+    "additional_info": {
+      "room_id": "b01-f02-r020",
+      "room_number": 20,
+      "floor": "02",
+      "protocol": "CoAP",
+      "parent_id": "b462465d-78b4-415e-8c61-811c3120da2b",
+      "building": "b01",
+      "gateway": "floor-02",
+      "created_timestamp": 1777532533180
+    }
+  },
+  {
+    "id": "253c0d0f-6ab7-47fe-8079-b6e8562aa4df",
+    "name": "Room b01-f03-r001",
+    "type": "room",
+    "label": "Room b01-f03-r001",
+    "additional_info": {
+      "room_id": "b01-f03-r001",
+      "room_number": 1,
+      "floor": "03",
+      "protocol": "MQTT",
+      "parent_id": "9ef7988d-ce5c-432d-ac38-f39259d020d2",
+      "building": "b01",
+      "gateway": "floor-03",
+      "created_timestamp": 1777532533180
+    }
+  },
+  {
+    "id": "ef740d4d-c631-4cd4-b4bb-42e2037475bf",
+    "name": "Room b01-f03-r002",
+    "type": "room",
+    "label": "Room b01-f03-r002",
+    "additional_info": {
+      "room_id": "b01-f03-r002",
+      "room_number": 2,
+      "floor": "03",
+      "protocol": "MQTT",
+      "parent_id": "9ef7988d-ce5c-432d-ac38-f39259d020d2",
+      "building": "b01",
+      "gateway": "floor-03",
+      "created_timestamp": 1777532533180
+    }
+  },
+  {
+    "id": "80320916-9484-4f17-a534-99b9b92249a6",
+    "name": "Room b01-f03-r003",
+    "type": "room",
+    "label": "Room b01-f03-r003",
+    "additional_info": {
+      "room_id": "b01-f03-r003",
+      "room_number": 3,
+      "floor": "03",
+      "protocol": "MQTT",
+      "parent_id": "9ef7988d-ce5c-432d-ac38-f39259d020d2",
+      "building": "b01",
+      "gateway": "floor-03",
+      "created_timestamp": 1777532533180
+    }
+  },
+  {
+    "id": "0b864b62-a3dc-438a-b76c-dd73c95ae9fc",
+    "name": "Room b01-f03-r004",
+    "type": "room",
+    "label": "Room b01-f03-r004",
+    "additional_info": {
+      "room_id": "b01-f03-r004",
+      "room_number": 4,
+      "floor": "03",
+      "protocol": "MQTT",
+      "parent_id": "9ef7988d-ce5c-432d-ac38-f39259d020d2",
+      "building": "b01",
+      "gateway": "floor-03",
+      "created_timestamp": 1777532533180
+    }
+  },
+  {
+    "id": "609302df-b555-4c20-87ba-d0300e7c4b0f",
+    "name": "Room b01-f03-r005",
+    "type": "room",
+    "label": "Room b01-f03-r005",
+    "additional_info": {
+      "room_id": "b01-f03-r005",
+      "room_number": 5,
+      "floor": "03",
+      "protocol": "MQTT",
+      "parent_id": "9ef7988d-ce5c-432d-ac38-f39259d020d2",
+      "building": "b01",
+      "gateway": "floor-03",
+      "created_timestamp": 1777532533180
+    }
+  },
+  {
+    "id": "2f820536-212e-4ae8-9c0b-7cfe8f949193",
+    "name": "Room b01-f03-r006",
+    "type": "room",
+    "label": "Room b01-f03-r006",
+    "additional_info": {
+      "room_id": "b01-f03-r006",
+      "room_number": 6,
+      "floor": "03",
+      "protocol": "MQTT",
+      "parent_id": "9ef7988d-ce5c-432d-ac38-f39259d020d2",
+      "building": "b01",
+      "gateway": "floor-03",
+      "created_timestamp": 1777532533180
+    }
+  },
+  {
+    "id": "1e1a8ae5-a36b-4203-8483-2fd7645b20e3",
+    "name": "Room b01-f03-r007",
+    "type": "room",
+    "label": "Room b01-f03-r007",
+    "additional_info": {
+      "room_id": "b01-f03-r007",
+      "room_number": 7,
+      "floor": "03",
+      "protocol": "MQTT",
+      "parent_id": "9ef7988d-ce5c-432d-ac38-f39259d020d2",
+      "building": "b01",
+      "gateway": "floor-03",
+      "created_timestamp": 1777532533180
+    }
+  },
+  {
+    "id": "57349e1d-b723-4eea-9b73-307a526ddccd",
+    "name": "Room b01-f03-r008",
+    "type": "room",
+    "label": "Room b01-f03-r008",
+    "additional_info": {
+      "room_id": "b01-f03-r008",
+      "room_number": 8,
+      "floor": "03",
+      "protocol": "MQTT",
+      "parent_id": "9ef7988d-ce5c-432d-ac38-f39259d020d2",
+      "building": "b01",
+      "gateway": "floor-03",
+      "created_timestamp": 1777532533180
+    }
+  },
+  {
+    "id": "cadf675d-aa85-4f99-8ab3-061e273271af",
+    "name": "Room b01-f03-r009",
+    "type": "room",
+    "label": "Room b01-f03-r009",
+    "additional_info": {
+      "room_id": "b01-f03-r009",
+      "room_number": 9,
+      "floor": "03",
+      "protocol": "MQTT",
+      "parent_id": "9ef7988d-ce5c-432d-ac38-f39259d020d2",
+      "building": "b01",
+      "gateway": "floor-03",
+      "created_timestamp": 1777532533180
+    }
+  },
+  {
+    "id": "3ca14ac0-4344-43e5-8de3-820c12db5374",
+    "name": "Room b01-f03-r010",
+    "type": "room",
+    "label": "Room b01-f03-r010",
+    "additional_info": {
+      "room_id": "b01-f03-r010",
+      "room_number": 10,
+      "floor": "03",
+      "protocol": "MQTT",
+      "parent_id": "9ef7988d-ce5c-432d-ac38-f39259d020d2",
+      "building": "b01",
+      "gateway": "floor-03",
+      "created_timestamp": 1777532533180
+    }
+  },
+  {
+    "id": "6a0550c4-7c3a-4bed-91ff-898d26397043",
+    "name": "Room b01-f03-r011",
+    "type": "room",
+    "label": "Room b01-f03-r011",
+    "additional_info": {
+      "room_id": "b01-f03-r011",
+      "room_number": 11,
+      "floor": "03",
+      "protocol": "CoAP",
+      "parent_id": "9ef7988d-ce5c-432d-ac38-f39259d020d2",
+      "building": "b01",
+      "gateway": "floor-03",
+      "created_timestamp": 1777532533180
+    }
+  },
+  {
+    "id": "2abd8a15-75df-4350-97d6-d4dc6ae97e39",
+    "name": "Room b01-f03-r012",
+    "type": "room",
+    "label": "Room b01-f03-r012",
+    "additional_info": {
+      "room_id": "b01-f03-r012",
+      "room_number": 12,
+      "floor": "03",
+      "protocol": "CoAP",
+      "parent_id": "9ef7988d-ce5c-432d-ac38-f39259d020d2",
+      "building": "b01",
+      "gateway": "floor-03",
+      "created_timestamp": 1777532533180
+    }
+  },
+  {
+    "id": "a57c8784-57f4-45f3-9239-529f1e24ad44",
+    "name": "Room b01-f03-r013",
+    "type": "room",
+    "label": "Room b01-f03-r013",
+    "additional_info": {
+      "room_id": "b01-f03-r013",
+      "room_number": 13,
+      "floor": "03",
+      "protocol": "CoAP",
+      "parent_id": "9ef7988d-ce5c-432d-ac38-f39259d020d2",
+      "building": "b01",
+      "gateway": "floor-03",
+      "created_timestamp": 1777532533180
+    }
+  },
+  {
+    "id": "3e57b949-49de-4ca0-974d-040f8ee1342c",
+    "name": "Room b01-f03-r014",
+    "type": "room",
+    "label": "Room b01-f03-r014",
+    "additional_info": {
+      "room_id": "b01-f03-r014",
+      "room_number": 14,
+      "floor": "03",
+      "protocol": "CoAP",
+      "parent_id": "9ef7988d-ce5c-432d-ac38-f39259d020d2",
+      "building": "b01",
+      "gateway": "floor-03",
+      "created_timestamp": 1777532533180
+    }
+  },
+  {
+    "id": "d456adab-509b-4a71-aa5c-e645ca5e79fd",
+    "name": "Room b01-f03-r015",
+    "type": "room",
+    "label": "Room b01-f03-r015",
+    "additional_info": {
+      "room_id": "b01-f03-r015",
+      "room_number": 15,
+      "floor": "03",
+      "protocol": "CoAP",
+      "parent_id": "9ef7988d-ce5c-432d-ac38-f39259d020d2",
+      "building": "b01",
+      "gateway": "floor-03",
+      "created_timestamp": 1777532533180
+    }
+  },
+  {
+    "id": "4bb5fbae-b30c-429a-b8f7-24b95e29f4bc",
+    "name": "Room b01-f03-r016",
+    "type": "room",
+    "label": "Room b01-f03-r016",
+    "additional_info": {
+      "room_id": "b01-f03-r016",
+      "room_number": 16,
+      "floor": "03",
+      "protocol": "CoAP",
+      "parent_id": "9ef7988d-ce5c-432d-ac38-f39259d020d2",
+      "building": "b01",
+      "gateway": "floor-03",
+      "created_timestamp": 1777532533180
+    }
+  },
+  {
+    "id": "14e073a1-2b42-421a-b5ab-04d2c13c9a28",
+    "name": "Room b01-f03-r017",
+    "type": "room",
+    "label": "Room b01-f03-r017",
+    "additional_info": {
+      "room_id": "b01-f03-r017",
+      "room_number": 17,
+      "floor": "03",
+      "protocol": "CoAP",
+      "parent_id": "9ef7988d-ce5c-432d-ac38-f39259d020d2",
+      "building": "b01",
+      "gateway": "floor-03",
+      "created_timestamp": 1777532533180
+    }
+  },
+  {
+    "id": "45c286c5-4b66-4da8-b65b-e1621e914fa8",
+    "name": "Room b01-f03-r018",
+    "type": "room",
+    "label": "Room b01-f03-r018",
+    "additional_info": {
+      "room_id": "b01-f03-r018",
+      "room_number": 18,
+      "floor": "03",
+      "protocol": "CoAP",
+      "parent_id": "9ef7988d-ce5c-432d-ac38-f39259d020d2",
+      "building": "b01",
+      "gateway": "floor-03",
+      "created_timestamp": 1777532533180
+    }
+  },
+  {
+    "id": "5fa49446-1001-45f6-ba1d-7364c230f4e8",
+    "name": "Room b01-f03-r019",
+    "type": "room",
+    "label": "Room b01-f03-r019",
+    "additional_info": {
+      "room_id": "b01-f03-r019",
+      "room_number": 19,
+      "floor": "03",
+      "protocol": "CoAP",
+      "parent_id": "9ef7988d-ce5c-432d-ac38-f39259d020d2",
+      "building": "b01",
+      "gateway": "floor-03",
+      "created_timestamp": 1777532533180
+    }
+  },
+  {
+    "id": "51ba989a-1a4b-46fe-bb61-8e80ce72f763",
+    "name": "Room b01-f03-r020",
+    "type": "room",
+    "label": "Room b01-f03-r020",
+    "additional_info": {
+      "room_id": "b01-f03-r020",
+      "room_number": 20,
+      "floor": "03",
+      "protocol": "CoAP",
+      "parent_id": "9ef7988d-ce5c-432d-ac38-f39259d020d2",
+      "building": "b01",
+      "gateway": "floor-03",
+      "created_timestamp": 1777532533180
+    }
+  },
+  {
+    "id": "c570e8d1-cf44-4711-a874-0c1518881ed8",
+    "name": "Room b01-f04-r001",
+    "type": "room",
+    "label": "Room b01-f04-r001",
+    "additional_info": {
+      "room_id": "b01-f04-r001",
+      "room_number": 1,
+      "floor": "04",
+      "protocol": "MQTT",
+      "parent_id": "6aaeefc7-12aa-4e0b-a0c6-dbfe1275040f",
+      "building": "b01",
+      "gateway": "floor-04",
+      "created_timestamp": 1777532533180
+    }
+  },
+  {
+    "id": "33a7d32c-53d9-438d-9ef4-4670a5ddd40d",
+    "name": "Room b01-f04-r002",
+    "type": "room",
+    "label": "Room b01-f04-r002",
+    "additional_info": {
+      "room_id": "b01-f04-r002",
+      "room_number": 2,
+      "floor": "04",
+      "protocol": "MQTT",
+      "parent_id": "6aaeefc7-12aa-4e0b-a0c6-dbfe1275040f",
+      "building": "b01",
+      "gateway": "floor-04",
+      "created_timestamp": 1777532533180
+    }
+  },
+  {
+    "id": "189582fb-d349-4ada-bd92-28cd0249f018",
+    "name": "Room b01-f04-r003",
+    "type": "room",
+    "label": "Room b01-f04-r003",
+    "additional_info": {
+      "room_id": "b01-f04-r003",
+      "room_number": 3,
+      "floor": "04",
+      "protocol": "MQTT",
+      "parent_id": "6aaeefc7-12aa-4e0b-a0c6-dbfe1275040f",
+      "building": "b01",
+      "gateway": "floor-04",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "8c5ed022-a457-4e0c-be25-e9f157325014",
+    "name": "Room b01-f04-r004",
+    "type": "room",
+    "label": "Room b01-f04-r004",
+    "additional_info": {
+      "room_id": "b01-f04-r004",
+      "room_number": 4,
+      "floor": "04",
+      "protocol": "MQTT",
+      "parent_id": "6aaeefc7-12aa-4e0b-a0c6-dbfe1275040f",
+      "building": "b01",
+      "gateway": "floor-04",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "452a4f3c-e672-4320-94c0-63dbadd011d3",
+    "name": "Room b01-f04-r005",
+    "type": "room",
+    "label": "Room b01-f04-r005",
+    "additional_info": {
+      "room_id": "b01-f04-r005",
+      "room_number": 5,
+      "floor": "04",
+      "protocol": "MQTT",
+      "parent_id": "6aaeefc7-12aa-4e0b-a0c6-dbfe1275040f",
+      "building": "b01",
+      "gateway": "floor-04",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "2fe54025-388f-4369-83d5-d19246eea120",
+    "name": "Room b01-f04-r006",
+    "type": "room",
+    "label": "Room b01-f04-r006",
+    "additional_info": {
+      "room_id": "b01-f04-r006",
+      "room_number": 6,
+      "floor": "04",
+      "protocol": "MQTT",
+      "parent_id": "6aaeefc7-12aa-4e0b-a0c6-dbfe1275040f",
+      "building": "b01",
+      "gateway": "floor-04",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "acae739e-9623-4395-92ec-dc825a53938b",
+    "name": "Room b01-f04-r007",
+    "type": "room",
+    "label": "Room b01-f04-r007",
+    "additional_info": {
+      "room_id": "b01-f04-r007",
+      "room_number": 7,
+      "floor": "04",
+      "protocol": "MQTT",
+      "parent_id": "6aaeefc7-12aa-4e0b-a0c6-dbfe1275040f",
+      "building": "b01",
+      "gateway": "floor-04",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "a56eda72-29e7-46ef-bde9-b388bc08fd47",
+    "name": "Room b01-f04-r008",
+    "type": "room",
+    "label": "Room b01-f04-r008",
+    "additional_info": {
+      "room_id": "b01-f04-r008",
+      "room_number": 8,
+      "floor": "04",
+      "protocol": "MQTT",
+      "parent_id": "6aaeefc7-12aa-4e0b-a0c6-dbfe1275040f",
+      "building": "b01",
+      "gateway": "floor-04",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "56f5a2a0-ab0f-412a-bf01-51bb9d33afb4",
+    "name": "Room b01-f04-r009",
+    "type": "room",
+    "label": "Room b01-f04-r009",
+    "additional_info": {
+      "room_id": "b01-f04-r009",
+      "room_number": 9,
+      "floor": "04",
+      "protocol": "MQTT",
+      "parent_id": "6aaeefc7-12aa-4e0b-a0c6-dbfe1275040f",
+      "building": "b01",
+      "gateway": "floor-04",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "3bd47a5c-e9be-4db6-bd0b-dcfb757ad39d",
+    "name": "Room b01-f04-r010",
+    "type": "room",
+    "label": "Room b01-f04-r010",
+    "additional_info": {
+      "room_id": "b01-f04-r010",
+      "room_number": 10,
+      "floor": "04",
+      "protocol": "MQTT",
+      "parent_id": "6aaeefc7-12aa-4e0b-a0c6-dbfe1275040f",
+      "building": "b01",
+      "gateway": "floor-04",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "b5f184a8-ac55-4052-84ad-c45c17bca983",
+    "name": "Room b01-f04-r011",
+    "type": "room",
+    "label": "Room b01-f04-r011",
+    "additional_info": {
+      "room_id": "b01-f04-r011",
+      "room_number": 11,
+      "floor": "04",
+      "protocol": "CoAP",
+      "parent_id": "6aaeefc7-12aa-4e0b-a0c6-dbfe1275040f",
+      "building": "b01",
+      "gateway": "floor-04",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "4fada32d-3f1e-4444-a78a-41db2179fae4",
+    "name": "Room b01-f04-r012",
+    "type": "room",
+    "label": "Room b01-f04-r012",
+    "additional_info": {
+      "room_id": "b01-f04-r012",
+      "room_number": 12,
+      "floor": "04",
+      "protocol": "CoAP",
+      "parent_id": "6aaeefc7-12aa-4e0b-a0c6-dbfe1275040f",
+      "building": "b01",
+      "gateway": "floor-04",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "fd5101aa-f81a-4d30-aba8-9728afc16907",
+    "name": "Room b01-f04-r013",
+    "type": "room",
+    "label": "Room b01-f04-r013",
+    "additional_info": {
+      "room_id": "b01-f04-r013",
+      "room_number": 13,
+      "floor": "04",
+      "protocol": "CoAP",
+      "parent_id": "6aaeefc7-12aa-4e0b-a0c6-dbfe1275040f",
+      "building": "b01",
+      "gateway": "floor-04",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "f14f4e98-2d91-4109-93f6-f59e98ff303c",
+    "name": "Room b01-f04-r014",
+    "type": "room",
+    "label": "Room b01-f04-r014",
+    "additional_info": {
+      "room_id": "b01-f04-r014",
+      "room_number": 14,
+      "floor": "04",
+      "protocol": "CoAP",
+      "parent_id": "6aaeefc7-12aa-4e0b-a0c6-dbfe1275040f",
+      "building": "b01",
+      "gateway": "floor-04",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "7d9f9f34-cadd-4cdd-8ea0-6eba11292e10",
+    "name": "Room b01-f04-r015",
+    "type": "room",
+    "label": "Room b01-f04-r015",
+    "additional_info": {
+      "room_id": "b01-f04-r015",
+      "room_number": 15,
+      "floor": "04",
+      "protocol": "CoAP",
+      "parent_id": "6aaeefc7-12aa-4e0b-a0c6-dbfe1275040f",
+      "building": "b01",
+      "gateway": "floor-04",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "b389793c-cade-43f6-8d6f-63099d0b96dd",
+    "name": "Room b01-f04-r016",
+    "type": "room",
+    "label": "Room b01-f04-r016",
+    "additional_info": {
+      "room_id": "b01-f04-r016",
+      "room_number": 16,
+      "floor": "04",
+      "protocol": "CoAP",
+      "parent_id": "6aaeefc7-12aa-4e0b-a0c6-dbfe1275040f",
+      "building": "b01",
+      "gateway": "floor-04",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "67ea80fc-e123-49ff-8670-474e894c6e1f",
+    "name": "Room b01-f04-r017",
+    "type": "room",
+    "label": "Room b01-f04-r017",
+    "additional_info": {
+      "room_id": "b01-f04-r017",
+      "room_number": 17,
+      "floor": "04",
+      "protocol": "CoAP",
+      "parent_id": "6aaeefc7-12aa-4e0b-a0c6-dbfe1275040f",
+      "building": "b01",
+      "gateway": "floor-04",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "a6b353ea-a7ec-46c3-806f-0d8d2197df5f",
+    "name": "Room b01-f04-r018",
+    "type": "room",
+    "label": "Room b01-f04-r018",
+    "additional_info": {
+      "room_id": "b01-f04-r018",
+      "room_number": 18,
+      "floor": "04",
+      "protocol": "CoAP",
+      "parent_id": "6aaeefc7-12aa-4e0b-a0c6-dbfe1275040f",
+      "building": "b01",
+      "gateway": "floor-04",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "696353a7-24ea-499c-a79a-32e72a95b989",
+    "name": "Room b01-f04-r019",
+    "type": "room",
+    "label": "Room b01-f04-r019",
+    "additional_info": {
+      "room_id": "b01-f04-r019",
+      "room_number": 19,
+      "floor": "04",
+      "protocol": "CoAP",
+      "parent_id": "6aaeefc7-12aa-4e0b-a0c6-dbfe1275040f",
+      "building": "b01",
+      "gateway": "floor-04",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "f0ca69c5-8bd5-40e5-b430-a94ecfda1ba6",
+    "name": "Room b01-f04-r020",
+    "type": "room",
+    "label": "Room b01-f04-r020",
+    "additional_info": {
+      "room_id": "b01-f04-r020",
+      "room_number": 20,
+      "floor": "04",
+      "protocol": "CoAP",
+      "parent_id": "6aaeefc7-12aa-4e0b-a0c6-dbfe1275040f",
+      "building": "b01",
+      "gateway": "floor-04",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "cecaf106-a92e-407a-a5ef-c95b88025a7a",
+    "name": "Room b01-f05-r001",
+    "type": "room",
+    "label": "Room b01-f05-r001",
+    "additional_info": {
+      "room_id": "b01-f05-r001",
+      "room_number": 1,
+      "floor": "05",
+      "protocol": "MQTT",
+      "parent_id": "bc303ab7-833d-4c14-ab87-681703a0ba17",
+      "building": "b01",
+      "gateway": "floor-05",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "2805f1bf-2ac3-4ce2-b6e4-01fb8f6c596f",
+    "name": "Room b01-f05-r002",
+    "type": "room",
+    "label": "Room b01-f05-r002",
+    "additional_info": {
+      "room_id": "b01-f05-r002",
+      "room_number": 2,
+      "floor": "05",
+      "protocol": "MQTT",
+      "parent_id": "bc303ab7-833d-4c14-ab87-681703a0ba17",
+      "building": "b01",
+      "gateway": "floor-05",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "3e5d29e6-e14f-4ef8-827f-948cad13625c",
+    "name": "Room b01-f05-r003",
+    "type": "room",
+    "label": "Room b01-f05-r003",
+    "additional_info": {
+      "room_id": "b01-f05-r003",
+      "room_number": 3,
+      "floor": "05",
+      "protocol": "MQTT",
+      "parent_id": "bc303ab7-833d-4c14-ab87-681703a0ba17",
+      "building": "b01",
+      "gateway": "floor-05",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "14d23a42-f68d-4d31-8472-22ee6a599382",
+    "name": "Room b01-f05-r004",
+    "type": "room",
+    "label": "Room b01-f05-r004",
+    "additional_info": {
+      "room_id": "b01-f05-r004",
+      "room_number": 4,
+      "floor": "05",
+      "protocol": "MQTT",
+      "parent_id": "bc303ab7-833d-4c14-ab87-681703a0ba17",
+      "building": "b01",
+      "gateway": "floor-05",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "2924b120-9e28-42e8-84c0-a454732d616d",
+    "name": "Room b01-f05-r005",
+    "type": "room",
+    "label": "Room b01-f05-r005",
+    "additional_info": {
+      "room_id": "b01-f05-r005",
+      "room_number": 5,
+      "floor": "05",
+      "protocol": "MQTT",
+      "parent_id": "bc303ab7-833d-4c14-ab87-681703a0ba17",
+      "building": "b01",
+      "gateway": "floor-05",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "31960936-0881-40b7-9eaf-2aa5c9fea3e9",
+    "name": "Room b01-f05-r006",
+    "type": "room",
+    "label": "Room b01-f05-r006",
+    "additional_info": {
+      "room_id": "b01-f05-r006",
+      "room_number": 6,
+      "floor": "05",
+      "protocol": "MQTT",
+      "parent_id": "bc303ab7-833d-4c14-ab87-681703a0ba17",
+      "building": "b01",
+      "gateway": "floor-05",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "17e64677-5775-4c71-a412-4249a3568dd2",
+    "name": "Room b01-f05-r007",
+    "type": "room",
+    "label": "Room b01-f05-r007",
+    "additional_info": {
+      "room_id": "b01-f05-r007",
+      "room_number": 7,
+      "floor": "05",
+      "protocol": "MQTT",
+      "parent_id": "bc303ab7-833d-4c14-ab87-681703a0ba17",
+      "building": "b01",
+      "gateway": "floor-05",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "0566e9e9-7f68-4b70-a4f8-e9f8d229da81",
+    "name": "Room b01-f05-r008",
+    "type": "room",
+    "label": "Room b01-f05-r008",
+    "additional_info": {
+      "room_id": "b01-f05-r008",
+      "room_number": 8,
+      "floor": "05",
+      "protocol": "MQTT",
+      "parent_id": "bc303ab7-833d-4c14-ab87-681703a0ba17",
+      "building": "b01",
+      "gateway": "floor-05",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "f4ffc759-9a21-406f-8b4c-03af57a100a0",
+    "name": "Room b01-f05-r009",
+    "type": "room",
+    "label": "Room b01-f05-r009",
+    "additional_info": {
+      "room_id": "b01-f05-r009",
+      "room_number": 9,
+      "floor": "05",
+      "protocol": "MQTT",
+      "parent_id": "bc303ab7-833d-4c14-ab87-681703a0ba17",
+      "building": "b01",
+      "gateway": "floor-05",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "5f693c2c-e267-4641-8824-5436e1cedcb0",
+    "name": "Room b01-f05-r010",
+    "type": "room",
+    "label": "Room b01-f05-r010",
+    "additional_info": {
+      "room_id": "b01-f05-r010",
+      "room_number": 10,
+      "floor": "05",
+      "protocol": "MQTT",
+      "parent_id": "bc303ab7-833d-4c14-ab87-681703a0ba17",
+      "building": "b01",
+      "gateway": "floor-05",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "b58008de-75fc-4046-bc32-fa08e186c6d3",
+    "name": "Room b01-f05-r011",
+    "type": "room",
+    "label": "Room b01-f05-r011",
+    "additional_info": {
+      "room_id": "b01-f05-r011",
+      "room_number": 11,
+      "floor": "05",
+      "protocol": "CoAP",
+      "parent_id": "bc303ab7-833d-4c14-ab87-681703a0ba17",
+      "building": "b01",
+      "gateway": "floor-05",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "0b6391f4-f0e1-4685-a942-06aff85bfb6d",
+    "name": "Room b01-f05-r012",
+    "type": "room",
+    "label": "Room b01-f05-r012",
+    "additional_info": {
+      "room_id": "b01-f05-r012",
+      "room_number": 12,
+      "floor": "05",
+      "protocol": "CoAP",
+      "parent_id": "bc303ab7-833d-4c14-ab87-681703a0ba17",
+      "building": "b01",
+      "gateway": "floor-05",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "deb8eb8c-dae7-4cb1-b5c3-9852aabd0f6b",
+    "name": "Room b01-f05-r013",
+    "type": "room",
+    "label": "Room b01-f05-r013",
+    "additional_info": {
+      "room_id": "b01-f05-r013",
+      "room_number": 13,
+      "floor": "05",
+      "protocol": "CoAP",
+      "parent_id": "bc303ab7-833d-4c14-ab87-681703a0ba17",
+      "building": "b01",
+      "gateway": "floor-05",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "8fcb9c95-99ee-402b-92cf-d3da3bc5c0d7",
+    "name": "Room b01-f05-r014",
+    "type": "room",
+    "label": "Room b01-f05-r014",
+    "additional_info": {
+      "room_id": "b01-f05-r014",
+      "room_number": 14,
+      "floor": "05",
+      "protocol": "CoAP",
+      "parent_id": "bc303ab7-833d-4c14-ab87-681703a0ba17",
+      "building": "b01",
+      "gateway": "floor-05",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "b835bffb-2099-43c4-be50-1292b1bbd412",
+    "name": "Room b01-f05-r015",
+    "type": "room",
+    "label": "Room b01-f05-r015",
+    "additional_info": {
+      "room_id": "b01-f05-r015",
+      "room_number": 15,
+      "floor": "05",
+      "protocol": "CoAP",
+      "parent_id": "bc303ab7-833d-4c14-ab87-681703a0ba17",
+      "building": "b01",
+      "gateway": "floor-05",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "ddb33fef-0268-4836-a8f2-c1cab673bcf0",
+    "name": "Room b01-f05-r016",
+    "type": "room",
+    "label": "Room b01-f05-r016",
+    "additional_info": {
+      "room_id": "b01-f05-r016",
+      "room_number": 16,
+      "floor": "05",
+      "protocol": "CoAP",
+      "parent_id": "bc303ab7-833d-4c14-ab87-681703a0ba17",
+      "building": "b01",
+      "gateway": "floor-05",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "5a55142c-14c0-4c10-9e5c-787371a6ed85",
+    "name": "Room b01-f05-r017",
+    "type": "room",
+    "label": "Room b01-f05-r017",
+    "additional_info": {
+      "room_id": "b01-f05-r017",
+      "room_number": 17,
+      "floor": "05",
+      "protocol": "CoAP",
+      "parent_id": "bc303ab7-833d-4c14-ab87-681703a0ba17",
+      "building": "b01",
+      "gateway": "floor-05",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "f6af93a8-091c-450e-b79f-62258311a3df",
+    "name": "Room b01-f05-r018",
+    "type": "room",
+    "label": "Room b01-f05-r018",
+    "additional_info": {
+      "room_id": "b01-f05-r018",
+      "room_number": 18,
+      "floor": "05",
+      "protocol": "CoAP",
+      "parent_id": "bc303ab7-833d-4c14-ab87-681703a0ba17",
+      "building": "b01",
+      "gateway": "floor-05",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "0e9c568e-6e33-4215-ab2a-0746448dca17",
+    "name": "Room b01-f05-r019",
+    "type": "room",
+    "label": "Room b01-f05-r019",
+    "additional_info": {
+      "room_id": "b01-f05-r019",
+      "room_number": 19,
+      "floor": "05",
+      "protocol": "CoAP",
+      "parent_id": "bc303ab7-833d-4c14-ab87-681703a0ba17",
+      "building": "b01",
+      "gateway": "floor-05",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "d532721e-03e6-4718-9faf-24c8c262d895",
+    "name": "Room b01-f05-r020",
+    "type": "room",
+    "label": "Room b01-f05-r020",
+    "additional_info": {
+      "room_id": "b01-f05-r020",
+      "room_number": 20,
+      "floor": "05",
+      "protocol": "CoAP",
+      "parent_id": "bc303ab7-833d-4c14-ab87-681703a0ba17",
+      "building": "b01",
+      "gateway": "floor-05",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "0e043ed3-479a-4452-b052-149ba8d8ace4",
+    "name": "Room b01-f06-r001",
+    "type": "room",
+    "label": "Room b01-f06-r001",
+    "additional_info": {
+      "room_id": "b01-f06-r001",
+      "room_number": 1,
+      "floor": "06",
+      "protocol": "MQTT",
+      "parent_id": "5df42c4c-3570-4d39-a7ae-4cddb13b4e74",
+      "building": "b01",
+      "gateway": "floor-06",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "b406ca47-e30d-4463-a312-f5f0e9d8b31a",
+    "name": "Room b01-f06-r002",
+    "type": "room",
+    "label": "Room b01-f06-r002",
+    "additional_info": {
+      "room_id": "b01-f06-r002",
+      "room_number": 2,
+      "floor": "06",
+      "protocol": "MQTT",
+      "parent_id": "5df42c4c-3570-4d39-a7ae-4cddb13b4e74",
+      "building": "b01",
+      "gateway": "floor-06",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "aed8c88d-095a-457a-b678-1eb542be2c84",
+    "name": "Room b01-f06-r003",
+    "type": "room",
+    "label": "Room b01-f06-r003",
+    "additional_info": {
+      "room_id": "b01-f06-r003",
+      "room_number": 3,
+      "floor": "06",
+      "protocol": "MQTT",
+      "parent_id": "5df42c4c-3570-4d39-a7ae-4cddb13b4e74",
+      "building": "b01",
+      "gateway": "floor-06",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "2894ad4d-f29c-41cc-a3db-af32c9816d86",
+    "name": "Room b01-f06-r004",
+    "type": "room",
+    "label": "Room b01-f06-r004",
+    "additional_info": {
+      "room_id": "b01-f06-r004",
+      "room_number": 4,
+      "floor": "06",
+      "protocol": "MQTT",
+      "parent_id": "5df42c4c-3570-4d39-a7ae-4cddb13b4e74",
+      "building": "b01",
+      "gateway": "floor-06",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "f71d6b4e-32bc-449c-ac61-15415303f32b",
+    "name": "Room b01-f06-r005",
+    "type": "room",
+    "label": "Room b01-f06-r005",
+    "additional_info": {
+      "room_id": "b01-f06-r005",
+      "room_number": 5,
+      "floor": "06",
+      "protocol": "MQTT",
+      "parent_id": "5df42c4c-3570-4d39-a7ae-4cddb13b4e74",
+      "building": "b01",
+      "gateway": "floor-06",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "fd778849-32d4-477b-8162-aa062a3ec271",
+    "name": "Room b01-f06-r006",
+    "type": "room",
+    "label": "Room b01-f06-r006",
+    "additional_info": {
+      "room_id": "b01-f06-r006",
+      "room_number": 6,
+      "floor": "06",
+      "protocol": "MQTT",
+      "parent_id": "5df42c4c-3570-4d39-a7ae-4cddb13b4e74",
+      "building": "b01",
+      "gateway": "floor-06",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "9734660d-e9f2-4643-857d-8a9799d0464a",
+    "name": "Room b01-f06-r007",
+    "type": "room",
+    "label": "Room b01-f06-r007",
+    "additional_info": {
+      "room_id": "b01-f06-r007",
+      "room_number": 7,
+      "floor": "06",
+      "protocol": "MQTT",
+      "parent_id": "5df42c4c-3570-4d39-a7ae-4cddb13b4e74",
+      "building": "b01",
+      "gateway": "floor-06",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "65b75e11-8918-495e-9d64-a9f8c7e84dbf",
+    "name": "Room b01-f06-r008",
+    "type": "room",
+    "label": "Room b01-f06-r008",
+    "additional_info": {
+      "room_id": "b01-f06-r008",
+      "room_number": 8,
+      "floor": "06",
+      "protocol": "MQTT",
+      "parent_id": "5df42c4c-3570-4d39-a7ae-4cddb13b4e74",
+      "building": "b01",
+      "gateway": "floor-06",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "5e55f0f7-d632-4c2d-90f5-1fe9cade3d83",
+    "name": "Room b01-f06-r009",
+    "type": "room",
+    "label": "Room b01-f06-r009",
+    "additional_info": {
+      "room_id": "b01-f06-r009",
+      "room_number": 9,
+      "floor": "06",
+      "protocol": "MQTT",
+      "parent_id": "5df42c4c-3570-4d39-a7ae-4cddb13b4e74",
+      "building": "b01",
+      "gateway": "floor-06",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "49d85291-0bd5-40d4-80a5-f2a29344e76a",
+    "name": "Room b01-f06-r010",
+    "type": "room",
+    "label": "Room b01-f06-r010",
+    "additional_info": {
+      "room_id": "b01-f06-r010",
+      "room_number": 10,
+      "floor": "06",
+      "protocol": "MQTT",
+      "parent_id": "5df42c4c-3570-4d39-a7ae-4cddb13b4e74",
+      "building": "b01",
+      "gateway": "floor-06",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "f9f38ed8-08cf-4dff-ac3a-ccd9ce0cd1a6",
+    "name": "Room b01-f06-r011",
+    "type": "room",
+    "label": "Room b01-f06-r011",
+    "additional_info": {
+      "room_id": "b01-f06-r011",
+      "room_number": 11,
+      "floor": "06",
+      "protocol": "CoAP",
+      "parent_id": "5df42c4c-3570-4d39-a7ae-4cddb13b4e74",
+      "building": "b01",
+      "gateway": "floor-06",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "85811327-aaf6-474b-9a4d-461ef68a9767",
+    "name": "Room b01-f06-r012",
+    "type": "room",
+    "label": "Room b01-f06-r012",
+    "additional_info": {
+      "room_id": "b01-f06-r012",
+      "room_number": 12,
+      "floor": "06",
+      "protocol": "CoAP",
+      "parent_id": "5df42c4c-3570-4d39-a7ae-4cddb13b4e74",
+      "building": "b01",
+      "gateway": "floor-06",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "3910ba9f-b666-4d0f-8084-8e9f6a1bce78",
+    "name": "Room b01-f06-r013",
+    "type": "room",
+    "label": "Room b01-f06-r013",
+    "additional_info": {
+      "room_id": "b01-f06-r013",
+      "room_number": 13,
+      "floor": "06",
+      "protocol": "CoAP",
+      "parent_id": "5df42c4c-3570-4d39-a7ae-4cddb13b4e74",
+      "building": "b01",
+      "gateway": "floor-06",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "2fd706d8-9739-4c62-82fa-1e47e7d7c897",
+    "name": "Room b01-f06-r014",
+    "type": "room",
+    "label": "Room b01-f06-r014",
+    "additional_info": {
+      "room_id": "b01-f06-r014",
+      "room_number": 14,
+      "floor": "06",
+      "protocol": "CoAP",
+      "parent_id": "5df42c4c-3570-4d39-a7ae-4cddb13b4e74",
+      "building": "b01",
+      "gateway": "floor-06",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "df6a1319-21bc-439c-8ab4-42a8cd78305b",
+    "name": "Room b01-f06-r015",
+    "type": "room",
+    "label": "Room b01-f06-r015",
+    "additional_info": {
+      "room_id": "b01-f06-r015",
+      "room_number": 15,
+      "floor": "06",
+      "protocol": "CoAP",
+      "parent_id": "5df42c4c-3570-4d39-a7ae-4cddb13b4e74",
+      "building": "b01",
+      "gateway": "floor-06",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "3fd8922f-c150-43d6-8498-83c68a4dacd4",
+    "name": "Room b01-f06-r016",
+    "type": "room",
+    "label": "Room b01-f06-r016",
+    "additional_info": {
+      "room_id": "b01-f06-r016",
+      "room_number": 16,
+      "floor": "06",
+      "protocol": "CoAP",
+      "parent_id": "5df42c4c-3570-4d39-a7ae-4cddb13b4e74",
+      "building": "b01",
+      "gateway": "floor-06",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "956c5ea8-4345-430b-aa08-16ceed6c40f8",
+    "name": "Room b01-f06-r017",
+    "type": "room",
+    "label": "Room b01-f06-r017",
+    "additional_info": {
+      "room_id": "b01-f06-r017",
+      "room_number": 17,
+      "floor": "06",
+      "protocol": "CoAP",
+      "parent_id": "5df42c4c-3570-4d39-a7ae-4cddb13b4e74",
+      "building": "b01",
+      "gateway": "floor-06",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "71041898-3cfc-4af1-8a06-7490b8f28278",
+    "name": "Room b01-f06-r018",
+    "type": "room",
+    "label": "Room b01-f06-r018",
+    "additional_info": {
+      "room_id": "b01-f06-r018",
+      "room_number": 18,
+      "floor": "06",
+      "protocol": "CoAP",
+      "parent_id": "5df42c4c-3570-4d39-a7ae-4cddb13b4e74",
+      "building": "b01",
+      "gateway": "floor-06",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "d7b9fcc6-67ab-4d36-bf3b-a45375f6ddc7",
+    "name": "Room b01-f06-r019",
+    "type": "room",
+    "label": "Room b01-f06-r019",
+    "additional_info": {
+      "room_id": "b01-f06-r019",
+      "room_number": 19,
+      "floor": "06",
+      "protocol": "CoAP",
+      "parent_id": "5df42c4c-3570-4d39-a7ae-4cddb13b4e74",
+      "building": "b01",
+      "gateway": "floor-06",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "5f1ec351-747c-4483-8140-cd37eccb8c3c",
+    "name": "Room b01-f06-r020",
+    "type": "room",
+    "label": "Room b01-f06-r020",
+    "additional_info": {
+      "room_id": "b01-f06-r020",
+      "room_number": 20,
+      "floor": "06",
+      "protocol": "CoAP",
+      "parent_id": "5df42c4c-3570-4d39-a7ae-4cddb13b4e74",
+      "building": "b01",
+      "gateway": "floor-06",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "f9a63d4e-9701-46ba-8794-f3a3f2d5ec03",
+    "name": "Room b01-f07-r001",
+    "type": "room",
+    "label": "Room b01-f07-r001",
+    "additional_info": {
+      "room_id": "b01-f07-r001",
+      "room_number": 1,
+      "floor": "07",
+      "protocol": "MQTT",
+      "parent_id": "3e8e2759-b29f-4088-9858-ce20e28202a8",
+      "building": "b01",
+      "gateway": "floor-07",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "3395cf7d-2e8c-4e06-b0b4-d42eafffa1ab",
+    "name": "Room b01-f07-r002",
+    "type": "room",
+    "label": "Room b01-f07-r002",
+    "additional_info": {
+      "room_id": "b01-f07-r002",
+      "room_number": 2,
+      "floor": "07",
+      "protocol": "MQTT",
+      "parent_id": "3e8e2759-b29f-4088-9858-ce20e28202a8",
+      "building": "b01",
+      "gateway": "floor-07",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "f9448838-3e8c-4cb0-9c81-c7ff89ad1eed",
+    "name": "Room b01-f07-r003",
+    "type": "room",
+    "label": "Room b01-f07-r003",
+    "additional_info": {
+      "room_id": "b01-f07-r003",
+      "room_number": 3,
+      "floor": "07",
+      "protocol": "MQTT",
+      "parent_id": "3e8e2759-b29f-4088-9858-ce20e28202a8",
+      "building": "b01",
+      "gateway": "floor-07",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "892db977-551a-4806-a2f0-8207f555220b",
+    "name": "Room b01-f07-r004",
+    "type": "room",
+    "label": "Room b01-f07-r004",
+    "additional_info": {
+      "room_id": "b01-f07-r004",
+      "room_number": 4,
+      "floor": "07",
+      "protocol": "MQTT",
+      "parent_id": "3e8e2759-b29f-4088-9858-ce20e28202a8",
+      "building": "b01",
+      "gateway": "floor-07",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "e5cb56cb-0d46-48f6-8a72-b3d7ee95d71b",
+    "name": "Room b01-f07-r005",
+    "type": "room",
+    "label": "Room b01-f07-r005",
+    "additional_info": {
+      "room_id": "b01-f07-r005",
+      "room_number": 5,
+      "floor": "07",
+      "protocol": "MQTT",
+      "parent_id": "3e8e2759-b29f-4088-9858-ce20e28202a8",
+      "building": "b01",
+      "gateway": "floor-07",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "b7673b2b-5342-4de8-8147-1f81d10023ee",
+    "name": "Room b01-f07-r006",
+    "type": "room",
+    "label": "Room b01-f07-r006",
+    "additional_info": {
+      "room_id": "b01-f07-r006",
+      "room_number": 6,
+      "floor": "07",
+      "protocol": "MQTT",
+      "parent_id": "3e8e2759-b29f-4088-9858-ce20e28202a8",
+      "building": "b01",
+      "gateway": "floor-07",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "51990909-01c7-4356-9ce9-a5ddbc3fcc91",
+    "name": "Room b01-f07-r007",
+    "type": "room",
+    "label": "Room b01-f07-r007",
+    "additional_info": {
+      "room_id": "b01-f07-r007",
+      "room_number": 7,
+      "floor": "07",
+      "protocol": "MQTT",
+      "parent_id": "3e8e2759-b29f-4088-9858-ce20e28202a8",
+      "building": "b01",
+      "gateway": "floor-07",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "77385fbd-ffc0-465d-9b60-6b6e18071873",
+    "name": "Room b01-f07-r008",
+    "type": "room",
+    "label": "Room b01-f07-r008",
+    "additional_info": {
+      "room_id": "b01-f07-r008",
+      "room_number": 8,
+      "floor": "07",
+      "protocol": "MQTT",
+      "parent_id": "3e8e2759-b29f-4088-9858-ce20e28202a8",
+      "building": "b01",
+      "gateway": "floor-07",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "9091ad1d-d998-41f2-b823-dc7fee45badd",
+    "name": "Room b01-f07-r009",
+    "type": "room",
+    "label": "Room b01-f07-r009",
+    "additional_info": {
+      "room_id": "b01-f07-r009",
+      "room_number": 9,
+      "floor": "07",
+      "protocol": "MQTT",
+      "parent_id": "3e8e2759-b29f-4088-9858-ce20e28202a8",
+      "building": "b01",
+      "gateway": "floor-07",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "dc2303f0-2c4a-461e-9812-2b2ed36c412e",
+    "name": "Room b01-f07-r010",
+    "type": "room",
+    "label": "Room b01-f07-r010",
+    "additional_info": {
+      "room_id": "b01-f07-r010",
+      "room_number": 10,
+      "floor": "07",
+      "protocol": "MQTT",
+      "parent_id": "3e8e2759-b29f-4088-9858-ce20e28202a8",
+      "building": "b01",
+      "gateway": "floor-07",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "5502b27f-2a4e-4a5b-8317-f927a4126672",
+    "name": "Room b01-f07-r011",
+    "type": "room",
+    "label": "Room b01-f07-r011",
+    "additional_info": {
+      "room_id": "b01-f07-r011",
+      "room_number": 11,
+      "floor": "07",
+      "protocol": "CoAP",
+      "parent_id": "3e8e2759-b29f-4088-9858-ce20e28202a8",
+      "building": "b01",
+      "gateway": "floor-07",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "f2df2f2c-be92-4522-a5cb-7a76e34048d3",
+    "name": "Room b01-f07-r012",
+    "type": "room",
+    "label": "Room b01-f07-r012",
+    "additional_info": {
+      "room_id": "b01-f07-r012",
+      "room_number": 12,
+      "floor": "07",
+      "protocol": "CoAP",
+      "parent_id": "3e8e2759-b29f-4088-9858-ce20e28202a8",
+      "building": "b01",
+      "gateway": "floor-07",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "5eda6e4f-563f-44a0-b189-f7b12e250646",
+    "name": "Room b01-f07-r013",
+    "type": "room",
+    "label": "Room b01-f07-r013",
+    "additional_info": {
+      "room_id": "b01-f07-r013",
+      "room_number": 13,
+      "floor": "07",
+      "protocol": "CoAP",
+      "parent_id": "3e8e2759-b29f-4088-9858-ce20e28202a8",
+      "building": "b01",
+      "gateway": "floor-07",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "67d3aac5-7482-4d1b-899f-c76769c128f5",
+    "name": "Room b01-f07-r014",
+    "type": "room",
+    "label": "Room b01-f07-r014",
+    "additional_info": {
+      "room_id": "b01-f07-r014",
+      "room_number": 14,
+      "floor": "07",
+      "protocol": "CoAP",
+      "parent_id": "3e8e2759-b29f-4088-9858-ce20e28202a8",
+      "building": "b01",
+      "gateway": "floor-07",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "be378356-46f5-42d6-81cd-47e517812a3e",
+    "name": "Room b01-f07-r015",
+    "type": "room",
+    "label": "Room b01-f07-r015",
+    "additional_info": {
+      "room_id": "b01-f07-r015",
+      "room_number": 15,
+      "floor": "07",
+      "protocol": "CoAP",
+      "parent_id": "3e8e2759-b29f-4088-9858-ce20e28202a8",
+      "building": "b01",
+      "gateway": "floor-07",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "2ccc21a4-4619-4ede-ba9d-9ad92aa208f2",
+    "name": "Room b01-f07-r016",
+    "type": "room",
+    "label": "Room b01-f07-r016",
+    "additional_info": {
+      "room_id": "b01-f07-r016",
+      "room_number": 16,
+      "floor": "07",
+      "protocol": "CoAP",
+      "parent_id": "3e8e2759-b29f-4088-9858-ce20e28202a8",
+      "building": "b01",
+      "gateway": "floor-07",
+      "created_timestamp": 1777532533181
+    }
+  },
+  {
+    "id": "aab20f3a-36f6-48cf-a9b2-0dcb54a19953",
+    "name": "Room b01-f07-r017",
+    "type": "room",
+    "label": "Room b01-f07-r017",
+    "additional_info": {
+      "room_id": "b01-f07-r017",
+      "room_number": 17,
+      "floor": "07",
+      "protocol": "CoAP",
+      "parent_id": "3e8e2759-b29f-4088-9858-ce20e28202a8",
+      "building": "b01",
+      "gateway": "floor-07",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "6d148c9a-dcd5-44bc-a6e8-cb5576b6ff67",
+    "name": "Room b01-f07-r018",
+    "type": "room",
+    "label": "Room b01-f07-r018",
+    "additional_info": {
+      "room_id": "b01-f07-r018",
+      "room_number": 18,
+      "floor": "07",
+      "protocol": "CoAP",
+      "parent_id": "3e8e2759-b29f-4088-9858-ce20e28202a8",
+      "building": "b01",
+      "gateway": "floor-07",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "3dd15253-f3ab-49c0-9e8a-f9b805261fc0",
+    "name": "Room b01-f07-r019",
+    "type": "room",
+    "label": "Room b01-f07-r019",
+    "additional_info": {
+      "room_id": "b01-f07-r019",
+      "room_number": 19,
+      "floor": "07",
+      "protocol": "CoAP",
+      "parent_id": "3e8e2759-b29f-4088-9858-ce20e28202a8",
+      "building": "b01",
+      "gateway": "floor-07",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "64e6c4b7-4766-4084-840c-4f6d071be551",
+    "name": "Room b01-f07-r020",
+    "type": "room",
+    "label": "Room b01-f07-r020",
+    "additional_info": {
+      "room_id": "b01-f07-r020",
+      "room_number": 20,
+      "floor": "07",
+      "protocol": "CoAP",
+      "parent_id": "3e8e2759-b29f-4088-9858-ce20e28202a8",
+      "building": "b01",
+      "gateway": "floor-07",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "b5c6197e-4d09-4d99-aca7-348bffe1f440",
+    "name": "Room b01-f08-r001",
+    "type": "room",
+    "label": "Room b01-f08-r001",
+    "additional_info": {
+      "room_id": "b01-f08-r001",
+      "room_number": 1,
+      "floor": "08",
+      "protocol": "MQTT",
+      "parent_id": "6ff16271-b8de-4947-a04b-802e45152ab7",
+      "building": "b01",
+      "gateway": "floor-08",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "5f15b419-7247-451e-a05b-3eb050a594e6",
+    "name": "Room b01-f08-r002",
+    "type": "room",
+    "label": "Room b01-f08-r002",
+    "additional_info": {
+      "room_id": "b01-f08-r002",
+      "room_number": 2,
+      "floor": "08",
+      "protocol": "MQTT",
+      "parent_id": "6ff16271-b8de-4947-a04b-802e45152ab7",
+      "building": "b01",
+      "gateway": "floor-08",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "620f77fd-bf77-431a-8186-864f8796f0f6",
+    "name": "Room b01-f08-r003",
+    "type": "room",
+    "label": "Room b01-f08-r003",
+    "additional_info": {
+      "room_id": "b01-f08-r003",
+      "room_number": 3,
+      "floor": "08",
+      "protocol": "MQTT",
+      "parent_id": "6ff16271-b8de-4947-a04b-802e45152ab7",
+      "building": "b01",
+      "gateway": "floor-08",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "41f79034-28cf-453b-8ff7-56df009e0eb9",
+    "name": "Room b01-f08-r004",
+    "type": "room",
+    "label": "Room b01-f08-r004",
+    "additional_info": {
+      "room_id": "b01-f08-r004",
+      "room_number": 4,
+      "floor": "08",
+      "protocol": "MQTT",
+      "parent_id": "6ff16271-b8de-4947-a04b-802e45152ab7",
+      "building": "b01",
+      "gateway": "floor-08",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "4cf23e89-9c80-44e4-9106-b05bab2f4513",
+    "name": "Room b01-f08-r005",
+    "type": "room",
+    "label": "Room b01-f08-r005",
+    "additional_info": {
+      "room_id": "b01-f08-r005",
+      "room_number": 5,
+      "floor": "08",
+      "protocol": "MQTT",
+      "parent_id": "6ff16271-b8de-4947-a04b-802e45152ab7",
+      "building": "b01",
+      "gateway": "floor-08",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "460b40db-f700-4048-8ad2-56161c3d67b8",
+    "name": "Room b01-f08-r006",
+    "type": "room",
+    "label": "Room b01-f08-r006",
+    "additional_info": {
+      "room_id": "b01-f08-r006",
+      "room_number": 6,
+      "floor": "08",
+      "protocol": "MQTT",
+      "parent_id": "6ff16271-b8de-4947-a04b-802e45152ab7",
+      "building": "b01",
+      "gateway": "floor-08",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "c8cf4df1-43b8-4ffe-9829-059f322c5e7e",
+    "name": "Room b01-f08-r007",
+    "type": "room",
+    "label": "Room b01-f08-r007",
+    "additional_info": {
+      "room_id": "b01-f08-r007",
+      "room_number": 7,
+      "floor": "08",
+      "protocol": "MQTT",
+      "parent_id": "6ff16271-b8de-4947-a04b-802e45152ab7",
+      "building": "b01",
+      "gateway": "floor-08",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "f2eebaed-1235-48ff-8b49-5433b4bcb4fc",
+    "name": "Room b01-f08-r008",
+    "type": "room",
+    "label": "Room b01-f08-r008",
+    "additional_info": {
+      "room_id": "b01-f08-r008",
+      "room_number": 8,
+      "floor": "08",
+      "protocol": "MQTT",
+      "parent_id": "6ff16271-b8de-4947-a04b-802e45152ab7",
+      "building": "b01",
+      "gateway": "floor-08",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "14065190-b39d-43b6-82e8-c796afc7dac3",
+    "name": "Room b01-f08-r009",
+    "type": "room",
+    "label": "Room b01-f08-r009",
+    "additional_info": {
+      "room_id": "b01-f08-r009",
+      "room_number": 9,
+      "floor": "08",
+      "protocol": "MQTT",
+      "parent_id": "6ff16271-b8de-4947-a04b-802e45152ab7",
+      "building": "b01",
+      "gateway": "floor-08",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "3a14e3ef-c662-44fb-bac7-13b5dd1e369c",
+    "name": "Room b01-f08-r010",
+    "type": "room",
+    "label": "Room b01-f08-r010",
+    "additional_info": {
+      "room_id": "b01-f08-r010",
+      "room_number": 10,
+      "floor": "08",
+      "protocol": "MQTT",
+      "parent_id": "6ff16271-b8de-4947-a04b-802e45152ab7",
+      "building": "b01",
+      "gateway": "floor-08",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "3dca7024-2aec-4641-b8fd-3d00c656be69",
+    "name": "Room b01-f08-r011",
+    "type": "room",
+    "label": "Room b01-f08-r011",
+    "additional_info": {
+      "room_id": "b01-f08-r011",
+      "room_number": 11,
+      "floor": "08",
+      "protocol": "CoAP",
+      "parent_id": "6ff16271-b8de-4947-a04b-802e45152ab7",
+      "building": "b01",
+      "gateway": "floor-08",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "bd724d8b-1874-48ba-a253-b6182b2430aa",
+    "name": "Room b01-f08-r012",
+    "type": "room",
+    "label": "Room b01-f08-r012",
+    "additional_info": {
+      "room_id": "b01-f08-r012",
+      "room_number": 12,
+      "floor": "08",
+      "protocol": "CoAP",
+      "parent_id": "6ff16271-b8de-4947-a04b-802e45152ab7",
+      "building": "b01",
+      "gateway": "floor-08",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "eb4f43f5-7159-4b32-95d0-b310b682676c",
+    "name": "Room b01-f08-r013",
+    "type": "room",
+    "label": "Room b01-f08-r013",
+    "additional_info": {
+      "room_id": "b01-f08-r013",
+      "room_number": 13,
+      "floor": "08",
+      "protocol": "CoAP",
+      "parent_id": "6ff16271-b8de-4947-a04b-802e45152ab7",
+      "building": "b01",
+      "gateway": "floor-08",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "0b5b9b4b-11e6-451d-9218-5ac26edb1d05",
+    "name": "Room b01-f08-r014",
+    "type": "room",
+    "label": "Room b01-f08-r014",
+    "additional_info": {
+      "room_id": "b01-f08-r014",
+      "room_number": 14,
+      "floor": "08",
+      "protocol": "CoAP",
+      "parent_id": "6ff16271-b8de-4947-a04b-802e45152ab7",
+      "building": "b01",
+      "gateway": "floor-08",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "ecff4576-a7e8-4905-82bb-da1c75f3f4f9",
+    "name": "Room b01-f08-r015",
+    "type": "room",
+    "label": "Room b01-f08-r015",
+    "additional_info": {
+      "room_id": "b01-f08-r015",
+      "room_number": 15,
+      "floor": "08",
+      "protocol": "CoAP",
+      "parent_id": "6ff16271-b8de-4947-a04b-802e45152ab7",
+      "building": "b01",
+      "gateway": "floor-08",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "1bd076d5-eb01-4f24-82d9-366a5d2bb262",
+    "name": "Room b01-f08-r016",
+    "type": "room",
+    "label": "Room b01-f08-r016",
+    "additional_info": {
+      "room_id": "b01-f08-r016",
+      "room_number": 16,
+      "floor": "08",
+      "protocol": "CoAP",
+      "parent_id": "6ff16271-b8de-4947-a04b-802e45152ab7",
+      "building": "b01",
+      "gateway": "floor-08",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "2c3a562a-5753-488e-bd0f-999d936b30e7",
+    "name": "Room b01-f08-r017",
+    "type": "room",
+    "label": "Room b01-f08-r017",
+    "additional_info": {
+      "room_id": "b01-f08-r017",
+      "room_number": 17,
+      "floor": "08",
+      "protocol": "CoAP",
+      "parent_id": "6ff16271-b8de-4947-a04b-802e45152ab7",
+      "building": "b01",
+      "gateway": "floor-08",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "84a2a4f2-78c0-4549-beb9-1b4d2fc60243",
+    "name": "Room b01-f08-r018",
+    "type": "room",
+    "label": "Room b01-f08-r018",
+    "additional_info": {
+      "room_id": "b01-f08-r018",
+      "room_number": 18,
+      "floor": "08",
+      "protocol": "CoAP",
+      "parent_id": "6ff16271-b8de-4947-a04b-802e45152ab7",
+      "building": "b01",
+      "gateway": "floor-08",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "cd946a61-052e-487e-b40d-4bd0e4ecf462",
+    "name": "Room b01-f08-r019",
+    "type": "room",
+    "label": "Room b01-f08-r019",
+    "additional_info": {
+      "room_id": "b01-f08-r019",
+      "room_number": 19,
+      "floor": "08",
+      "protocol": "CoAP",
+      "parent_id": "6ff16271-b8de-4947-a04b-802e45152ab7",
+      "building": "b01",
+      "gateway": "floor-08",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "60e5b929-e858-4144-adb0-d24b3480511f",
+    "name": "Room b01-f08-r020",
+    "type": "room",
+    "label": "Room b01-f08-r020",
+    "additional_info": {
+      "room_id": "b01-f08-r020",
+      "room_number": 20,
+      "floor": "08",
+      "protocol": "CoAP",
+      "parent_id": "6ff16271-b8de-4947-a04b-802e45152ab7",
+      "building": "b01",
+      "gateway": "floor-08",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "272bb7fa-4beb-4a72-8c3d-06c4f3541193",
+    "name": "Room b01-f09-r001",
+    "type": "room",
+    "label": "Room b01-f09-r001",
+    "additional_info": {
+      "room_id": "b01-f09-r001",
+      "room_number": 1,
+      "floor": "09",
+      "protocol": "MQTT",
+      "parent_id": "912f8dc9-572a-45cd-9dbc-ef4c6724cb8d",
+      "building": "b01",
+      "gateway": "floor-09",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "f67c33ac-f211-43c3-9fb6-0a1e56104933",
+    "name": "Room b01-f09-r002",
+    "type": "room",
+    "label": "Room b01-f09-r002",
+    "additional_info": {
+      "room_id": "b01-f09-r002",
+      "room_number": 2,
+      "floor": "09",
+      "protocol": "MQTT",
+      "parent_id": "912f8dc9-572a-45cd-9dbc-ef4c6724cb8d",
+      "building": "b01",
+      "gateway": "floor-09",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "30a55ad7-222f-4593-9d2b-1f335076571a",
+    "name": "Room b01-f09-r003",
+    "type": "room",
+    "label": "Room b01-f09-r003",
+    "additional_info": {
+      "room_id": "b01-f09-r003",
+      "room_number": 3,
+      "floor": "09",
+      "protocol": "MQTT",
+      "parent_id": "912f8dc9-572a-45cd-9dbc-ef4c6724cb8d",
+      "building": "b01",
+      "gateway": "floor-09",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "91a9c21c-99b6-417c-8a9c-f1d32ddc7eda",
+    "name": "Room b01-f09-r004",
+    "type": "room",
+    "label": "Room b01-f09-r004",
+    "additional_info": {
+      "room_id": "b01-f09-r004",
+      "room_number": 4,
+      "floor": "09",
+      "protocol": "MQTT",
+      "parent_id": "912f8dc9-572a-45cd-9dbc-ef4c6724cb8d",
+      "building": "b01",
+      "gateway": "floor-09",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "8f5ffddb-61ae-4d44-af68-1e367d79fe14",
+    "name": "Room b01-f09-r005",
+    "type": "room",
+    "label": "Room b01-f09-r005",
+    "additional_info": {
+      "room_id": "b01-f09-r005",
+      "room_number": 5,
+      "floor": "09",
+      "protocol": "MQTT",
+      "parent_id": "912f8dc9-572a-45cd-9dbc-ef4c6724cb8d",
+      "building": "b01",
+      "gateway": "floor-09",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "9dd1c556-0afd-42c7-9c5a-ecfdadbe1128",
+    "name": "Room b01-f09-r006",
+    "type": "room",
+    "label": "Room b01-f09-r006",
+    "additional_info": {
+      "room_id": "b01-f09-r006",
+      "room_number": 6,
+      "floor": "09",
+      "protocol": "MQTT",
+      "parent_id": "912f8dc9-572a-45cd-9dbc-ef4c6724cb8d",
+      "building": "b01",
+      "gateway": "floor-09",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "0b13cd58-0d44-46b4-85e2-eac99557600e",
+    "name": "Room b01-f09-r007",
+    "type": "room",
+    "label": "Room b01-f09-r007",
+    "additional_info": {
+      "room_id": "b01-f09-r007",
+      "room_number": 7,
+      "floor": "09",
+      "protocol": "MQTT",
+      "parent_id": "912f8dc9-572a-45cd-9dbc-ef4c6724cb8d",
+      "building": "b01",
+      "gateway": "floor-09",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "d1389960-1608-45af-9138-b04631e7e44a",
+    "name": "Room b01-f09-r008",
+    "type": "room",
+    "label": "Room b01-f09-r008",
+    "additional_info": {
+      "room_id": "b01-f09-r008",
+      "room_number": 8,
+      "floor": "09",
+      "protocol": "MQTT",
+      "parent_id": "912f8dc9-572a-45cd-9dbc-ef4c6724cb8d",
+      "building": "b01",
+      "gateway": "floor-09",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "c0c4aed2-ec1c-451b-a4cc-0aa0ba0ff3c6",
+    "name": "Room b01-f09-r009",
+    "type": "room",
+    "label": "Room b01-f09-r009",
+    "additional_info": {
+      "room_id": "b01-f09-r009",
+      "room_number": 9,
+      "floor": "09",
+      "protocol": "MQTT",
+      "parent_id": "912f8dc9-572a-45cd-9dbc-ef4c6724cb8d",
+      "building": "b01",
+      "gateway": "floor-09",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "e179667a-3f01-430b-a32d-e9c07cb5bf0a",
+    "name": "Room b01-f09-r010",
+    "type": "room",
+    "label": "Room b01-f09-r010",
+    "additional_info": {
+      "room_id": "b01-f09-r010",
+      "room_number": 10,
+      "floor": "09",
+      "protocol": "MQTT",
+      "parent_id": "912f8dc9-572a-45cd-9dbc-ef4c6724cb8d",
+      "building": "b01",
+      "gateway": "floor-09",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "67ccb90b-4d23-4490-accc-5202ad3275ce",
+    "name": "Room b01-f09-r011",
+    "type": "room",
+    "label": "Room b01-f09-r011",
+    "additional_info": {
+      "room_id": "b01-f09-r011",
+      "room_number": 11,
+      "floor": "09",
+      "protocol": "CoAP",
+      "parent_id": "912f8dc9-572a-45cd-9dbc-ef4c6724cb8d",
+      "building": "b01",
+      "gateway": "floor-09",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "8654a6af-76e2-4eea-9426-47310ec07cac",
+    "name": "Room b01-f09-r012",
+    "type": "room",
+    "label": "Room b01-f09-r012",
+    "additional_info": {
+      "room_id": "b01-f09-r012",
+      "room_number": 12,
+      "floor": "09",
+      "protocol": "CoAP",
+      "parent_id": "912f8dc9-572a-45cd-9dbc-ef4c6724cb8d",
+      "building": "b01",
+      "gateway": "floor-09",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "c3ed8aaf-189b-47a7-8383-39e893ed10be",
+    "name": "Room b01-f09-r013",
+    "type": "room",
+    "label": "Room b01-f09-r013",
+    "additional_info": {
+      "room_id": "b01-f09-r013",
+      "room_number": 13,
+      "floor": "09",
+      "protocol": "CoAP",
+      "parent_id": "912f8dc9-572a-45cd-9dbc-ef4c6724cb8d",
+      "building": "b01",
+      "gateway": "floor-09",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "88ac2e71-a584-41ef-bb8e-20d643ff83f8",
+    "name": "Room b01-f09-r014",
+    "type": "room",
+    "label": "Room b01-f09-r014",
+    "additional_info": {
+      "room_id": "b01-f09-r014",
+      "room_number": 14,
+      "floor": "09",
+      "protocol": "CoAP",
+      "parent_id": "912f8dc9-572a-45cd-9dbc-ef4c6724cb8d",
+      "building": "b01",
+      "gateway": "floor-09",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "b0128eab-5d58-4c7a-acf6-be0295fee680",
+    "name": "Room b01-f09-r015",
+    "type": "room",
+    "label": "Room b01-f09-r015",
+    "additional_info": {
+      "room_id": "b01-f09-r015",
+      "room_number": 15,
+      "floor": "09",
+      "protocol": "CoAP",
+      "parent_id": "912f8dc9-572a-45cd-9dbc-ef4c6724cb8d",
+      "building": "b01",
+      "gateway": "floor-09",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "612cc64f-630d-4ac7-a43d-02923c7f7ce5",
+    "name": "Room b01-f09-r016",
+    "type": "room",
+    "label": "Room b01-f09-r016",
+    "additional_info": {
+      "room_id": "b01-f09-r016",
+      "room_number": 16,
+      "floor": "09",
+      "protocol": "CoAP",
+      "parent_id": "912f8dc9-572a-45cd-9dbc-ef4c6724cb8d",
+      "building": "b01",
+      "gateway": "floor-09",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "45736c71-3389-4d07-9f4f-57a0d22fbc30",
+    "name": "Room b01-f09-r017",
+    "type": "room",
+    "label": "Room b01-f09-r017",
+    "additional_info": {
+      "room_id": "b01-f09-r017",
+      "room_number": 17,
+      "floor": "09",
+      "protocol": "CoAP",
+      "parent_id": "912f8dc9-572a-45cd-9dbc-ef4c6724cb8d",
+      "building": "b01",
+      "gateway": "floor-09",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "8a46faf3-bd8e-4cb3-9958-27aaa09d5ea7",
+    "name": "Room b01-f09-r018",
+    "type": "room",
+    "label": "Room b01-f09-r018",
+    "additional_info": {
+      "room_id": "b01-f09-r018",
+      "room_number": 18,
+      "floor": "09",
+      "protocol": "CoAP",
+      "parent_id": "912f8dc9-572a-45cd-9dbc-ef4c6724cb8d",
+      "building": "b01",
+      "gateway": "floor-09",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "a617e992-a27a-4eb0-b109-4f19c869eb5f",
+    "name": "Room b01-f09-r019",
+    "type": "room",
+    "label": "Room b01-f09-r019",
+    "additional_info": {
+      "room_id": "b01-f09-r019",
+      "room_number": 19,
+      "floor": "09",
+      "protocol": "CoAP",
+      "parent_id": "912f8dc9-572a-45cd-9dbc-ef4c6724cb8d",
+      "building": "b01",
+      "gateway": "floor-09",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "3e1262f0-de6f-4ab4-a1ae-4f2c5028a344",
+    "name": "Room b01-f09-r020",
+    "type": "room",
+    "label": "Room b01-f09-r020",
+    "additional_info": {
+      "room_id": "b01-f09-r020",
+      "room_number": 20,
+      "floor": "09",
+      "protocol": "CoAP",
+      "parent_id": "912f8dc9-572a-45cd-9dbc-ef4c6724cb8d",
+      "building": "b01",
+      "gateway": "floor-09",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "b86ce2f1-3f40-47e2-a504-9b00e7bda1fb",
+    "name": "Room b01-f10-r001",
+    "type": "room",
+    "label": "Room b01-f10-r001",
+    "additional_info": {
+      "room_id": "b01-f10-r001",
+      "room_number": 1,
+      "floor": "10",
+      "protocol": "MQTT",
+      "parent_id": "c6d26f44-a6f3-405a-b214-ff44cdd00946",
+      "building": "b01",
+      "gateway": "floor-10",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "e5f2e816-a786-4585-9e03-998bd155a559",
+    "name": "Room b01-f10-r002",
+    "type": "room",
+    "label": "Room b01-f10-r002",
+    "additional_info": {
+      "room_id": "b01-f10-r002",
+      "room_number": 2,
+      "floor": "10",
+      "protocol": "MQTT",
+      "parent_id": "c6d26f44-a6f3-405a-b214-ff44cdd00946",
+      "building": "b01",
+      "gateway": "floor-10",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "15001af8-bda9-4236-839a-c8494cf55620",
+    "name": "Room b01-f10-r003",
+    "type": "room",
+    "label": "Room b01-f10-r003",
+    "additional_info": {
+      "room_id": "b01-f10-r003",
+      "room_number": 3,
+      "floor": "10",
+      "protocol": "MQTT",
+      "parent_id": "c6d26f44-a6f3-405a-b214-ff44cdd00946",
+      "building": "b01",
+      "gateway": "floor-10",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "4d11e031-26ad-4381-8853-8fb02f4a8501",
+    "name": "Room b01-f10-r004",
+    "type": "room",
+    "label": "Room b01-f10-r004",
+    "additional_info": {
+      "room_id": "b01-f10-r004",
+      "room_number": 4,
+      "floor": "10",
+      "protocol": "MQTT",
+      "parent_id": "c6d26f44-a6f3-405a-b214-ff44cdd00946",
+      "building": "b01",
+      "gateway": "floor-10",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "cc17b2e7-997b-436d-b1db-b3aa1487e076",
+    "name": "Room b01-f10-r005",
+    "type": "room",
+    "label": "Room b01-f10-r005",
+    "additional_info": {
+      "room_id": "b01-f10-r005",
+      "room_number": 5,
+      "floor": "10",
+      "protocol": "MQTT",
+      "parent_id": "c6d26f44-a6f3-405a-b214-ff44cdd00946",
+      "building": "b01",
+      "gateway": "floor-10",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "795e52bd-0e29-4709-a55e-16f5dd6e8b39",
+    "name": "Room b01-f10-r006",
+    "type": "room",
+    "label": "Room b01-f10-r006",
+    "additional_info": {
+      "room_id": "b01-f10-r006",
+      "room_number": 6,
+      "floor": "10",
+      "protocol": "MQTT",
+      "parent_id": "c6d26f44-a6f3-405a-b214-ff44cdd00946",
+      "building": "b01",
+      "gateway": "floor-10",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "0aa4b743-50b4-4a67-aaea-0a441e79878c",
+    "name": "Room b01-f10-r007",
+    "type": "room",
+    "label": "Room b01-f10-r007",
+    "additional_info": {
+      "room_id": "b01-f10-r007",
+      "room_number": 7,
+      "floor": "10",
+      "protocol": "MQTT",
+      "parent_id": "c6d26f44-a6f3-405a-b214-ff44cdd00946",
+      "building": "b01",
+      "gateway": "floor-10",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "49d96325-b0a8-467b-b208-7d2e673bfb7a",
+    "name": "Room b01-f10-r008",
+    "type": "room",
+    "label": "Room b01-f10-r008",
+    "additional_info": {
+      "room_id": "b01-f10-r008",
+      "room_number": 8,
+      "floor": "10",
+      "protocol": "MQTT",
+      "parent_id": "c6d26f44-a6f3-405a-b214-ff44cdd00946",
+      "building": "b01",
+      "gateway": "floor-10",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "131a470c-8a2f-4951-9d5c-4ee00c35c4cd",
+    "name": "Room b01-f10-r009",
+    "type": "room",
+    "label": "Room b01-f10-r009",
+    "additional_info": {
+      "room_id": "b01-f10-r009",
+      "room_number": 9,
+      "floor": "10",
+      "protocol": "MQTT",
+      "parent_id": "c6d26f44-a6f3-405a-b214-ff44cdd00946",
+      "building": "b01",
+      "gateway": "floor-10",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "55a05392-20d2-4c76-ab47-cf32bf476133",
+    "name": "Room b01-f10-r010",
+    "type": "room",
+    "label": "Room b01-f10-r010",
+    "additional_info": {
+      "room_id": "b01-f10-r010",
+      "room_number": 10,
+      "floor": "10",
+      "protocol": "MQTT",
+      "parent_id": "c6d26f44-a6f3-405a-b214-ff44cdd00946",
+      "building": "b01",
+      "gateway": "floor-10",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "5b77301f-f6da-4925-9543-ae423ebe1fc8",
+    "name": "Room b01-f10-r011",
+    "type": "room",
+    "label": "Room b01-f10-r011",
+    "additional_info": {
+      "room_id": "b01-f10-r011",
+      "room_number": 11,
+      "floor": "10",
+      "protocol": "CoAP",
+      "parent_id": "c6d26f44-a6f3-405a-b214-ff44cdd00946",
+      "building": "b01",
+      "gateway": "floor-10",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "6aa4724c-0bc7-474b-a7e3-73eab1edb081",
+    "name": "Room b01-f10-r012",
+    "type": "room",
+    "label": "Room b01-f10-r012",
+    "additional_info": {
+      "room_id": "b01-f10-r012",
+      "room_number": 12,
+      "floor": "10",
+      "protocol": "CoAP",
+      "parent_id": "c6d26f44-a6f3-405a-b214-ff44cdd00946",
+      "building": "b01",
+      "gateway": "floor-10",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "c9d01b41-edfb-42b5-a692-04ff5f4f7592",
+    "name": "Room b01-f10-r013",
+    "type": "room",
+    "label": "Room b01-f10-r013",
+    "additional_info": {
+      "room_id": "b01-f10-r013",
+      "room_number": 13,
+      "floor": "10",
+      "protocol": "CoAP",
+      "parent_id": "c6d26f44-a6f3-405a-b214-ff44cdd00946",
+      "building": "b01",
+      "gateway": "floor-10",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "889d2d6a-d018-4485-bd26-c55fb8a7d5c6",
+    "name": "Room b01-f10-r014",
+    "type": "room",
+    "label": "Room b01-f10-r014",
+    "additional_info": {
+      "room_id": "b01-f10-r014",
+      "room_number": 14,
+      "floor": "10",
+      "protocol": "CoAP",
+      "parent_id": "c6d26f44-a6f3-405a-b214-ff44cdd00946",
+      "building": "b01",
+      "gateway": "floor-10",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "81d59e57-a57c-43e1-9bb5-1d20ac76e799",
+    "name": "Room b01-f10-r015",
+    "type": "room",
+    "label": "Room b01-f10-r015",
+    "additional_info": {
+      "room_id": "b01-f10-r015",
+      "room_number": 15,
+      "floor": "10",
+      "protocol": "CoAP",
+      "parent_id": "c6d26f44-a6f3-405a-b214-ff44cdd00946",
+      "building": "b01",
+      "gateway": "floor-10",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "997126ed-b8ff-487c-84e1-53925b37acc2",
+    "name": "Room b01-f10-r016",
+    "type": "room",
+    "label": "Room b01-f10-r016",
+    "additional_info": {
+      "room_id": "b01-f10-r016",
+      "room_number": 16,
+      "floor": "10",
+      "protocol": "CoAP",
+      "parent_id": "c6d26f44-a6f3-405a-b214-ff44cdd00946",
+      "building": "b01",
+      "gateway": "floor-10",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "d35b0355-bb70-4fb2-97e9-30a6d66623d9",
+    "name": "Room b01-f10-r017",
+    "type": "room",
+    "label": "Room b01-f10-r017",
+    "additional_info": {
+      "room_id": "b01-f10-r017",
+      "room_number": 17,
+      "floor": "10",
+      "protocol": "CoAP",
+      "parent_id": "c6d26f44-a6f3-405a-b214-ff44cdd00946",
+      "building": "b01",
+      "gateway": "floor-10",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "a1a05c54-6f74-48ad-a7b3-f24479f2e939",
+    "name": "Room b01-f10-r018",
+    "type": "room",
+    "label": "Room b01-f10-r018",
+    "additional_info": {
+      "room_id": "b01-f10-r018",
+      "room_number": 18,
+      "floor": "10",
+      "protocol": "CoAP",
+      "parent_id": "c6d26f44-a6f3-405a-b214-ff44cdd00946",
+      "building": "b01",
+      "gateway": "floor-10",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "4c647ce5-d510-44e7-a31e-ced08a7d3c87",
+    "name": "Room b01-f10-r019",
+    "type": "room",
+    "label": "Room b01-f10-r019",
+    "additional_info": {
+      "room_id": "b01-f10-r019",
+      "room_number": 19,
+      "floor": "10",
+      "protocol": "CoAP",
+      "parent_id": "c6d26f44-a6f3-405a-b214-ff44cdd00946",
+      "building": "b01",
+      "gateway": "floor-10",
+      "created_timestamp": 1777532533183
+    }
+  },
+  {
+    "id": "4559dffe-decd-45e0-838f-00650f52a77f",
+    "name": "Room b01-f10-r020",
+    "type": "room",
+    "label": "Room b01-f10-r020",
+    "additional_info": {
+      "room_id": "b01-f10-r020",
+      "room_number": 20,
+      "floor": "10",
+      "protocol": "CoAP",
+      "parent_id": "c6d26f44-a6f3-405a-b214-ff44cdd00946",
+      "building": "b01",
+      "gateway": "floor-10",
+      "created_timestamp": 1777532533183
+    }
+  }
+]

@@ -1,0 +1,270 @@
+[
+  {
+    "id": "phase2-floor-03-tab",
+    "type": "tab",
+    "label": "Phase 2 - Floor 03 Gateway",
+    "disabled": false,
+    "info": "Enterprise-grade Floor 03 Gateway with MQTT\u2194CoAP translation, edge thinning, and QoS 2/CON support"
+  },
+  {
+    "id": "mqtt-broker-config-03",
+    "type": "mqtt-broker",
+    "name": "HiveMQ Enterprise Broker - Floor 03",
+    "broker": "hivemq",
+    "port": "1883",
+    "tls": "",
+    "clientid": "gateway-floor-03",
+    "autoConnect": true,
+    "credentials": {
+      "username": "gateway_floor_03",
+      "password": "secure_pass_floor_03"
+    },
+    "usetls": false,
+    "protocol": "mqtt",
+    "keepalive": "60",
+    "cleansession": false,
+    "birthTopic": "campus/b01/f03/gateway/status",
+    "birthQos": "2",
+    "birthPayload": "{\"status\":\"ONLINE\",\"gateway\":\"floor-03\",\"timestamp\":${timestamp}}",
+    "closeTopic": "campus/b01/f03/gateway/status",
+    "closeQos": "2",
+    "closePayload": "{\"status\":\"OFFLINE\",\"gateway\":\"floor-03\",\"reason\":\"graceful_shutdown\",\"timestamp\":${timestamp}}",
+    "willTopic": "campus/b01/f03/gateway/status",
+    "willQos": "2",
+    "willPayload": "{\"status\":\"OFFLINE\",\"gateway\":\"floor-03\",\"reason\":\"unexpected_disconnect\",\"timestamp\":${timestamp}}",
+    "sessionExpiry": ""
+  },
+  {
+    "id": "mqtt-telemetry-sub-03",
+    "type": "mqtt in",
+    "z": "phase2-floor-03-tab",
+    "name": "MQTT Telemetry - Floor 03",
+    "topic": "campus/b01/f03/r00[1-9]/telemetry",
+    "qos": "1",
+    "datatype": "json",
+    "broker": "mqtt-broker-config-03",
+    "nl": false,
+    "rap": false,
+    "inputs": 0,
+    "x": 150,
+    "y": 100,
+    "wires": [
+      [
+        "mqtt-telemetry-parser-03",
+        "edge-aggregator-03"
+      ]
+    ]
+  },
+  {
+    "id": "mqtt-commands-sub-03",
+    "type": "mqtt in",
+    "z": "phase2-floor-03-tab",
+    "name": "MQTT Commands (QoS 2) - Floor 03",
+    "topic": "campus/b01/f03/r00[1-9]/cmd",
+    "qos": "2",
+    "datatype": "json",
+    "broker": "mqtt-broker-config-03",
+    "nl": false,
+    "rap": false,
+    "inputs": 0,
+    "x": 150,
+    "y": 200,
+    "wires": [
+      [
+        "command-router-03"
+      ]
+    ]
+  },
+  {
+    "id": "mqtt-telemetry-parser-03",
+    "type": "function",
+    "z": "phase2-floor-03-tab",
+    "name": "Parse MQTT Telemetry - Floor 03",
+    "func": "// Parse MQTT telemetry for Floor 03\\nconst telemetry = msg.payload;\\nconst topic_parts = msg.topic.split('/');\\n\\nmsg.enriched = {\\n  protocol: 'MQTT',\\n  gateway: 'floor-03',\\n  floor: '03',\\n  room_id: topic_parts[3],\\n  timestamp: telemetry.timestamp || Date.now(),\\n  temperature: telemetry.temperature,\\n  humidity: telemetry.humidity || 0,\\n  occupancy: telemetry.occupancy || false,\\n  hvac_mode: telemetry.hvac_mode || 'OFF',\\n  lighting_level: telemetry.lighting_level || 0\\n};\\n\\nreturn msg;",
+    "outputs": 1,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 400,
+    "y": 100,
+    "wires": [
+      [
+        "thingsboard-publisher-03"
+      ]
+    ]
+  },
+  {
+    "id": "thingsboard-publisher-03",
+    "type": "http request",
+    "z": "phase2-floor-03-tab",
+    "name": "Publish to ThingsBoard - Floor 03",
+    "method": "POST",
+    "ret": "obj",
+    "paytoqs": "ignore",
+    "url": "http://thingsboard:9090/api/v1/telemetry",
+    "tls": "",
+    "persist": false,
+    "proxy": "",
+    "authType": "",
+    "senderr": false,
+    "x": 650,
+    "y": 100,
+    "wires": [
+      [
+        "debug-thingsboard-03"
+      ]
+    ]
+  },
+  {
+    "id": "debug-thingsboard-03",
+    "type": "debug",
+    "z": "phase2-floor-03-tab",
+    "name": "Debug ThingsBoard - Floor 03",
+    "active": true,
+    "tosidebar": true,
+    "console": false,
+    "tostatus": false,
+    "complete": "payload",
+    "targetType": "msg",
+    "statusVal": "",
+    "statusType": "auto",
+    "x": 900,
+    "y": 100,
+    "wires": []
+  },
+  {
+    "id": "command-router-03",
+    "type": "switch",
+    "z": "phase2-floor-03-tab",
+    "name": "Route Commands - Floor 03",
+    "property": "payload",
+    "propertyType": "msg",
+    "rules": [
+      {
+        "t": "hask",
+        "v": "hvac",
+        "vt": "msg"
+      },
+      {
+        "t": "hask",
+        "v": "lighting_dimmer",
+        "vt": "msg"
+      },
+      {
+        "t": "else"
+      }
+    ],
+    "checkall": "true",
+    "repair": false,
+    "outputs": 3,
+    "x": 400,
+    "y": 200,
+    "wires": [
+      [
+        "hvac-handler-03"
+      ],
+      [
+        "lighting-handler-03"
+      ],
+      [
+        "generic-handler-03"
+      ]
+    ]
+  },
+  {
+    "id": "hvac-handler-03",
+    "type": "function",
+    "z": "phase2-floor-03-tab",
+    "name": "HVAC Command Handler - Floor 03",
+    "func": "// Process HVAC commands for Floor 03\\nconst room_id = msg.topic.split('/')[3];\\nmsg.command = {\\n  hvac_mode: msg.payload.hvac.toUpperCase(),\\n  timestamp: Date.now()\\n};\\nmsg.target_room = room_id;\\nreturn msg;",
+    "outputs": 1,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 650,
+    "y": 150,
+    "wires": [
+      [
+        "coap-translator-03"
+      ]
+    ]
+  },
+  {
+    "id": "edge-aggregator-03",
+    "type": "function",
+    "z": "phase2-floor-03-tab",
+    "name": "Edge Intelligence - Floor 03",
+    "func": "// Edge intelligence for Floor 03\\nconst context = this || {};\\nif (!context.floorData) {\\n  context.floorData = {\\n    temperatures: [],\\n    humidity: [],\\n    occupancy: [],\\n    lastReset: Date.now()\\n  };\\n}\\n\\nconst now = Date.now();\\nconst data = context.floorData;\\n\\ndata.temperatures.push(msg.payload.temperature);\\ndata.humidity.push(msg.payload.humidity || 0);\\ndata.occupancy.push(msg.payload.occupancy ? 1 : 0);\\n\\nif (now - data.lastReset >= 60000) {\\n  const avgTemp = data.temperatures.reduce((a, b) => a + b, 0) / data.temperatures.length;\\n  const avgHumidity = data.humidity.reduce((a, b) => a + b, 0) / data.humidity.length;\\n  const avgOccupancy = data.occupancy.reduce((a, b) => a + b, 0) / data.occupancy.length;\\n  \\n  msg.aggregated = {\\n    floor: '03',\\n    timestamp: now,\\n    avg_temperature: Math.round(avgTemp * 10) / 10,\\n    avg_humidity: Math.round(avgHumidity * 10) / 10,\\n    avg_occupancy: Math.round(avgOccupancy * 100),\\n    sample_count: data.temperatures.length\\n  };\\n  \\n  data.temperatures = [];\\n  data.humidity = [];\\n  data.occupancy = [];\\n  data.lastReset = now;\\n  \\n  return msg;\\n}\\n\\nreturn null;",
+    "outputs": 1,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 400,
+    "y": 450,
+    "wires": [
+      [
+        "aggregated-debug-03"
+      ]
+    ]
+  },
+  {
+    "id": "aggregated-debug-03",
+    "type": "debug",
+    "z": "phase2-floor-03-tab",
+    "name": "Debug Aggregated - Floor 03",
+    "active": true,
+    "tosidebar": true,
+    "console": false,
+    "tostatus": false,
+    "complete": "aggregated",
+    "targetType": "msg",
+    "statusVal": "",
+    "statusType": "auto",
+    "x": 650,
+    "y": 450,
+    "wires": []
+  },
+  {
+    "id": "coap-translator-03",
+    "type": "coap request",
+    "z": "phase2-floor-03-tab",
+    "name": "MQTT to CoAP PUT - Floor 03",
+    "method": "PUT",
+    "url": "coap://localhost:5683/actuators",
+    "payload": "msg.command",
+    "contentType": "application/json",
+    "confirmable": true,
+    "observe": false,
+    "block1": false,
+    "block2": false,
+    "size1": 1024,
+    "size2": 1024,
+    "x": 900,
+    "y": 150,
+    "wires": [
+      [
+        "debug-coap-03"
+      ]
+    ]
+  },
+  {
+    "id": "debug-coap-03",
+    "type": "debug",
+    "z": "phase2-floor-03-tab",
+    "name": "Debug CoAP - Floor 03",
+    "active": true,
+    "tosidebar": true,
+    "console": false,
+    "tostatus": false,
+    "complete": "payload",
+    "targetType": "msg",
+    "statusVal": "",
+    "statusType": "auto",
+    "x": 1150,
+    "y": 150,
+    "wires": []
+  }
+]

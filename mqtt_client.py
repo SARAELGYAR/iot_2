@@ -3,6 +3,7 @@ import gmqtt
 import asyncio
 import json
 import logging
+import time
 
 BROKER = "localhost"
 PORT = 1883
@@ -11,18 +12,34 @@ class MQTTHandler:
     def __init__(self, client_id, room=None):
         self.client = gmqtt.Client(client_id)
         self.room = room
+        self.client_id = client_id
         self.client.on_message = self.on_message
         self.client.on_connect = self.on_connect
         self.client.on_disconnect = self.on_disconnect
         
-        # Set Last Will and Testament
+        # Extract floor and room info from client_id for proper LWT topic
+        parts = client_id.split('-')
+        if len(parts) >= 4:
+            building_id = parts[1]; floor_part = parts[2]; room_part = parts[3]; floor_num = floor_part[1:]; room_id = f"{building_id}-{floor_part}-{room_part}"
+            floor_num = floor_part[1:]
+        else:
+            floor_num = "01"
+            
+        # Set Last Will and Testament with proper topic structure
         self.client.set_config({
             'will_message': {
-                'topic': f'campus/b01/f01/{client_id}/status',
-                'payload': json.dumps({'status': 'OFFLINE', 'timestamp': 0}),
+                'topic': f'campus/b01/f{floor_num}/{room_id}/status',
+                'payload': json.dumps({
+                    'status': 'OFFLINE', 
+                    'timestamp': int(time.time()),
+                    'client_id': client_id,
+                    'reason': 'unexpected_disconnect'
+                }),
                 'qos': 1,
                 'retain': True
-            }
+            },
+            'keepalive': 60,  # 60 second keepalive
+            'clean_session': False  # Persistent session
         })
 
     async def connect(self):

@@ -1,0 +1,119 @@
+[
+  {
+    "id": "c61aef6c-786a-4e6c-b7f6-3749893a6c1f",
+    "title": "IoT Campus Overview",
+    "description": "Real-time overview of the entire IoT campus",
+    "image": null,
+    "mobile_hide": false,
+    "mobile_order": 0,
+    "configuration": {
+      "widgets": [
+        {
+          "id": "d1cef729-acc4-4d27-ad86-79c964719ca3",
+          "type": "timeseries",
+          "title": "Campus Temperature Overview",
+          "config": {
+            "datasources": [
+              {
+                "type": "entity",
+                "entityType": "DEVICE",
+                "dataKeys": [
+                  {
+                    "name": "temperature",
+                    "type": "timeseries",
+                    "label": "Temperature (\u00b0C)",
+                    "color": "#4caf50"
+                  }
+                ]
+              }
+            ],
+            "timewindow": {
+              "realtime": {
+                "timewindowMs": 60000
+              }
+            },
+            "settings": {
+              "showTooltip": true,
+              "showLegend": true,
+              "useAdvancedFunc": false
+            }
+          },
+          "sizeX": 8,
+          "sizeY": 6,
+          "row": 0,
+          "col": 0
+        },
+        {
+          "id": "22eeeec7-1ce5-47ef-9660-db4aff8032a1",
+          "type": "entities",
+          "title": "Room Status Grid",
+          "config": {
+            "entities": {
+              "type": "entity",
+              "entityType": "DEVICE"
+            },
+            "columns": [
+              {
+                "name": "name",
+                "label": "Room",
+                "width": "20%"
+              },
+              {
+                "name": "temperature",
+                "label": "Temperature",
+                "width": "15%"
+              },
+              {
+                "name": "occupancy",
+                "label": "Occupancy",
+                "width": "10%"
+              },
+              {
+                "name": "hvac_mode",
+                "label": "HVAC",
+                "width": "10%"
+              },
+              {
+                "name": "last_update",
+                "label": "Last Update",
+                "width": "20%"
+              },
+              {
+                "name": "status",
+                "label": "Status",
+                "width": "15%"
+              }
+            ]
+          },
+          "sizeX": 12,
+          "sizeY": 8,
+          "row": 6,
+          "col": 0
+        },
+        {
+          "id": "1fbf18d3-eca0-474c-86e1-077f3e939f59",
+          "type": "alarm",
+          "title": "Active Alerts",
+          "config": {
+            "alarms": {
+              "type": "entity",
+              "entityType": "DEVICE"
+            },
+            "displayType": "table",
+            "alarmStatusFilter": {
+              "statusList": [
+                "ACTIVE_UNACK",
+                "ACTIVE_ACK"
+              ]
+            }
+          },
+          "sizeX": 12,
+          "sizeY": 4,
+          "row": 14,
+          "col": 0
+        }
+      ]
+    },
+    "created_timestamp": 1777532533315
+  }
+]

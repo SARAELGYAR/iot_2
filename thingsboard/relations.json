@@ -1,0 +1,7189 @@
+[
+  {
+    "id": "c4b35e1f-c3d4-4d4e-b6df-1a467ba99892",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "51016f85-7805-43af-8a11-e162e59129e5"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "fe717eed-5c4e-4df8-a44d-41b375619c89"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "910d7bf8-162e-4eb6-b5f9-3012820f2992",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "fe717eed-5c4e-4df8-a44d-41b375619c89"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3b35f4e1-14e5-44e5-8f9d-b200bc21a133"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "44c5ca7c-5b20-44e6-847e-1c3b0c04c2cd",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "53cf9b6d-0724-4b5e-9fb4-0ba602aeee70"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "ef124f5e-fdd5-4b80-874b-af5c8cabb000"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "9b9acf4c-68ca-4d1e-af30-00a2eecf58bd",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "ef124f5e-fdd5-4b80-874b-af5c8cabb000"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3b35f4e1-14e5-44e5-8f9d-b200bc21a133"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "58d7a650-9019-48f4-8d35-eed12827274d",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "cf44dc7e-a3d1-4590-ac03-0aa77dbaabf6"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "de047bac-8359-431a-b266-62a4665b5359"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "8b146ee9-822c-4511-95c8-85afe1b4820b",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "de047bac-8359-431a-b266-62a4665b5359"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3b35f4e1-14e5-44e5-8f9d-b200bc21a133"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "b96460ba-08d3-4edc-8751-75fef17c6963",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "14e7babf-7ce2-4ce2-abea-59088f032bcd"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "8d2912b9-d7a8-44c7-8f21-4a66dcbb5574"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "0efef1cf-de8f-4a63-90e7-cd3e3e9ea671",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "8d2912b9-d7a8-44c7-8f21-4a66dcbb5574"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3b35f4e1-14e5-44e5-8f9d-b200bc21a133"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "2760fafd-2e29-438a-ab94-9cda743a49fe",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "0c184e2f-77fc-4090-8971-f190a1eb10c1"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "61ee51e4-eb36-46db-a87a-791eb69308d2"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "ef51fa43-b70d-48be-91f7-7f653d47182d",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "61ee51e4-eb36-46db-a87a-791eb69308d2"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3b35f4e1-14e5-44e5-8f9d-b200bc21a133"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "331a3e58-c8ce-4b14-a040-f05cbeed95dc",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "90d0535e-bb95-49d7-a5fc-a1cbde243f68"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "d57319f7-2745-4c3a-9ad7-eebc2c21277e"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "ae8a4871-c59e-4816-a845-3831a4f96336",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "d57319f7-2745-4c3a-9ad7-eebc2c21277e"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3b35f4e1-14e5-44e5-8f9d-b200bc21a133"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "bebf62b9-2ce4-4bba-8c93-01cb4c74f9ee",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "43e3c542-da1c-4377-8dcb-fd496d521283"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "660155ce-6309-46c9-a1ac-5708f46f0845"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "4fd20256-de0e-4240-807d-a4b5eec85cfb",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "660155ce-6309-46c9-a1ac-5708f46f0845"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3b35f4e1-14e5-44e5-8f9d-b200bc21a133"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "e96778e3-f284-432e-beda-f1b4327bee52",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "2f06ca8d-1cba-4914-858a-ae7a9a7ec236"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "fb3ddc13-e8ed-4776-94ca-d217a17469a2"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "3f91de9d-f8a1-4113-aeaa-81c4e6125cc2",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "fb3ddc13-e8ed-4776-94ca-d217a17469a2"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3b35f4e1-14e5-44e5-8f9d-b200bc21a133"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "9d4a795b-c80d-40c7-8780-3361c5174754",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "dc9fbee1-98c7-42fa-ad38-fa00ef520a82"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "8db8fd21-4b0e-4848-b2d8-a419c74c7ff4"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "b47fb2f6-5986-4aee-8272-24d501cfe5c8",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "8db8fd21-4b0e-4848-b2d8-a419c74c7ff4"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3b35f4e1-14e5-44e5-8f9d-b200bc21a133"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "048448df-4a69-4574-8c3e-417bf0c08593",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "ef404cb5-5731-4677-87fd-21f73c0d90f8"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "0ce10506-0f55-40ba-853a-751cc4a0d6c3"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "6cbdf1db-c503-48b8-9d62-1aa43c0df07e",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "0ce10506-0f55-40ba-853a-751cc4a0d6c3"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3b35f4e1-14e5-44e5-8f9d-b200bc21a133"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "16471f46-75fa-452c-9031-f4c9e145a7d2",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "407cf867-6412-4d21-b706-f28c75553131"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "df2b084c-5009-4b49-9f18-88e6aa620596"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "8afe6b4e-5ac5-453f-819f-c08828ca2c4a",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "df2b084c-5009-4b49-9f18-88e6aa620596"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3b35f4e1-14e5-44e5-8f9d-b200bc21a133"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "6b1e6d0c-6134-42d4-a837-65d5c62f43c4",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "56544c0e-48cc-4d77-b97f-279e11b3d745"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "330c74df-30ea-48ed-bfd3-fcf4f278395f"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "e77de9db-a4ec-49a8-8c5b-3d0a2a38508a",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "330c74df-30ea-48ed-bfd3-fcf4f278395f"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3b35f4e1-14e5-44e5-8f9d-b200bc21a133"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "6050ee5b-6ddd-41da-a133-ba1060370d33",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "03f86052-c369-4579-88ac-d7c078af1eaf"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "f4a885b0-0e0b-47c3-9946-01faa9182aca"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "c2cff9f2-bd9a-4294-b315-8a2b5a3c3857",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "f4a885b0-0e0b-47c3-9946-01faa9182aca"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3b35f4e1-14e5-44e5-8f9d-b200bc21a133"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "26fe51d0-4c55-4384-ab04-3b9795fa830f",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "ed3d4bc0-43ab-4aaa-81ed-341964129832"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "92ab8b9b-a38a-43dc-8b42-ca8bb34572d1"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "dd8742c6-00d9-4692-ac55-834b2bd56779",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "92ab8b9b-a38a-43dc-8b42-ca8bb34572d1"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3b35f4e1-14e5-44e5-8f9d-b200bc21a133"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "27d07dc0-796f-42c5-aedc-5e5b0a7d77de",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "94203b18-60c5-4b44-b663-64d4b43b5a39"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "139fae82-35e5-4143-8a67-e021fb3662bc"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "d07230b0-6f7a-4ecb-83b6-06568c3c8769",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "139fae82-35e5-4143-8a67-e021fb3662bc"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3b35f4e1-14e5-44e5-8f9d-b200bc21a133"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "0c27312f-ef11-4d30-a1c0-43f45bf65027",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "053d9dd2-9baf-4444-8c20-f5429c70b08c"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "e1f4f5b4-14b3-467c-8e9f-8fffd7bfd653"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "66fa06a2-adbc-40ca-be09-dcae70f8c9c5",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "e1f4f5b4-14b3-467c-8e9f-8fffd7bfd653"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3b35f4e1-14e5-44e5-8f9d-b200bc21a133"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "22eca7c4-32b5-4952-a6cd-b4ed759acb7c",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "21d7c60d-e15b-440b-abc3-761aae8d78a5"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "dade7046-3830-4c09-80da-ee3e625cba9b"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "f91eb50c-5a4c-4109-8563-68144b37fdb8",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "dade7046-3830-4c09-80da-ee3e625cba9b"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3b35f4e1-14e5-44e5-8f9d-b200bc21a133"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "d2e292dd-01b9-40eb-8003-0573332fc450",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "e24ff1e6-c80d-409c-aac6-f8653941d440"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "136f26ee-a9a0-4ef4-b56e-5c230b8394fe"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "f9fbac44-7f54-4516-a86a-2c65f9d9ecdd",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "136f26ee-a9a0-4ef4-b56e-5c230b8394fe"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3b35f4e1-14e5-44e5-8f9d-b200bc21a133"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "ae6b442b-5da5-499c-9c5a-3df3bc71e967",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "5af31fa5-8d39-43d7-97bd-fc980210c561"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "628a62e8-ac7b-43df-9a37-a6af5cc04dea"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "08aeff3c-fc65-4bbf-b215-fac4c8342cb5",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "628a62e8-ac7b-43df-9a37-a6af5cc04dea"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3b35f4e1-14e5-44e5-8f9d-b200bc21a133"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "435cf460-b2d0-42b6-bd42-406336030eb7",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "5ed19ffc-ec96-479d-99c7-876d6b60cf4f"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "2ba81420-0845-4ab3-9817-db11d21c9497"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "35cc4b80-fe39-42b8-851a-7aceb83cdb53",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "2ba81420-0845-4ab3-9817-db11d21c9497"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3b35f4e1-14e5-44e5-8f9d-b200bc21a133"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "ecc3aa80-c5d0-4b30-9b2d-00d5416d8d68",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "7fe9396b-d18b-4bb0-8e06-13066014a04f"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "51241ba5-c8c7-430d-9e6e-4835ac159179"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "86974651-366a-4b0e-bec2-da47689e7717",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "51241ba5-c8c7-430d-9e6e-4835ac159179"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "b462465d-78b4-415e-8c61-811c3120da2b"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "bcd080b8-0d58-4e5a-a6d1-96eb685a456a",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "518a2a1c-6ac7-42eb-9cfc-c098defe0103"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3fead07a-0785-4960-9ea2-69f96a4a0ced"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "514ddac1-3737-4710-9608-05631848df9e",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "3fead07a-0785-4960-9ea2-69f96a4a0ced"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "b462465d-78b4-415e-8c61-811c3120da2b"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "91e14145-08b4-4cb7-8073-e9ae124532ac",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "443021a9-b84e-422a-9cf4-720aa0a0910a"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "848b9905-49b4-4615-ace0-bfc721c50a7d"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "18f7768e-edb8-445d-965a-45801733340b",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "848b9905-49b4-4615-ace0-bfc721c50a7d"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "b462465d-78b4-415e-8c61-811c3120da2b"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533229
+    }
+  },
+  {
+    "id": "2aebf1b3-2105-4eb0-9fd8-1950136b8a6e",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "182d5d15-babe-4e06-8bd8-77f5c0388209"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "b1982cae-5e44-448c-a2b0-9baf403c3a24"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "068dab95-67c0-40d2-bb4b-4c10009da39e",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "b1982cae-5e44-448c-a2b0-9baf403c3a24"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "b462465d-78b4-415e-8c61-811c3120da2b"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "b75e90be-d815-49cf-93e1-8e59f646cdad",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "1d3cf762-12f8-4e7a-b95d-356bf2457672"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "d125b94b-e482-418c-85fd-3e73c3eea6a1"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "cc47523c-7318-4557-9101-d7a972e38000",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "d125b94b-e482-418c-85fd-3e73c3eea6a1"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "b462465d-78b4-415e-8c61-811c3120da2b"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "de8c8215-eca4-4cc0-b552-2306e48bc839",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "3597fb98-3218-4db7-a957-1fbf6b766653"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "1769d5a4-9fee-438c-9110-048f03825ffe"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "623fb4d0-bf74-4c94-b750-c9511a208ac7",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "1769d5a4-9fee-438c-9110-048f03825ffe"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "b462465d-78b4-415e-8c61-811c3120da2b"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "0fb78d34-9d05-49f6-aee1-a0e2ad6f1116",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "883ae4a3-7c31-489b-b0dd-fe433419be79"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "a55554bb-00bc-42a7-9458-cac495265c9b"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "f1649c65-b7d4-40e8-b54a-5aeffce0122f",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "a55554bb-00bc-42a7-9458-cac495265c9b"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "b462465d-78b4-415e-8c61-811c3120da2b"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "0bc2c2d3-3f8c-413c-b291-b08007bac793",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "8276f0c1-9327-44e8-a069-42bfe5008f3c"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "da8d0654-69dd-47fb-80b9-cda8627739a4"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "c24c6c32-66ee-4eeb-8889-c3a0683d7377",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "da8d0654-69dd-47fb-80b9-cda8627739a4"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "b462465d-78b4-415e-8c61-811c3120da2b"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "e0fc7e92-7697-4374-9baf-d13b9443e648",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "e99af4fc-ec1e-4e48-9cf8-2d9826dda8b1"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6039ab7e-da53-4bbd-a1e3-5527f289f69d"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "27e84ff5-a7cb-4737-9593-b7aa3e1a775d",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "6039ab7e-da53-4bbd-a1e3-5527f289f69d"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "b462465d-78b4-415e-8c61-811c3120da2b"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "74cb8fbe-8d71-4bf7-8e41-19d9ec8e9abc",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "055d373e-54c4-480c-90c3-7781a4aed912"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "f30b4ae2-82c2-4ec0-8edc-def4d8553bd9"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "97390284-97d7-4736-b06d-8fa5aedc12ea",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "f30b4ae2-82c2-4ec0-8edc-def4d8553bd9"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "b462465d-78b4-415e-8c61-811c3120da2b"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "1c87fcbd-ecc0-4e3a-a22e-b9ed32c3f689",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "bfb95610-9a62-4139-aa97-4c4aa260e601"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "97d8b1d7-2ef0-4ccc-8a71-c236d5a58424"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "d32ad9ce-9d1f-4cef-a7f5-b5b866fd15f2",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "97d8b1d7-2ef0-4ccc-8a71-c236d5a58424"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "b462465d-78b4-415e-8c61-811c3120da2b"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "fae00b4f-ddcb-4db6-b7ab-5cb2f86b000c",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "389cffb9-47f8-4bc7-bf96-ba2f129e3c4e"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "dab19316-7a96-4b5b-98e1-a247e883e817"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "5ff6688f-972e-4acf-92f8-80eaa758788a",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "dab19316-7a96-4b5b-98e1-a247e883e817"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "b462465d-78b4-415e-8c61-811c3120da2b"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "1057ca12-e769-448a-8a99-917291c1d42b",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "2896bd6d-f07d-4fe1-9fc8-0ac9be4d9a40"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "fd5eaa64-6166-4e72-b104-a69287013afd"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "f04d36a8-d177-4d93-b09d-9ae8be4a02e3",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "fd5eaa64-6166-4e72-b104-a69287013afd"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "b462465d-78b4-415e-8c61-811c3120da2b"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "45c1cb0e-036f-4ae6-b596-334ff505d2a2",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "3a4a0719-beb9-4a3a-819e-4203a1e861fb"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "de1cf11e-81ec-44e8-84cc-b106b438f11a"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "7b5c6bd6-dd36-4fc0-b994-b41759610e9d",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "de1cf11e-81ec-44e8-84cc-b106b438f11a"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "b462465d-78b4-415e-8c61-811c3120da2b"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "731fc153-d7b3-4ec2-9070-4e12eb0b8111",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "61c1452a-c947-42b9-8896-353f39c897a2"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "ffb430c7-2fb1-4a0e-af39-ca740757085b"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "b05be433-f565-4933-a246-24ad1f24cb5c",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "ffb430c7-2fb1-4a0e-af39-ca740757085b"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "b462465d-78b4-415e-8c61-811c3120da2b"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "f8530a4d-26a4-4581-9db7-412fa3584fe3",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "cacb3038-2830-4a07-b23a-5f5ab9d94b25"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "0a71ad5c-d6ed-44bb-8d33-c2423b602883"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "15148f42-0429-409f-915e-9624bfa05984",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "0a71ad5c-d6ed-44bb-8d33-c2423b602883"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "b462465d-78b4-415e-8c61-811c3120da2b"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "5a14b95f-a8fd-4f63-acc3-41a5f8605063",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "d2ae48b2-8ed2-458a-8836-346e915b8ed3"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "49ba22af-3646-416c-a41f-0d825a09cc9e"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "702873e8-b41a-4502-ad22-176dcd747898",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "49ba22af-3646-416c-a41f-0d825a09cc9e"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "b462465d-78b4-415e-8c61-811c3120da2b"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "f604768b-b498-4f64-8589-31850de39d78",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "ca2b6895-b639-4c59-8817-2c0752a8fbfb"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "aec7546e-63f7-4287-a4d1-9408c9d273b4"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "9df4daa5-18b7-468f-8796-b3a934030821",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "aec7546e-63f7-4287-a4d1-9408c9d273b4"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "b462465d-78b4-415e-8c61-811c3120da2b"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "76fd52b6-41a8-4323-9762-64eac4fbdcbd",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "8c1465b6-edd7-46be-b2f3-f9656665010a"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "09aebe3c-73d1-408e-9d79-ed16ee232e0f"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "5efe558b-3ff1-4b8e-979c-ff52ab8c7c32",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "09aebe3c-73d1-408e-9d79-ed16ee232e0f"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "b462465d-78b4-415e-8c61-811c3120da2b"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "a9e16a51-19a2-42ee-b0f8-61b7e00a302a",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "daf6a185-c990-4d3a-815b-72745258047a"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "e6dace93-dfcf-4f69-916f-a02f08aa8245"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "37e4dc11-d1f1-4486-a3c3-9f3b5a24e768",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "e6dace93-dfcf-4f69-916f-a02f08aa8245"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "b462465d-78b4-415e-8c61-811c3120da2b"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "3a329873-c10a-4cfc-bde1-1b1e0053abd7",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "1de9d91b-9f7e-4752-adc6-b48f63f70cf1"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "253c0d0f-6ab7-47fe-8079-b6e8562aa4df"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "e8c62d1a-a5cb-4c41-bf73-ea55a5c42e57",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "253c0d0f-6ab7-47fe-8079-b6e8562aa4df"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "9ef7988d-ce5c-432d-ac38-f39259d020d2"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "bcef6c7d-8c52-4f39-aa4d-19c25c32fc80",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "d49b72bf-3013-45f2-a4ff-54d0336312ef"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "ef740d4d-c631-4cd4-b4bb-42e2037475bf"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "8cc1ebcd-c970-4953-bb53-31d2e1789cb7",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "ef740d4d-c631-4cd4-b4bb-42e2037475bf"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "9ef7988d-ce5c-432d-ac38-f39259d020d2"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "38bcbd66-8381-4641-b6f1-ab027ff3a048",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "2554698e-6632-4bb7-bfa6-e3c1f2c766d5"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "80320916-9484-4f17-a534-99b9b92249a6"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "59c21bb5-6a40-43ca-b6d4-a4dc6f788020",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "80320916-9484-4f17-a534-99b9b92249a6"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "9ef7988d-ce5c-432d-ac38-f39259d020d2"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "28b5308f-cfd6-440c-b8c6-0b4f41907282",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "4fb5b56e-d786-4298-87d8-22de4e5f1b41"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "0b864b62-a3dc-438a-b76c-dd73c95ae9fc"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "f7d304cb-3fca-4297-ab97-9b0215b1edc0",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "0b864b62-a3dc-438a-b76c-dd73c95ae9fc"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "9ef7988d-ce5c-432d-ac38-f39259d020d2"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "b3e9fed6-e7ca-46e2-8e0e-5e2eb1297528",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "2379a1e3-ddfe-41de-b92d-0d327e32c0ae"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "609302df-b555-4c20-87ba-d0300e7c4b0f"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "616dc65c-f5f6-4be2-89eb-0026d8134bc0",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "609302df-b555-4c20-87ba-d0300e7c4b0f"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "9ef7988d-ce5c-432d-ac38-f39259d020d2"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "67a3aca9-10d5-4c4a-8062-d36fa2ba777b",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "509cc7d6-a906-428a-ba82-2d9543004fa8"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "2f820536-212e-4ae8-9c0b-7cfe8f949193"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "87ecd759-13b6-4864-8b03-51e0ff48d0da",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "2f820536-212e-4ae8-9c0b-7cfe8f949193"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "9ef7988d-ce5c-432d-ac38-f39259d020d2"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "57d4de9d-ae52-4582-a81b-543d880e0701",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "b5fe105a-0707-4e49-b109-3988e5fddf79"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "1e1a8ae5-a36b-4203-8483-2fd7645b20e3"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "b0353173-728f-4a15-a1c2-4e75e3f880cb",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "1e1a8ae5-a36b-4203-8483-2fd7645b20e3"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "9ef7988d-ce5c-432d-ac38-f39259d020d2"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "8a4db246-3a87-4b7c-8f41-0c1e3258084e",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "158582c3-085f-4d57-aacf-86ffec1d87de"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "57349e1d-b723-4eea-9b73-307a526ddccd"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "6e753f3b-4632-42bf-a736-d7ea2a1ba54e",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "57349e1d-b723-4eea-9b73-307a526ddccd"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "9ef7988d-ce5c-432d-ac38-f39259d020d2"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "69d141f8-3ea3-4505-9f95-babd8ab2ddcf",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "bede31eb-d98e-496f-a2ba-20ea2dc7b8b1"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "cadf675d-aa85-4f99-8ab3-061e273271af"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "903f0415-c0f9-445b-8896-63a3085d3829",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "cadf675d-aa85-4f99-8ab3-061e273271af"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "9ef7988d-ce5c-432d-ac38-f39259d020d2"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "4339c09e-ad22-4182-8268-78c7272b23ad",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "6fb887ed-d80f-4816-87d4-23fa6c04e038"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3ca14ac0-4344-43e5-8de3-820c12db5374"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "cc7058b5-dc10-4bf6-8e39-df68e3a57440",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "3ca14ac0-4344-43e5-8de3-820c12db5374"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "9ef7988d-ce5c-432d-ac38-f39259d020d2"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "931adc19-30ed-4799-be33-d28d9c896402",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "be68254b-d9d5-405a-a71f-1b55b09b3f56"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6a0550c4-7c3a-4bed-91ff-898d26397043"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "f7799f87-25b4-4a15-90a1-d4e65ab97f7a",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "6a0550c4-7c3a-4bed-91ff-898d26397043"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "9ef7988d-ce5c-432d-ac38-f39259d020d2"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "5069afc6-5cd2-41fd-a2cd-b9721ffbbf71",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "717bd8a6-4376-4c1c-9b76-3fc0d8cbdf86"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "2abd8a15-75df-4350-97d6-d4dc6ae97e39"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "b9677902-742d-422b-9d89-fc6edd02019a",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "2abd8a15-75df-4350-97d6-d4dc6ae97e39"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "9ef7988d-ce5c-432d-ac38-f39259d020d2"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "9dedc52f-edd3-4236-9086-11202c59b50b",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "12b1c949-8999-406a-8e4c-0ff5cc8fdabd"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "a57c8784-57f4-45f3-9239-529f1e24ad44"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "f6e56182-e6ed-4989-862c-4ed05fddc161",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "a57c8784-57f4-45f3-9239-529f1e24ad44"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "9ef7988d-ce5c-432d-ac38-f39259d020d2"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533230
+    }
+  },
+  {
+    "id": "5ed63c8d-90f4-4f9b-b202-4fba39703234",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "82d96e08-7c62-4c21-99d8-ba02926d16c8"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3e57b949-49de-4ca0-974d-040f8ee1342c"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533231
+    }
+  },
+  {
+    "id": "bdb8c2aa-a487-4dac-bfa9-700ee5ec82d6",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "3e57b949-49de-4ca0-974d-040f8ee1342c"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "9ef7988d-ce5c-432d-ac38-f39259d020d2"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533231
+    }
+  },
+  {
+    "id": "df0cbe2d-4282-442d-b170-6a6c3a95c471",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "41b2cd5b-de1b-47e8-9063-40cda184b520"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "d456adab-509b-4a71-aa5c-e645ca5e79fd"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533231
+    }
+  },
+  {
+    "id": "841f758d-0304-40d8-a1d2-98ded8217d1b",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "d456adab-509b-4a71-aa5c-e645ca5e79fd"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "9ef7988d-ce5c-432d-ac38-f39259d020d2"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533231
+    }
+  },
+  {
+    "id": "b8da9477-8316-4ebd-b8da-c80b67a759e4",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "d1045584-a059-4a90-a178-e0ffdbb781da"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "4bb5fbae-b30c-429a-b8f7-24b95e29f4bc"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533231
+    }
+  },
+  {
+    "id": "9e4a0f9a-4572-4844-bb9b-e6cc8e5db43d",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "4bb5fbae-b30c-429a-b8f7-24b95e29f4bc"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "9ef7988d-ce5c-432d-ac38-f39259d020d2"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533231
+    }
+  },
+  {
+    "id": "9fdbf225-428f-457f-87d9-9a928c3b3419",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "5fa45b2f-b76e-4dce-8944-03cb3bc3b2cd"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "14e073a1-2b42-421a-b5ab-04d2c13c9a28"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533231
+    }
+  },
+  {
+    "id": "8df1d477-6f0e-4823-90d0-06e352fa3dd9",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "14e073a1-2b42-421a-b5ab-04d2c13c9a28"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "9ef7988d-ce5c-432d-ac38-f39259d020d2"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533231
+    }
+  },
+  {
+    "id": "98c193af-ac57-4d61-8851-e4de222f29af",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "6430e39b-fcd7-4f92-bace-b5b609c8dd62"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "45c286c5-4b66-4da8-b65b-e1621e914fa8"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533231
+    }
+  },
+  {
+    "id": "24348873-7937-41b4-a7c4-284877ed4576",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "45c286c5-4b66-4da8-b65b-e1621e914fa8"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "9ef7988d-ce5c-432d-ac38-f39259d020d2"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533231
+    }
+  },
+  {
+    "id": "1b5967f6-75d3-4649-b829-94135ab5103e",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "b7df3d72-d9d3-4ca1-b761-fa9dc6920b08"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "5fa49446-1001-45f6-ba1d-7364c230f4e8"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533231
+    }
+  },
+  {
+    "id": "1e5dbfd3-1b2c-4a15-9660-239a75d5979e",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "5fa49446-1001-45f6-ba1d-7364c230f4e8"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "9ef7988d-ce5c-432d-ac38-f39259d020d2"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533231
+    }
+  },
+  {
+    "id": "2bd2ad65-35cf-4807-91f8-fa2521639f6e",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "3c14185a-ceaf-4919-98d5-a429f7a908fd"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "51ba989a-1a4b-46fe-bb61-8e80ce72f763"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533231
+    }
+  },
+  {
+    "id": "54a8a70d-dfa8-421b-b83e-fd5cbf8411c4",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "51ba989a-1a4b-46fe-bb61-8e80ce72f763"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "9ef7988d-ce5c-432d-ac38-f39259d020d2"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533232
+    }
+  },
+  {
+    "id": "2708eab6-9831-4632-8135-fa4dc72b131c",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "0edb4006-78d7-4343-9633-ff98b96bc8bb"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "c570e8d1-cf44-4711-a874-0c1518881ed8"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533232
+    }
+  },
+  {
+    "id": "327d054a-549f-4811-a0db-cd087bf6a846",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "c570e8d1-cf44-4711-a874-0c1518881ed8"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6aaeefc7-12aa-4e0b-a0c6-dbfe1275040f"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533232
+    }
+  },
+  {
+    "id": "89431164-1243-4b8a-a154-97ac44b47a51",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "a68d5afa-554e-44b1-9d85-ced02bf45889"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "33a7d32c-53d9-438d-9ef4-4670a5ddd40d"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "c2e9d73c-274e-44af-b944-51b80c30a191",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "33a7d32c-53d9-438d-9ef4-4670a5ddd40d"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6aaeefc7-12aa-4e0b-a0c6-dbfe1275040f"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "5bb34863-1443-47d6-b727-79148cfe8a94",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "871929e1-5590-4487-828b-c67864873172"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "189582fb-d349-4ada-bd92-28cd0249f018"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "6178999f-177e-46bd-8c19-abcdf1f786be",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "189582fb-d349-4ada-bd92-28cd0249f018"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6aaeefc7-12aa-4e0b-a0c6-dbfe1275040f"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "9073637b-6c7e-40af-a21c-9f0ebe11ce5b",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "7ed63fc7-d882-4ec8-8975-2f71e9e4293d"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "8c5ed022-a457-4e0c-be25-e9f157325014"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "639cc60b-b141-4d8e-b244-9e7945d98c7a",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "8c5ed022-a457-4e0c-be25-e9f157325014"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6aaeefc7-12aa-4e0b-a0c6-dbfe1275040f"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "3f71d793-bf17-4ea2-923b-62994e2c53df",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "edd95452-69ff-46f6-86b4-61ea7bd5a635"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "452a4f3c-e672-4320-94c0-63dbadd011d3"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "82f9924b-4787-429e-8481-df5e1b130b50",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "452a4f3c-e672-4320-94c0-63dbadd011d3"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6aaeefc7-12aa-4e0b-a0c6-dbfe1275040f"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "a13e33de-3709-4618-8d10-c021dc2425ed",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "ead7e38b-9755-4663-934a-7e82dc09dcce"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "2fe54025-388f-4369-83d5-d19246eea120"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "ac0b6973-edd5-4327-bd8e-f2c76ba8082c",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "2fe54025-388f-4369-83d5-d19246eea120"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6aaeefc7-12aa-4e0b-a0c6-dbfe1275040f"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "0b39734c-1daf-4449-9c45-7bff38d37513",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "e73d5e49-dadc-4aa2-a7e7-8457b82b7905"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "acae739e-9623-4395-92ec-dc825a53938b"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "dd074721-04d2-406f-a667-caf1bd073061",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "acae739e-9623-4395-92ec-dc825a53938b"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6aaeefc7-12aa-4e0b-a0c6-dbfe1275040f"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "17186b29-1eb3-489b-8012-269acc63eb4a",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "5b6c32c7-0779-44a4-90a1-27745aad2e0e"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "a56eda72-29e7-46ef-bde9-b388bc08fd47"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "73e02975-7922-4198-ac6f-1c369e6cdf91",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "a56eda72-29e7-46ef-bde9-b388bc08fd47"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6aaeefc7-12aa-4e0b-a0c6-dbfe1275040f"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "04bd579a-f011-4454-a206-94720957b735",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "9c664d5d-c627-4c0a-9424-0cc2b3b8d3bc"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "56f5a2a0-ab0f-412a-bf01-51bb9d33afb4"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "d8b7cbba-e17b-44b8-a49b-bc77490210d8",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "56f5a2a0-ab0f-412a-bf01-51bb9d33afb4"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6aaeefc7-12aa-4e0b-a0c6-dbfe1275040f"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "1e0e1423-bb1c-4259-99c6-ecc3e2bbbfba",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "1e5aa806-098c-417b-8450-a5b6dab022c0"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3bd47a5c-e9be-4db6-bd0b-dcfb757ad39d"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "95127b92-9f55-4f03-b389-d60c4836430f",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "3bd47a5c-e9be-4db6-bd0b-dcfb757ad39d"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6aaeefc7-12aa-4e0b-a0c6-dbfe1275040f"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "5f680d67-e140-4d05-9f01-4f1d29e2ba2d",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "841745a7-cdd1-4959-adb0-5dbf702a9f73"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "b5f184a8-ac55-4052-84ad-c45c17bca983"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "99592627-5890-4109-b7c5-96568fea6279",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "b5f184a8-ac55-4052-84ad-c45c17bca983"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6aaeefc7-12aa-4e0b-a0c6-dbfe1275040f"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "ee25375b-6a88-4557-ba4e-f76a6443874e",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "f716a4c1-be3e-4fa4-bae3-f447c7604a3f"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "4fada32d-3f1e-4444-a78a-41db2179fae4"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "992c9fa6-ba42-44c0-a28e-1878b96bf621",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "4fada32d-3f1e-4444-a78a-41db2179fae4"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6aaeefc7-12aa-4e0b-a0c6-dbfe1275040f"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "34122e1c-23d9-4dd9-9d52-fa9ccaf5593a",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "c2432e58-ed96-4ff4-b3d9-70032afa932c"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "fd5101aa-f81a-4d30-aba8-9728afc16907"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "649d4ee0-6eb9-4e07-904a-1f06b5efd35d",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "fd5101aa-f81a-4d30-aba8-9728afc16907"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6aaeefc7-12aa-4e0b-a0c6-dbfe1275040f"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "fa47ecd7-f6c1-43f3-9f98-129f3360fb8b",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "d6b1279a-9f15-413d-a346-4351eb5eefd4"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "f14f4e98-2d91-4109-93f6-f59e98ff303c"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "9ee6a5a8-eb3e-4549-82cb-d5cdee46b4e1",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "f14f4e98-2d91-4109-93f6-f59e98ff303c"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6aaeefc7-12aa-4e0b-a0c6-dbfe1275040f"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "05f58c29-19de-4604-af8f-2bfbf491525e",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "d11632b0-59a3-4d6c-bc13-7cc7b9412d9f"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "7d9f9f34-cadd-4cdd-8ea0-6eba11292e10"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "17a3a127-38bc-48d1-84c1-1327aad1b273",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "7d9f9f34-cadd-4cdd-8ea0-6eba11292e10"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6aaeefc7-12aa-4e0b-a0c6-dbfe1275040f"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "95dc7e9a-903a-498d-acbb-bcd2acaea751",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "9bce25c9-6e9c-4ada-a004-ada8b5bf9a69"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "b389793c-cade-43f6-8d6f-63099d0b96dd"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "d688277a-a7c1-4abb-a312-e93481ba9e07",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "b389793c-cade-43f6-8d6f-63099d0b96dd"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6aaeefc7-12aa-4e0b-a0c6-dbfe1275040f"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "deb39d3b-dc92-42d2-9343-902f2a3ff6b6",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "f254d28d-d4c1-437d-816f-ba0a603435ea"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "67ea80fc-e123-49ff-8670-474e894c6e1f"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "cc14dd1a-dc42-435b-b3f7-71d3cbb563c4",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "67ea80fc-e123-49ff-8670-474e894c6e1f"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6aaeefc7-12aa-4e0b-a0c6-dbfe1275040f"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "165c8603-b518-4080-bba8-1c4327ea9afb",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "acdcd40b-ea1d-4dc6-8ee2-990913ad4099"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "a6b353ea-a7ec-46c3-806f-0d8d2197df5f"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "576ed578-e40c-45ba-afea-eef97492c005",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "a6b353ea-a7ec-46c3-806f-0d8d2197df5f"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6aaeefc7-12aa-4e0b-a0c6-dbfe1275040f"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "857d951c-254a-4910-a958-786987e836fc",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "9d1670ce-67a8-4afd-8886-07271a4f38eb"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "696353a7-24ea-499c-a79a-32e72a95b989"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "eb99c154-de45-4e45-8a96-07852acd3434",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "696353a7-24ea-499c-a79a-32e72a95b989"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6aaeefc7-12aa-4e0b-a0c6-dbfe1275040f"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "de171cff-0773-4c87-b189-743b24a90c34",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "74cb2b21-c127-4665-8b5c-d602050da61a"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "f0ca69c5-8bd5-40e5-b430-a94ecfda1ba6"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "faa175bb-b628-43c0-9dd8-870f62f74efb",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "f0ca69c5-8bd5-40e5-b430-a94ecfda1ba6"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6aaeefc7-12aa-4e0b-a0c6-dbfe1275040f"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "a551cfa7-86e4-4af6-bb8e-e418e7fa1a4f",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "51e5ed72-79dc-4754-bc6c-1018d94a3a19"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "cecaf106-a92e-407a-a5ef-c95b88025a7a"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "1bf6be13-12ac-4c97-997b-70c9e04a4948",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "cecaf106-a92e-407a-a5ef-c95b88025a7a"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "bc303ab7-833d-4c14-ab87-681703a0ba17"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "46358e2d-2e6d-4cd5-b43a-fda2883f179e",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "e8cf052b-b7ee-46a3-a372-86ec2ef54d0e"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "2805f1bf-2ac3-4ce2-b6e4-01fb8f6c596f"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "50172f34-7f29-439d-bb75-43e57d6efd53",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "2805f1bf-2ac3-4ce2-b6e4-01fb8f6c596f"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "bc303ab7-833d-4c14-ab87-681703a0ba17"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "42a888a9-31a4-4dbb-8f7e-aeb8ceca9448",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "2139cd0f-f391-43a9-bf15-233cf7f4c709"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3e5d29e6-e14f-4ef8-827f-948cad13625c"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "8e6abd43-3902-42c8-a5e5-dde8be0c2910",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "3e5d29e6-e14f-4ef8-827f-948cad13625c"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "bc303ab7-833d-4c14-ab87-681703a0ba17"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "a6609a84-d4ef-44c2-a17d-4c872195056a",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "24a675aa-51f2-4fe6-a3a8-d980249115c0"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "14d23a42-f68d-4d31-8472-22ee6a599382"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "64bc0f0a-98ad-43a9-9b59-dbd432d7bf96",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "14d23a42-f68d-4d31-8472-22ee6a599382"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "bc303ab7-833d-4c14-ab87-681703a0ba17"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "aca95710-e05c-4665-8987-876b4c601010",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "aaf45096-ea1f-490c-bea3-48694447ee04"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "2924b120-9e28-42e8-84c0-a454732d616d"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "24446b2b-4ae6-4bea-8d28-5d9f47f281c0",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "2924b120-9e28-42e8-84c0-a454732d616d"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "bc303ab7-833d-4c14-ab87-681703a0ba17"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "c9eaaeaf-198e-4db8-8193-fa86b7c2e7c0",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "5ab88394-2b72-4145-8b0b-d881a259d108"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "31960936-0881-40b7-9eaf-2aa5c9fea3e9"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "cab3dc0e-27f6-43ee-bbfb-d15d0e09ea8a",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "31960936-0881-40b7-9eaf-2aa5c9fea3e9"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "bc303ab7-833d-4c14-ab87-681703a0ba17"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "648dc91d-f1bc-408f-8eec-bd371602975c",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "1a60ce0b-912b-404d-92f3-13e6af98e49a"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "17e64677-5775-4c71-a412-4249a3568dd2"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "a99de15d-2276-4e4a-a295-ef68c9693b4c",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "17e64677-5775-4c71-a412-4249a3568dd2"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "bc303ab7-833d-4c14-ab87-681703a0ba17"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "3762c083-0da4-4f46-a6ac-5eb0348a8fe9",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "d6512b3b-1d28-48ef-ac0c-74557a97b988"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "0566e9e9-7f68-4b70-a4f8-e9f8d229da81"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "17a52983-889b-4f52-952a-0f5acfa5ee50",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "0566e9e9-7f68-4b70-a4f8-e9f8d229da81"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "bc303ab7-833d-4c14-ab87-681703a0ba17"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "926fe666-75e8-4c1c-9fe3-23157f386ec4",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "55e1b110-3f6d-4b2f-b4d4-37b99cdeb480"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "f4ffc759-9a21-406f-8b4c-03af57a100a0"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "f2c8fa75-2b77-4f2a-942c-01efd6fde005",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "f4ffc759-9a21-406f-8b4c-03af57a100a0"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "bc303ab7-833d-4c14-ab87-681703a0ba17"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "d3795d2a-c39e-4fc6-b749-104b9b3fa46b",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "d071dfc9-2678-4941-8365-8d9e2563f29a"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "5f693c2c-e267-4641-8824-5436e1cedcb0"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "15cbadb3-2e25-47fb-8541-cbd8942e445a",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "5f693c2c-e267-4641-8824-5436e1cedcb0"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "bc303ab7-833d-4c14-ab87-681703a0ba17"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533233
+    }
+  },
+  {
+    "id": "1734a315-4a32-4104-8074-8ea738951f95",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "08c2e6ef-2a53-4963-a698-e25ff4030562"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "b58008de-75fc-4046-bc32-fa08e186c6d3"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533234
+    }
+  },
+  {
+    "id": "2152c96a-59aa-49e8-b329-06b801e074f1",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "b58008de-75fc-4046-bc32-fa08e186c6d3"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "bc303ab7-833d-4c14-ab87-681703a0ba17"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533234
+    }
+  },
+  {
+    "id": "9c1ec3d7-15ea-479a-a049-d7c8c2d57365",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "cfb67b07-ccfe-4662-8b32-f9c954d2d060"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "0b6391f4-f0e1-4685-a942-06aff85bfb6d"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533234
+    }
+  },
+  {
+    "id": "d67c1ccb-00cd-4c82-bf09-4129c3471507",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "0b6391f4-f0e1-4685-a942-06aff85bfb6d"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "bc303ab7-833d-4c14-ab87-681703a0ba17"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533234
+    }
+  },
+  {
+    "id": "245deecd-7427-4c70-a5cf-85dbf1c7ef2d",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "e8f6e569-7115-4c28-b50e-68c70fe81987"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "deb8eb8c-dae7-4cb1-b5c3-9852aabd0f6b"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533234
+    }
+  },
+  {
+    "id": "51198654-7db6-4337-94a6-b40be5c3713b",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "deb8eb8c-dae7-4cb1-b5c3-9852aabd0f6b"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "bc303ab7-833d-4c14-ab87-681703a0ba17"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533234
+    }
+  },
+  {
+    "id": "499da65c-356e-477e-b5b1-de8f0f20a824",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "19aa539d-aa30-4520-9db5-6464cac0094b"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "8fcb9c95-99ee-402b-92cf-d3da3bc5c0d7"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533234
+    }
+  },
+  {
+    "id": "c53e12aa-1067-4e10-92c0-3138941646f2",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "8fcb9c95-99ee-402b-92cf-d3da3bc5c0d7"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "bc303ab7-833d-4c14-ab87-681703a0ba17"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533234
+    }
+  },
+  {
+    "id": "e261993f-8fce-46ec-9e40-98749b574405",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "b57fe66e-1818-43f1-8a8f-2a22cbb3510f"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "b835bffb-2099-43c4-be50-1292b1bbd412"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533234
+    }
+  },
+  {
+    "id": "d845b85e-f999-46ff-b414-148bc775378c",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "b835bffb-2099-43c4-be50-1292b1bbd412"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "bc303ab7-833d-4c14-ab87-681703a0ba17"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533234
+    }
+  },
+  {
+    "id": "cdf37765-0f54-4136-bd56-46f95bbdb141",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "1bc2e631-6e11-479e-be5a-02186190c1fc"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "ddb33fef-0268-4836-a8f2-c1cab673bcf0"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533234
+    }
+  },
+  {
+    "id": "11e94a21-0001-4e85-9528-5eed5b0a65af",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "ddb33fef-0268-4836-a8f2-c1cab673bcf0"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "bc303ab7-833d-4c14-ab87-681703a0ba17"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533234
+    }
+  },
+  {
+    "id": "be2e6529-4edc-4d06-b904-f83c7c8f7138",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "fcced458-d32c-455f-b752-4cc62fc269f8"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "5a55142c-14c0-4c10-9e5c-787371a6ed85"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533234
+    }
+  },
+  {
+    "id": "a3b656a4-72a4-4e84-a9ea-500025b9223c",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "5a55142c-14c0-4c10-9e5c-787371a6ed85"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "bc303ab7-833d-4c14-ab87-681703a0ba17"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533234
+    }
+  },
+  {
+    "id": "c639e436-c39c-4a39-93e6-88493026d042",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "5e680a3f-1d09-4d5b-a337-03cd7c2dea16"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "f6af93a8-091c-450e-b79f-62258311a3df"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "2ec2ed27-2975-4bff-95d6-002df220cef8",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "f6af93a8-091c-450e-b79f-62258311a3df"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "bc303ab7-833d-4c14-ab87-681703a0ba17"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "d2b8bd23-ae12-416f-b126-7f575cacebfd",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "e2012ce6-20fe-4fbb-b94b-dae404a622e5"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "0e9c568e-6e33-4215-ab2a-0746448dca17"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "6a8da2e6-8b80-4b41-be9f-8c97ae7fa977",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "0e9c568e-6e33-4215-ab2a-0746448dca17"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "bc303ab7-833d-4c14-ab87-681703a0ba17"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "fd889b57-579e-4fa8-8adf-378049442f2b",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "bba1e3a2-cce5-4531-99e0-2adb9b371d99"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "d532721e-03e6-4718-9faf-24c8c262d895"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "23280846-e935-4e90-a146-a0baabba6407",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "d532721e-03e6-4718-9faf-24c8c262d895"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "bc303ab7-833d-4c14-ab87-681703a0ba17"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "bde5f856-97f6-488a-b0d7-a0efcf7fbd43",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "71b4fb43-a0ef-4cad-ac8c-2ab14d79ce49"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "0e043ed3-479a-4452-b052-149ba8d8ace4"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "c96b77c2-305e-4fad-ac4a-bd9cd722c50b",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "0e043ed3-479a-4452-b052-149ba8d8ace4"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "5df42c4c-3570-4d39-a7ae-4cddb13b4e74"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "de7b437e-d3d0-4760-b483-2ec024959e89",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "efbba4ac-4806-4d25-985d-aa1583824330"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "b406ca47-e30d-4463-a312-f5f0e9d8b31a"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "cd26f515-b6f4-4803-aebb-4049a00e0657",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "b406ca47-e30d-4463-a312-f5f0e9d8b31a"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "5df42c4c-3570-4d39-a7ae-4cddb13b4e74"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "45f72b60-1d33-44f1-b9f9-8681c1d3b0dc",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "db0ed713-b763-494a-a46d-e20dd5048592"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "aed8c88d-095a-457a-b678-1eb542be2c84"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "2aef320e-b889-4584-a31d-0a62ec048e60",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "aed8c88d-095a-457a-b678-1eb542be2c84"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "5df42c4c-3570-4d39-a7ae-4cddb13b4e74"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "43cd82fb-eb28-4748-97f6-5971d429dcf8",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "1ed529ca-c0bc-43b5-9205-72758a5382f9"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "2894ad4d-f29c-41cc-a3db-af32c9816d86"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "8016c443-1503-41cf-84ee-acf0d7046f24",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "2894ad4d-f29c-41cc-a3db-af32c9816d86"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "5df42c4c-3570-4d39-a7ae-4cddb13b4e74"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "23a89b9d-e30e-4374-ad75-1f3b24032f87",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "7b3a4826-662d-4276-a897-25195e1163b2"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "f71d6b4e-32bc-449c-ac61-15415303f32b"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "673dc775-e2f3-4c69-885d-7be396585207",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "f71d6b4e-32bc-449c-ac61-15415303f32b"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "5df42c4c-3570-4d39-a7ae-4cddb13b4e74"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "fd09a1d4-8022-40df-9836-b7df7c3dcebd",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "24bb1f5e-b379-4a36-8ff9-a83b79501e71"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "fd778849-32d4-477b-8162-aa062a3ec271"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "739744f7-894f-43fc-acab-72016e427697",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "fd778849-32d4-477b-8162-aa062a3ec271"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "5df42c4c-3570-4d39-a7ae-4cddb13b4e74"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "527a417c-79f3-4382-985d-d25d5765a3c2",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "48a46996-389d-4ca4-b8ca-a156ef5f717c"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "9734660d-e9f2-4643-857d-8a9799d0464a"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "f2d85334-952b-4a6c-95a1-6472d1d44e35",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "9734660d-e9f2-4643-857d-8a9799d0464a"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "5df42c4c-3570-4d39-a7ae-4cddb13b4e74"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "a5ebd42d-447b-4cc3-92ca-d3e8eccdc8c1",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "df994a54-4969-4079-a98c-de2295d3b95d"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "65b75e11-8918-495e-9d64-a9f8c7e84dbf"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "4d0ddb5c-6594-4d92-8ea2-8891003d2d22",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "65b75e11-8918-495e-9d64-a9f8c7e84dbf"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "5df42c4c-3570-4d39-a7ae-4cddb13b4e74"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "b9e2db72-4423-4877-abbd-54f76ed5262c",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "bdac5db6-410c-4aad-a0d2-fa45bd8d9105"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "5e55f0f7-d632-4c2d-90f5-1fe9cade3d83"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "ba607dfe-b278-4aa3-a8a6-f88821ee6204",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "5e55f0f7-d632-4c2d-90f5-1fe9cade3d83"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "5df42c4c-3570-4d39-a7ae-4cddb13b4e74"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "ea32ffae-e3c6-4c90-8705-a3d3adb4c821",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "8227162f-e2a0-4479-abe9-474f885b4bad"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "49d85291-0bd5-40d4-80a5-f2a29344e76a"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "c148eafb-2138-475a-a130-e65bcd5003dc",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "49d85291-0bd5-40d4-80a5-f2a29344e76a"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "5df42c4c-3570-4d39-a7ae-4cddb13b4e74"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "9669acfb-d566-4f89-be19-057729d78876",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "c05f4f79-877a-43d0-a381-74acb6d360f1"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "f9f38ed8-08cf-4dff-ac3a-ccd9ce0cd1a6"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "4b485b65-e0e5-4eb1-aa29-e7d909f42926",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "f9f38ed8-08cf-4dff-ac3a-ccd9ce0cd1a6"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "5df42c4c-3570-4d39-a7ae-4cddb13b4e74"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "dc1b9b77-5487-4b00-a3c6-5e84ac6d9b2b",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "e317be46-aa8f-4b3e-b6d2-1c91359b8e57"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "85811327-aaf6-474b-9a4d-461ef68a9767"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "2792d42b-e0ae-4c28-95d9-f352b7d226de",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "85811327-aaf6-474b-9a4d-461ef68a9767"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "5df42c4c-3570-4d39-a7ae-4cddb13b4e74"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "cdc3a1dc-efd1-4f3b-b7b7-dbde023e7833",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "037a9733-07e4-4df6-a38e-b01f4b5d19a9"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3910ba9f-b666-4d0f-8084-8e9f6a1bce78"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "20d46f77-a63e-4f2b-839c-b6b927e7a0c7",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "3910ba9f-b666-4d0f-8084-8e9f6a1bce78"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "5df42c4c-3570-4d39-a7ae-4cddb13b4e74"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "0776c20a-acc0-42f8-b8a8-b7829c327f99",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "df825bad-edc2-4c0c-be18-65c963571cf7"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "2fd706d8-9739-4c62-82fa-1e47e7d7c897"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "ea63756b-cd1c-4a6a-9a97-ee953b8ef4d7",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "2fd706d8-9739-4c62-82fa-1e47e7d7c897"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "5df42c4c-3570-4d39-a7ae-4cddb13b4e74"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "8216a9ac-a653-4016-adea-d314a5373f29",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "06a37f7c-27b5-477a-bc24-20b85236efad"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "df6a1319-21bc-439c-8ab4-42a8cd78305b"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "1aa227ca-196a-4587-85ad-be15943b8e0c",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "df6a1319-21bc-439c-8ab4-42a8cd78305b"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "5df42c4c-3570-4d39-a7ae-4cddb13b4e74"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "0896177e-1664-45f6-a6a2-6e5e44228202",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "01c341ba-af5d-4799-9790-ef871bc09568"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3fd8922f-c150-43d6-8498-83c68a4dacd4"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "bc3b6fcd-ce3d-4459-9302-126cee824b7c",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "3fd8922f-c150-43d6-8498-83c68a4dacd4"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "5df42c4c-3570-4d39-a7ae-4cddb13b4e74"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "55bfceff-d865-4bcf-99e3-6c22bc11a8c4",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "15ca9265-34c8-439a-90f6-8c4806b819a4"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "956c5ea8-4345-430b-aa08-16ceed6c40f8"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "36c3914f-5da6-4068-b48e-3174562edede",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "956c5ea8-4345-430b-aa08-16ceed6c40f8"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "5df42c4c-3570-4d39-a7ae-4cddb13b4e74"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "2d484267-c042-4e9a-8f43-7c3cb4b9b19e",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "1115e2eb-4a4b-4b81-882a-ced826ed7cd6"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "71041898-3cfc-4af1-8a06-7490b8f28278"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "b1831bc3-062a-47c3-98f3-445b0ca6561e",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "71041898-3cfc-4af1-8a06-7490b8f28278"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "5df42c4c-3570-4d39-a7ae-4cddb13b4e74"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "ccaedea3-eceb-4273-bcc8-5362497fae07",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "70ea1199-f623-4d88-8f1c-e2154e998e24"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "d7b9fcc6-67ab-4d36-bf3b-a45375f6ddc7"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "0715cb22-18a2-43d1-b401-581312bb868f",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "d7b9fcc6-67ab-4d36-bf3b-a45375f6ddc7"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "5df42c4c-3570-4d39-a7ae-4cddb13b4e74"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "047c0b19-727a-4517-8a81-ebf50d51f103",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "20f4c614-0f44-49c2-99d5-fc71f6942b32"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "5f1ec351-747c-4483-8140-cd37eccb8c3c"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "7a4b49b0-ff46-406a-8fa1-050697a4cb0c",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "5f1ec351-747c-4483-8140-cd37eccb8c3c"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "5df42c4c-3570-4d39-a7ae-4cddb13b4e74"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "9626719f-f1f4-43fb-8985-6806c6bcbf08",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "fa779c99-0a34-46c8-b61c-eafc98fceb56"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "f9a63d4e-9701-46ba-8794-f3a3f2d5ec03"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "5a47c4ad-ebe7-4421-b325-43e393942eec",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "f9a63d4e-9701-46ba-8794-f3a3f2d5ec03"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3e8e2759-b29f-4088-9858-ce20e28202a8"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "6e34815a-7cfd-4970-9f2e-2e6ca7c5fbc4",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "a9a2dfd4-34c0-4870-9d9c-4d51b587dff2"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3395cf7d-2e8c-4e06-b0b4-d42eafffa1ab"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "16662bbc-df1b-4860-bd4e-5027c96f4a42",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "3395cf7d-2e8c-4e06-b0b4-d42eafffa1ab"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3e8e2759-b29f-4088-9858-ce20e28202a8"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "caa8b90a-33d5-4d38-91dd-097e4a7c57e2",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "f373c12b-9d92-48ff-9753-6fde38b788aa"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "f9448838-3e8c-4cb0-9c81-c7ff89ad1eed"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "51a2dcea-cbe7-4bfa-a5aa-009694b8c5e7",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "f9448838-3e8c-4cb0-9c81-c7ff89ad1eed"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3e8e2759-b29f-4088-9858-ce20e28202a8"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "a1844563-f866-436c-bdd6-bd0467c3374e",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "6aed225d-292a-4828-8cba-041184f4d79c"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "892db977-551a-4806-a2f0-8207f555220b"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "5f493479-e7d1-41a9-a36a-82d928aa834c",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "892db977-551a-4806-a2f0-8207f555220b"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3e8e2759-b29f-4088-9858-ce20e28202a8"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "75478750-8747-4f81-8e81-1a3585b372f0",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "e086f92a-b9df-4611-b647-2b66edfe3080"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "e5cb56cb-0d46-48f6-8a72-b3d7ee95d71b"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "4db29d90-f382-4ac3-84d1-ac494453ffc9",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "e5cb56cb-0d46-48f6-8a72-b3d7ee95d71b"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3e8e2759-b29f-4088-9858-ce20e28202a8"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "88e10884-db0a-4250-bffc-b469464c4c6f",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "d7718188-e193-4ec6-b249-1773c1b1880f"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "b7673b2b-5342-4de8-8147-1f81d10023ee"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "29f0b08b-a770-4a60-a9b6-7a8c4e847191",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "b7673b2b-5342-4de8-8147-1f81d10023ee"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3e8e2759-b29f-4088-9858-ce20e28202a8"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "f815f31d-a85d-46ac-a9c1-2d87d6b227a1",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "4abc0cfa-1543-424f-a793-9639fd7d906c"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "51990909-01c7-4356-9ce9-a5ddbc3fcc91"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "b69b94b0-0da2-4b41-9ccd-e96d1e7c57d2",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "51990909-01c7-4356-9ce9-a5ddbc3fcc91"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3e8e2759-b29f-4088-9858-ce20e28202a8"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "8438017d-3271-483a-9b44-b25363e78ff3",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "45104622-af38-4f5d-9244-2f6781c95377"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "77385fbd-ffc0-465d-9b60-6b6e18071873"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "cee04f69-a31b-4381-ac1f-3b8aa475338e",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "77385fbd-ffc0-465d-9b60-6b6e18071873"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3e8e2759-b29f-4088-9858-ce20e28202a8"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "30be32a0-d566-4470-a08c-9a2278a90820",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "957ab113-07b8-4fdd-8424-5367cd9bdc3f"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "9091ad1d-d998-41f2-b823-dc7fee45badd"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "3b4d3892-aa8e-4d0b-90d3-f020adafb217",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "9091ad1d-d998-41f2-b823-dc7fee45badd"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3e8e2759-b29f-4088-9858-ce20e28202a8"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "ed3419f1-7a15-48a2-a79d-621647411315",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "92d16221-4703-4018-bdf6-40910e468e59"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "dc2303f0-2c4a-461e-9812-2b2ed36c412e"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "54dc1a26-ae2e-4e24-8696-62409921e7e7",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "dc2303f0-2c4a-461e-9812-2b2ed36c412e"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3e8e2759-b29f-4088-9858-ce20e28202a8"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "a81ff79c-cd88-4918-afcd-57b9e587f61b",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "4935fe1c-c027-4b50-ae85-49a0e4b6e1b3"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "5502b27f-2a4e-4a5b-8317-f927a4126672"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "b26a6c42-35c3-4fee-9dea-cae69ffe854a",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "5502b27f-2a4e-4a5b-8317-f927a4126672"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3e8e2759-b29f-4088-9858-ce20e28202a8"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "f3558a61-202b-47dc-8bd0-c307d68a1678",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "6d1d932b-5301-49a8-ba06-2f622e082a79"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "f2df2f2c-be92-4522-a5cb-7a76e34048d3"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "ce4f6ab2-5e5c-4639-9ded-fc364d0071d2",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "f2df2f2c-be92-4522-a5cb-7a76e34048d3"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3e8e2759-b29f-4088-9858-ce20e28202a8"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "f0f05f81-a1af-426c-8bd6-795d6ae5b60d",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "6757075a-5b10-4063-9fcb-2e44475da170"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "5eda6e4f-563f-44a0-b189-f7b12e250646"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "fbcb279b-5d0e-4930-908e-aae984b73097",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "5eda6e4f-563f-44a0-b189-f7b12e250646"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3e8e2759-b29f-4088-9858-ce20e28202a8"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "abdd82e3-0c4e-4cdc-ba68-a32310b7f7b3",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "096a5eaa-4e6f-400f-803c-194ffb017de4"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "67d3aac5-7482-4d1b-899f-c76769c128f5"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "2830a218-c76e-48b5-8b6e-66333d30170f",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "67d3aac5-7482-4d1b-899f-c76769c128f5"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3e8e2759-b29f-4088-9858-ce20e28202a8"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "d22e76b5-8116-467f-bf49-633eb8fadeed",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "db36aecd-c0cb-4ed1-8f6d-5887ec8e0d2f"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "be378356-46f5-42d6-81cd-47e517812a3e"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "fd387420-219c-461e-a320-6ff975c55540",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "be378356-46f5-42d6-81cd-47e517812a3e"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3e8e2759-b29f-4088-9858-ce20e28202a8"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "a2e3e062-39fe-4297-8df7-d4d8f8960475",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "4e546128-6e90-4e09-ba3f-afa6a8ca730f"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "2ccc21a4-4619-4ede-ba9d-9ad92aa208f2"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "9ac12a52-a895-4bb8-9075-ecfbef2ab803",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "2ccc21a4-4619-4ede-ba9d-9ad92aa208f2"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3e8e2759-b29f-4088-9858-ce20e28202a8"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "034e85fd-73cb-4ef4-84e7-677e2bb86785",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "e22091d1-6e01-4eee-9e2c-a079358180e4"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "aab20f3a-36f6-48cf-a9b2-0dcb54a19953"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "148e7595-1c5b-423b-bbeb-228b00a5d2d8",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "aab20f3a-36f6-48cf-a9b2-0dcb54a19953"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3e8e2759-b29f-4088-9858-ce20e28202a8"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "dd69a815-74a9-4017-9db0-79e4b0799d68",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "f534e297-5233-4bd2-ab8f-dfe648534a05"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6d148c9a-dcd5-44bc-a6e8-cb5576b6ff67"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "3abddc6a-917c-44a0-9656-aebd07bd310e",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "6d148c9a-dcd5-44bc-a6e8-cb5576b6ff67"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3e8e2759-b29f-4088-9858-ce20e28202a8"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "e022403d-9956-4172-81ba-1ddc51731b62",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "334bee97-bab4-4abf-8fff-018870fa9f25"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3dd15253-f3ab-49c0-9e8a-f9b805261fc0"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "8b3c91f6-afea-440e-bbea-95e60232c3ea",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "3dd15253-f3ab-49c0-9e8a-f9b805261fc0"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3e8e2759-b29f-4088-9858-ce20e28202a8"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "65d55a65-3b0e-465f-9cfb-d3e140ebcfa3",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "96d0cda9-bc69-4d43-b6ee-82b8e49e4038"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "64e6c4b7-4766-4084-840c-4f6d071be551"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "8f1da708-7f6b-4868-baad-d91190879a93",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "64e6c4b7-4766-4084-840c-4f6d071be551"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3e8e2759-b29f-4088-9858-ce20e28202a8"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "30edbd82-a5c6-44f0-b3ad-3d1030cd9e56",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "612458df-77ba-4744-abf0-54b3949e7454"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "b5c6197e-4d09-4d99-aca7-348bffe1f440"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "117f98c9-9f8b-41cb-9585-d7461b6b9606",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "b5c6197e-4d09-4d99-aca7-348bffe1f440"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6ff16271-b8de-4947-a04b-802e45152ab7"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "72d9a498-dc62-4c10-a0aa-65dcbfa371df",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "4fd75c56-9a63-4a05-9fc5-50a194ffef94"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "5f15b419-7247-451e-a05b-3eb050a594e6"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "1b98103e-9418-4f9b-a5c1-d4550f9aa975",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "5f15b419-7247-451e-a05b-3eb050a594e6"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6ff16271-b8de-4947-a04b-802e45152ab7"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "64f1ebdc-d373-4584-b4a9-b51072aa09b0",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "d73ee1f6-3209-4c15-a97d-28771eb8e914"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "620f77fd-bf77-431a-8186-864f8796f0f6"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "8a880cd4-8eb2-49b0-af60-9fa011e1ec64",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "620f77fd-bf77-431a-8186-864f8796f0f6"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6ff16271-b8de-4947-a04b-802e45152ab7"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "92cdd0fc-220d-4fae-adb9-0b20391182db",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "569c5745-b533-4529-b614-b33005f4f1e7"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "41f79034-28cf-453b-8ff7-56df009e0eb9"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "c6fa0ab6-ee9d-46d8-9a25-aa7357652439",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "41f79034-28cf-453b-8ff7-56df009e0eb9"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6ff16271-b8de-4947-a04b-802e45152ab7"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "12613127-6522-409a-86c3-2b44d427d9c3",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "dc1e4dd2-b558-49c2-b377-a6dc6cb08efc"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "4cf23e89-9c80-44e4-9106-b05bab2f4513"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533235
+    }
+  },
+  {
+    "id": "1715ec48-1ba0-4e22-9e8a-14ec83833c6c",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "4cf23e89-9c80-44e4-9106-b05bab2f4513"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6ff16271-b8de-4947-a04b-802e45152ab7"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "f020c953-cbcd-48be-92d8-96de6065bdb9",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "23bda9c8-2b52-47af-a865-c8c10b7c0de7"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "460b40db-f700-4048-8ad2-56161c3d67b8"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "6977c926-afde-486d-8d4c-e6394b0c53d5",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "460b40db-f700-4048-8ad2-56161c3d67b8"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6ff16271-b8de-4947-a04b-802e45152ab7"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "8edf74f5-a5c7-4283-a63f-9310dc42a9fc",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "2b2906f9-d507-49ef-afd8-4cd0955a904a"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "c8cf4df1-43b8-4ffe-9829-059f322c5e7e"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "033d6829-f698-46c1-a28c-99559312e7f7",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "c8cf4df1-43b8-4ffe-9829-059f322c5e7e"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6ff16271-b8de-4947-a04b-802e45152ab7"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "83ad9b83-4bc7-4597-951f-1d506c15cf34",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "52ee21d3-ae9a-45e3-8d32-0446dee773e4"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "f2eebaed-1235-48ff-8b49-5433b4bcb4fc"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "d1eb4a78-594a-433a-ac30-2e9d02967e05",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "f2eebaed-1235-48ff-8b49-5433b4bcb4fc"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6ff16271-b8de-4947-a04b-802e45152ab7"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "4a6783c5-c4fd-4d96-b8c5-114bac48841b",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "d40322b4-e3fd-42ff-b0a3-5e889703a94f"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "14065190-b39d-43b6-82e8-c796afc7dac3"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "dcbe28b8-e7f4-42c4-aac4-93807936c768",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "14065190-b39d-43b6-82e8-c796afc7dac3"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6ff16271-b8de-4947-a04b-802e45152ab7"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "98189902-fec5-47b2-a19c-0f5caf9fe5f4",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "41f02b57-17bb-4567-a2f1-1d8e9cacc1d5"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3a14e3ef-c662-44fb-bac7-13b5dd1e369c"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "807af164-fa12-46ff-9fa1-5708ce8048f4",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "3a14e3ef-c662-44fb-bac7-13b5dd1e369c"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6ff16271-b8de-4947-a04b-802e45152ab7"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "6f2e956b-ff10-45d1-a9ab-17bb56c05150",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "35f5c1de-8f6b-4267-bd77-78c3e243e115"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3dca7024-2aec-4641-b8fd-3d00c656be69"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "e24dd079-360a-4c5d-b024-27db784708f4",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "3dca7024-2aec-4641-b8fd-3d00c656be69"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6ff16271-b8de-4947-a04b-802e45152ab7"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "c0c8abba-da99-492f-91e0-c01633ec2e87",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "b7ddb993-cb8a-4c81-8577-7fb9fbff77e1"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "bd724d8b-1874-48ba-a253-b6182b2430aa"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "b745dfee-5ab3-4097-b3ed-387a1c04c453",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "bd724d8b-1874-48ba-a253-b6182b2430aa"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6ff16271-b8de-4947-a04b-802e45152ab7"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "13d5b9dc-c06f-4df9-acad-4b8250552960",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "2859f5e9-c9de-4390-b5fd-58973b1edcc8"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "eb4f43f5-7159-4b32-95d0-b310b682676c"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "5108cdc4-383f-4eda-85ba-4a1e72378203",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "eb4f43f5-7159-4b32-95d0-b310b682676c"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6ff16271-b8de-4947-a04b-802e45152ab7"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "5288460a-ad3f-47ea-8aa3-b6c802c22ca4",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "0e327d78-4654-4bfa-9964-898af3c3f314"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "0b5b9b4b-11e6-451d-9218-5ac26edb1d05"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "9bebc531-b6c9-4713-b1ef-4cc20283e0a4",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "0b5b9b4b-11e6-451d-9218-5ac26edb1d05"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6ff16271-b8de-4947-a04b-802e45152ab7"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "9c4076b9-cfd0-48dc-83d1-396b3a95af4e",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "f03b1d9a-5ccd-435e-af60-77bb05ae4178"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "ecff4576-a7e8-4905-82bb-da1c75f3f4f9"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "c4eecab2-3e5a-4ce9-a4e7-38e893ba2d79",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "ecff4576-a7e8-4905-82bb-da1c75f3f4f9"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6ff16271-b8de-4947-a04b-802e45152ab7"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "b3ea821f-96d0-4075-975e-b0243646b18c",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "302a4c50-f5a0-4ba1-adff-c926470d554c"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "1bd076d5-eb01-4f24-82d9-366a5d2bb262"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "21b1041f-1ff6-4a65-8b6c-3a3debf920dc",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "1bd076d5-eb01-4f24-82d9-366a5d2bb262"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6ff16271-b8de-4947-a04b-802e45152ab7"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "81cafa52-2b90-4946-a2bd-1209aeb814f9",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "81c4202b-69fe-439c-8e58-ad7a7b2acda3"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "2c3a562a-5753-488e-bd0f-999d936b30e7"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "29ddeed2-a818-42fd-b17b-84c63d98b67d",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "2c3a562a-5753-488e-bd0f-999d936b30e7"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6ff16271-b8de-4947-a04b-802e45152ab7"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "ab1655de-3800-455b-8779-4b9493c8d16c",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "f57e9a96-d1f4-4ccb-a880-bf4e62436988"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "84a2a4f2-78c0-4549-beb9-1b4d2fc60243"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "d21f8438-6b4b-478d-9df1-7141d3515cb3",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "84a2a4f2-78c0-4549-beb9-1b4d2fc60243"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6ff16271-b8de-4947-a04b-802e45152ab7"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "ea7a722c-946b-4f3f-b084-752bd9a00cd6",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "e45d66f3-b1e7-4f08-a5bc-9d8c828613d5"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "cd946a61-052e-487e-b40d-4bd0e4ecf462"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "62495eda-b751-4f7d-b95d-ba25a8281f95",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "cd946a61-052e-487e-b40d-4bd0e4ecf462"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6ff16271-b8de-4947-a04b-802e45152ab7"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "30b84394-b442-4acc-8f74-1703cc03629f",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "a67b960e-8bf9-4490-bd5a-84416138d0c0"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "60e5b929-e858-4144-adb0-d24b3480511f"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "33f07bb5-0415-4d2d-8475-7fcee85b80d5",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "60e5b929-e858-4144-adb0-d24b3480511f"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6ff16271-b8de-4947-a04b-802e45152ab7"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "28777c6f-9cee-4374-9236-b29e1164ad5b",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "5a8b98b8-1540-4cf1-a5f1-4c607bb235f1"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "272bb7fa-4beb-4a72-8c3d-06c4f3541193"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "a6927d54-cc01-48ac-9cf2-424a3b93de17",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "272bb7fa-4beb-4a72-8c3d-06c4f3541193"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "912f8dc9-572a-45cd-9dbc-ef4c6724cb8d"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "e3e6dbcb-34b6-411e-afb2-a27f100e0539",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "b012aaf1-c47a-4eb9-9b3f-f8154e5ea23b"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "f67c33ac-f211-43c3-9fb6-0a1e56104933"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "9dd5c047-848d-4a26-848a-9b4ffea9e942",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "f67c33ac-f211-43c3-9fb6-0a1e56104933"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "912f8dc9-572a-45cd-9dbc-ef4c6724cb8d"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "0dbc0485-feb2-4adf-a131-f2bf7c40cc9b",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "cb294c50-015d-4619-b98d-958704d35cb8"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "30a55ad7-222f-4593-9d2b-1f335076571a"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "cafb47dc-26c3-4ee1-8961-1e30a6fc4e80",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "30a55ad7-222f-4593-9d2b-1f335076571a"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "912f8dc9-572a-45cd-9dbc-ef4c6724cb8d"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "dbad19ca-3a51-4784-aa95-a48458c23b53",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "48d74537-36e3-474e-9a60-9eeda59bebe0"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "91a9c21c-99b6-417c-8a9c-f1d32ddc7eda"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "f61b264f-0477-4efb-abd4-715a83c6d2fe",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "91a9c21c-99b6-417c-8a9c-f1d32ddc7eda"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "912f8dc9-572a-45cd-9dbc-ef4c6724cb8d"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "db165756-59d0-44f8-82ae-406c8c3b63ec",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "3a5b8fdf-4cce-40a1-aa30-860515b67b61"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "8f5ffddb-61ae-4d44-af68-1e367d79fe14"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "54e87ced-c5a4-445b-aa9a-dca4e529ad0b",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "8f5ffddb-61ae-4d44-af68-1e367d79fe14"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "912f8dc9-572a-45cd-9dbc-ef4c6724cb8d"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "c9c719bf-93e0-449c-8ff7-db7926c8e10d",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "bd795ac4-4b45-4d77-a845-ed97472471bc"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "9dd1c556-0afd-42c7-9c5a-ecfdadbe1128"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "14919a95-0366-4e43-8926-e4490576adfb",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "9dd1c556-0afd-42c7-9c5a-ecfdadbe1128"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "912f8dc9-572a-45cd-9dbc-ef4c6724cb8d"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "a45523b5-4c5f-4361-b7a4-223d6165f13c",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "2604911e-14b4-4d5f-8795-7ddebf43f5b4"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "0b13cd58-0d44-46b4-85e2-eac99557600e"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "1194d320-c4b2-4abb-bfda-a2916190e34c",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "0b13cd58-0d44-46b4-85e2-eac99557600e"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "912f8dc9-572a-45cd-9dbc-ef4c6724cb8d"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "baba7b25-7e77-436a-87a1-e43b8fe51f2d",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "40f1a10b-a5a8-41de-9b68-3044bd961f68"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "d1389960-1608-45af-9138-b04631e7e44a"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "96007de2-db76-4769-820e-1da2dc7f9756",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "d1389960-1608-45af-9138-b04631e7e44a"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "912f8dc9-572a-45cd-9dbc-ef4c6724cb8d"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "7ce0354e-f8fe-4b82-bac8-79039740ea3e",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "c1a10742-c6b3-4bf7-b288-5fda7e83ffbb"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "c0c4aed2-ec1c-451b-a4cc-0aa0ba0ff3c6"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "52783c9c-e39e-4726-abfd-446558249b10",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "c0c4aed2-ec1c-451b-a4cc-0aa0ba0ff3c6"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "912f8dc9-572a-45cd-9dbc-ef4c6724cb8d"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "7f6fb0d3-5224-47cd-86ba-619698171d75",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "44e150c8-6e9a-4513-ba4b-76a677068858"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "e179667a-3f01-430b-a32d-e9c07cb5bf0a"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "c38275ac-09d1-452a-8c0a-d4867513afd3",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "e179667a-3f01-430b-a32d-e9c07cb5bf0a"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "912f8dc9-572a-45cd-9dbc-ef4c6724cb8d"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "f2e55674-4b5a-4b3d-8ac8-5da5696715ad",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "e2a6494d-6c4c-4fa4-a42e-49cab2eae168"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "67ccb90b-4d23-4490-accc-5202ad3275ce"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "81007af1-4cca-4d07-bb4e-cc0b2568634e",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "67ccb90b-4d23-4490-accc-5202ad3275ce"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "912f8dc9-572a-45cd-9dbc-ef4c6724cb8d"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "9f8d50cb-77b6-4b5b-b498-b2e736cdf566",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "04a1b5a0-3c81-4de7-ab49-3e9eea67a8c0"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "8654a6af-76e2-4eea-9426-47310ec07cac"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "bbf8b265-fb92-4b1a-9a3c-c6b7c966c053",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "8654a6af-76e2-4eea-9426-47310ec07cac"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "912f8dc9-572a-45cd-9dbc-ef4c6724cb8d"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "99f8577d-b414-4a4e-ab70-bd48597482de",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "5eca06a2-2417-4683-9917-104154bbf7ff"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "c3ed8aaf-189b-47a7-8383-39e893ed10be"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "ed850d88-dbf3-401d-8947-5aa367822a91",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "c3ed8aaf-189b-47a7-8383-39e893ed10be"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "912f8dc9-572a-45cd-9dbc-ef4c6724cb8d"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "05352d92-3deb-4329-b098-c7f31e513060",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "ee0c299e-f2a7-4b38-b11a-da5dab83841d"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "88ac2e71-a584-41ef-bb8e-20d643ff83f8"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "1a7f51ed-850d-49f1-a668-28bf881ec93e",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "88ac2e71-a584-41ef-bb8e-20d643ff83f8"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "912f8dc9-572a-45cd-9dbc-ef4c6724cb8d"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "03e48c80-719d-4787-a490-264c411d8b33",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "6b504f44-2533-4db8-bf18-fafb3689aad2"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "b0128eab-5d58-4c7a-acf6-be0295fee680"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "a0c0805b-0fb4-48c1-bc25-dee2aa3dcd7b",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "b0128eab-5d58-4c7a-acf6-be0295fee680"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "912f8dc9-572a-45cd-9dbc-ef4c6724cb8d"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "c4e887ad-6d1b-466c-ae35-bfd40ec383a1",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "deb810eb-798c-4d44-9afd-ede67264b510"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "612cc64f-630d-4ac7-a43d-02923c7f7ce5"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "0951596a-e5e2-4401-8d92-50700494d00d",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "612cc64f-630d-4ac7-a43d-02923c7f7ce5"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "912f8dc9-572a-45cd-9dbc-ef4c6724cb8d"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "1e317692-25d5-446a-a01c-f57fb9713ecd",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "96608ea9-6b88-41c2-989b-7e0235e43653"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "45736c71-3389-4d07-9f4f-57a0d22fbc30"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "02d1b53b-5e1a-45c5-b3ba-c3c5f2601882",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "45736c71-3389-4d07-9f4f-57a0d22fbc30"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "912f8dc9-572a-45cd-9dbc-ef4c6724cb8d"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "f4a1fb49-a5b7-4652-b24b-dfc1c40587d8",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "96a701e5-dfe7-44b2-8bd4-a331b06b1911"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "8a46faf3-bd8e-4cb3-9958-27aaa09d5ea7"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "b5224a70-fd18-471b-986b-b1dab9c16572",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "8a46faf3-bd8e-4cb3-9958-27aaa09d5ea7"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "912f8dc9-572a-45cd-9dbc-ef4c6724cb8d"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "71c09333-2ab5-4544-a284-6d64503e97a7",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "5cbaad88-ade7-40f5-9898-c3c5b15df72b"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "a617e992-a27a-4eb0-b109-4f19c869eb5f"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "8ba27557-8309-4e85-9ee5-10ca3788dc0e",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "a617e992-a27a-4eb0-b109-4f19c869eb5f"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "912f8dc9-572a-45cd-9dbc-ef4c6724cb8d"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "cfccacb0-702d-4801-a589-ce6dc44b5985",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "8cce1977-83d4-4e96-8c21-b5a19b7169bf"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "3e1262f0-de6f-4ab4-a1ae-4f2c5028a344"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "41dc465c-b24c-4b8c-8acd-793d3cf6c96c",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "3e1262f0-de6f-4ab4-a1ae-4f2c5028a344"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "912f8dc9-572a-45cd-9dbc-ef4c6724cb8d"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "d01bdb09-09eb-4564-acc8-54c06ba90abc",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "df3e4238-8362-487d-93bd-0a61b52d39ae"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "b86ce2f1-3f40-47e2-a504-9b00e7bda1fb"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "70565d5d-d852-4ea2-abe3-556efafcc405",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "b86ce2f1-3f40-47e2-a504-9b00e7bda1fb"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "c6d26f44-a6f3-405a-b214-ff44cdd00946"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "f4dda6bb-a21d-4910-8a96-52f912cf683f",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "7bbbd2d8-dc17-487b-ad57-be4b312e7cd4"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "e5f2e816-a786-4585-9e03-998bd155a559"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "974ede5b-df11-4f80-aebe-646fe6e93252",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "e5f2e816-a786-4585-9e03-998bd155a559"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "c6d26f44-a6f3-405a-b214-ff44cdd00946"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "2675b9b6-dfdb-4c7f-9f6f-59abb0219463",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "90e254c8-0c3c-4f44-b704-01feacab70b4"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "15001af8-bda9-4236-839a-c8494cf55620"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "a18425ea-b7c5-45d4-8010-7864536c4b2b",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "15001af8-bda9-4236-839a-c8494cf55620"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "c6d26f44-a6f3-405a-b214-ff44cdd00946"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "949ae2ac-48a4-4379-b484-4954519afab9",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "e7207e59-0942-4526-ace0-da77f2702d11"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "4d11e031-26ad-4381-8853-8fb02f4a8501"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "813aa08c-46bf-4481-9650-748fc1495633",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "4d11e031-26ad-4381-8853-8fb02f4a8501"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "c6d26f44-a6f3-405a-b214-ff44cdd00946"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "987d0c71-879d-45f8-95c7-80c9ab6735ee",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "8738d39a-0753-4c97-a935-4c586de19214"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "cc17b2e7-997b-436d-b1db-b3aa1487e076"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "fe491421-2ded-4ccc-a262-82ecacdb4783",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "cc17b2e7-997b-436d-b1db-b3aa1487e076"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "c6d26f44-a6f3-405a-b214-ff44cdd00946"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "3d5fcdee-43ae-49d6-b734-a503a36621be",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "ca902a3b-7e57-4d1f-b24a-ea72a0fac117"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "795e52bd-0e29-4709-a55e-16f5dd6e8b39"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "6fcf9adc-f112-4d22-8d0e-f3dc22de7dc3",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "795e52bd-0e29-4709-a55e-16f5dd6e8b39"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "c6d26f44-a6f3-405a-b214-ff44cdd00946"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "2bc360a9-c486-48eb-a38a-51cce71d4752",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "eaff0564-0d4d-4705-beb6-68452b5d1b65"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "0aa4b743-50b4-4a67-aaea-0a441e79878c"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "2ac2c06f-ac38-49e5-aa89-ace5243cb605",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "0aa4b743-50b4-4a67-aaea-0a441e79878c"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "c6d26f44-a6f3-405a-b214-ff44cdd00946"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "cc106095-8513-4d45-8ebb-1d299524115f",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "9f5ba396-0322-4ea8-90e8-78bd7ab2dd62"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "49d96325-b0a8-467b-b208-7d2e673bfb7a"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "ce351eaf-d911-4b5f-9404-7e969ec2c4b0",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "49d96325-b0a8-467b-b208-7d2e673bfb7a"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "c6d26f44-a6f3-405a-b214-ff44cdd00946"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "6a8f6a5c-8d32-4a2e-be4e-3640d01e5d9f",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "ac1204e1-15e5-4745-bd9a-b72e99773b7b"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "131a470c-8a2f-4951-9d5c-4ee00c35c4cd"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "13bf5fa6-5299-462e-9956-dad69af3087b",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "131a470c-8a2f-4951-9d5c-4ee00c35c4cd"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "c6d26f44-a6f3-405a-b214-ff44cdd00946"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "6d759759-a175-45c6-ad7d-995b35c4ec1e",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "5d6fbbd3-3941-4449-8b9b-28e39814475a"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "55a05392-20d2-4c76-ab47-cf32bf476133"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "MQTT",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "18d7c973-9e9b-4cd4-b2d8-047f9102c4b8",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "55a05392-20d2-4c76-ab47-cf32bf476133"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "c6d26f44-a6f3-405a-b214-ff44cdd00946"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "5d0be454-880c-49b5-843f-1a6cdd16a196",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "39046103-4835-4355-8bed-55ef01942068"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "5b77301f-f6da-4925-9543-ae423ebe1fc8"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "8cc6649e-88f3-4d09-9ce7-7c053d04c95c",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "5b77301f-f6da-4925-9543-ae423ebe1fc8"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "c6d26f44-a6f3-405a-b214-ff44cdd00946"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "0d7e4fbe-a7c3-4ae0-925f-d776c64bfa17",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "9e42cf06-6731-45ae-aef1-1ef909d13c36"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "6aa4724c-0bc7-474b-a7e3-73eab1edb081"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "ae39e1d7-e784-4bb0-8994-1ce9dfbdf66c",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "6aa4724c-0bc7-474b-a7e3-73eab1edb081"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "c6d26f44-a6f3-405a-b214-ff44cdd00946"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "f70d7ce7-c7e6-4099-b6ee-f57c728d1a48",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "2782671f-53b6-421a-b8e2-4e18199a0f91"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "c9d01b41-edfb-42b5-a692-04ff5f4f7592"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "f9f1fb12-e30e-41f7-ac0c-4d452c6fdc13",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "c9d01b41-edfb-42b5-a692-04ff5f4f7592"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "c6d26f44-a6f3-405a-b214-ff44cdd00946"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "5db76eb2-c7e7-4386-a1d6-99ce4078d626",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "8b900a0d-a651-4566-9b53-c7043f12d73e"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "889d2d6a-d018-4485-bd26-c55fb8a7d5c6"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "0e506d84-39cd-4dc3-9461-b98727aa933a",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "889d2d6a-d018-4485-bd26-c55fb8a7d5c6"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "c6d26f44-a6f3-405a-b214-ff44cdd00946"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "fff3cdd1-8c9b-45be-9efb-1b5099ca3a9c",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "5090aca5-0fda-4e38-bf7e-b5f02e09d64c"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "81d59e57-a57c-43e1-9bb5-1d20ac76e799"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "886b0f16-55ec-4f7a-b873-93a47f68b2c6",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "81d59e57-a57c-43e1-9bb5-1d20ac76e799"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "c6d26f44-a6f3-405a-b214-ff44cdd00946"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "0846ce67-c015-49f2-9e14-03fb7515e47a",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "65843f00-267f-4f4f-a71a-92cb1b453af7"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "997126ed-b8ff-487c-84e1-53925b37acc2"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "5d0410a5-82ce-47fe-9b4e-72c4157adcb7",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "997126ed-b8ff-487c-84e1-53925b37acc2"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "c6d26f44-a6f3-405a-b214-ff44cdd00946"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "3eade8b5-b356-4710-84a4-ec801649e859",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "a5c0553b-bb97-45bc-800b-4fa06f86e9cf"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "d35b0355-bb70-4fb2-97e9-30a6d66623d9"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "deebafe5-4f2a-41dd-a932-faf2c6acc730",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "d35b0355-bb70-4fb2-97e9-30a6d66623d9"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "c6d26f44-a6f3-405a-b214-ff44cdd00946"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "14ab24f5-19c5-4e67-a456-3c9a83dbf47a",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "ad70c8b3-6edc-4130-b19d-d82b9d47190d"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "a1a05c54-6f74-48ad-a7b3-f24479f2e939"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "69830a4b-42d4-4b34-bd27-4d2e0e4f2ba9",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "a1a05c54-6f74-48ad-a7b3-f24479f2e939"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "c6d26f44-a6f3-405a-b214-ff44cdd00946"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "d0f3ff29-07da-4d8a-a760-bd836f5ef64c",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "baeb4da9-04ec-496b-8bf8-8117be46bec4"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "4c647ce5-d510-44e7-a31e-ced08a7d3c87"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "e723abcd-4d18-4024-ac98-25f6bc183c4d",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "4c647ce5-d510-44e7-a31e-ced08a7d3c87"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "c6d26f44-a6f3-405a-b214-ff44cdd00946"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "f3ab0bc5-37b5-4ce2-a314-7de15009d811",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "DEVICE",
+      "id": "d92a06da-11d2-47d5-a60b-842005070537"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "4559dffe-decd-45e0-838f-00650f52a77f"
+    },
+    "additional_info": {
+      "relation_type": "device_to_room",
+      "protocol": "CoAP",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "710aa231-5626-44c6-b0d4-3177270c2702",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "4559dffe-decd-45e0-838f-00650f52a77f"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "c6d26f44-a6f3-405a-b214-ff44cdd00946"
+    },
+    "additional_info": {
+      "relation_type": "room_to_floor",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "87a18997-4c65-4939-acd2-7a313bd06aff",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "3b35f4e1-14e5-44e5-8f9d-b200bc21a133"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "fd9d4cab-626f-46a1-b266-16868cf926ec"
+    },
+    "additional_info": {
+      "relation_type": "floor_to_building",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "0eba9b79-02b0-40f0-ac39-b3cb16424323",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "b462465d-78b4-415e-8c61-811c3120da2b"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "fd9d4cab-626f-46a1-b266-16868cf926ec"
+    },
+    "additional_info": {
+      "relation_type": "floor_to_building",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "bd21a2e9-8795-45c6-b8b3-609c78c8fd84",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "9ef7988d-ce5c-432d-ac38-f39259d020d2"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "fd9d4cab-626f-46a1-b266-16868cf926ec"
+    },
+    "additional_info": {
+      "relation_type": "floor_to_building",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "6aea42ef-5a7f-40af-b624-eca3bcce3ea5",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "6aaeefc7-12aa-4e0b-a0c6-dbfe1275040f"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "fd9d4cab-626f-46a1-b266-16868cf926ec"
+    },
+    "additional_info": {
+      "relation_type": "floor_to_building",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "90ec89cf-b7b8-4ce7-8484-97d17809c12a",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "bc303ab7-833d-4c14-ab87-681703a0ba17"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "fd9d4cab-626f-46a1-b266-16868cf926ec"
+    },
+    "additional_info": {
+      "relation_type": "floor_to_building",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "dfc1a9e7-4ffe-4bd8-892c-a433596a6fea",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "5df42c4c-3570-4d39-a7ae-4cddb13b4e74"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "fd9d4cab-626f-46a1-b266-16868cf926ec"
+    },
+    "additional_info": {
+      "relation_type": "floor_to_building",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "341db085-075e-4450-a5cc-2d1bebb0e61b",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "3e8e2759-b29f-4088-9858-ce20e28202a8"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "fd9d4cab-626f-46a1-b266-16868cf926ec"
+    },
+    "additional_info": {
+      "relation_type": "floor_to_building",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "9973d74c-9945-4423-aa72-35e80c04e984",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "6ff16271-b8de-4947-a04b-802e45152ab7"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "fd9d4cab-626f-46a1-b266-16868cf926ec"
+    },
+    "additional_info": {
+      "relation_type": "floor_to_building",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "675bef2a-46e8-4569-94aa-4285d406f422",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "912f8dc9-572a-45cd-9dbc-ef4c6724cb8d"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "fd9d4cab-626f-46a1-b266-16868cf926ec"
+    },
+    "additional_info": {
+      "relation_type": "floor_to_building",
+      "created_timestamp": 1777532533236
+    }
+  },
+  {
+    "id": "c1550acb-c4b2-4038-b6e2-8d1c246873af",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "c6d26f44-a6f3-405a-b214-ff44cdd00946"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "fd9d4cab-626f-46a1-b266-16868cf926ec"
+    },
+    "additional_info": {
+      "relation_type": "floor_to_building",
+      "created_timestamp": 1777532533237
+    }
+  },
+  {
+    "id": "f9f7d429-c2cc-4f7c-b080-422076c74ad8",
+    "type": "Contains",
+    "type_group": "COMMON",
+    "to": {
+      "entityType": "ASSET",
+      "id": "fd9d4cab-626f-46a1-b266-16868cf926ec"
+    },
+    "from": {
+      "entityType": "ASSET",
+      "id": "e6f2c6bf-2ed3-4739-b310-054773fd5b4e"
+    },
+    "additional_info": {
+      "relation_type": "building_to_campus",
+      "created_timestamp": 1777532533237
+    }
+  }
+]

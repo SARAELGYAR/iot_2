@@ -1,0 +1,13 @@
+{
+  "timestamp": 1777535029,
+  "uptime_seconds": 249.12764978408813,
+  "total_nodes": 200,
+  "running_nodes": 0,
+  "failed_nodes": 200,
+  "total_messages_sent": 0,
+  "total_messages_received": 0,
+  "total_errors": 0,
+  "messages_per_second": 0.0,
+  "mqtt_nodes": 100,
+  "coap_nodes": 100
+}

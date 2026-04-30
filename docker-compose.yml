@@ -15,11 +15,22 @@ services:
       - ./hivemq-data:/opt/hivemq/data
       - ./hivemq-extensions:/opt/hivemq/extensions
     environment:
-      - HIVEMQ_ALLOW_ALL_CLIENTS=true
+      - HIVEMQ_ALLOW_ALL_CLIENTS=false
       - HIVEMQ_CONTROL_CENTER_ENABLED=true
+      - HIVEMQ_MAX_QUEUED_MESSAGES=10000
+      - HIVEMQ_RETAINED_MESSAGE_MAX=50000
+      - HIVEMQ_TLS_ENABLED=true
+      - HIVEMQ_TLS_KEYSTORE_PATH=/opt/hivemq/tls/hivemq.jks
+      - HIVEMQ_TLS_KEYSTORE_PASSWORD=hivemq
+      - HIVEMQ_AUTHENTICATION_ENABLED=true
     networks:
       - iot-network
     restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/actuator/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
 
   # ThingsBoard Community Edition
   thingsboard:

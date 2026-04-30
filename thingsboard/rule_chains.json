@@ -1,0 +1,142 @@
+[
+  {
+    "id": "68b533f5-d9fa-4da6-a7bf-0078d9092113",
+    "name": "IoT Campus Telemetry Processing",
+    "type": "CORE",
+    "debug_mode": false,
+    "configuration": {
+      "type": "CORE"
+    },
+    "additional_info": {
+      "description": "Main rule chain for processing IoT campus telemetry",
+      "version": "1.0",
+      "created_timestamp": 1777532533308
+    },
+    "rule_chain_nodes": [
+      {
+        "id": "eb2424e0-7ebd-435a-bfe3-749f327815d7",
+        "type": "org.thingsboard.rule.engine.filter.TbMsgTypeSwitchNode",
+        "name": "Message Type Filter",
+        "debug_mode": false,
+        "configuration": {
+          "version": 0,
+          "messageTypes": [
+            "POST_TELEMETRY_REQUEST",
+            "POST_ATTRIBUTES_REQUEST",
+            "ATTRIBUTES_UPDATED_NOTIFICATION"
+          ]
+        },
+        "additional_info": {
+          "description": "Filter messages by type"
+        }
+      },
+      {
+        "id": "a64eac88-7a67-439d-aa5c-b94a38d4642b",
+        "type": "org.thingsboard.rule.engine.transform.TbTransformNode",
+        "name": "Process Telemetry",
+        "debug_mode": false,
+        "configuration": {
+          "version": 0,
+          "jsScript": "\n                        // Process incoming telemetry\n                        var telemetry = msg;\n                        var metadata = metadata;\n                        \n                        // Add processing timestamp\n                        telemetry.processed_timestamp = Date.now();\n                        \n                        // Add protocol detection\n                        if (metadata.deviceType === 'mqtt_thermal_sensor') {\n                            telemetry.protocol = 'MQTT';\n                        } else if (metadata.deviceType === 'coap_thermal_sensor') {\n                            telemetry.protocol = 'CoAP';\n                        }\n                        \n                        // Temperature alerts\n                        if (telemetry.temperature > 30) {\n                            telemetry.temperature_alert = 'HIGH';\n                        } else if (telemetry.temperature < 15) {\n                            telemetry.temperature_alert = 'LOW';\n                        } else {\n                            telemetry.temperature_alert = 'NORMAL';\n                        }\n                        \n                        // Occupancy-based efficiency\n                        if (telemetry.occupancy === false && telemetry.lighting_level > 30) {\n                            telemetry.efficiency_alert = 'LIGHTS_WASTE';\n                        }\n                        \n                        return {msg: telemetry, metadata: metadata, msgType: msgType};\n                        "
+        },
+        "additional_info": {
+          "description": "Process and enrich telemetry data"
+        }
+      },
+      {
+        "id": "d95afb75-d207-4eec-ba3b-aff677d9f0f6",
+        "type": "org.thingsboard.rule.engine.filter.TbMsgFilterNode",
+        "name": "Alert Filter",
+        "debug_mode": false,
+        "configuration": {
+          "version": 0,
+          "filter": {
+            "type": "COMPLEX",
+            "config": {
+              "query": "temperature_alert != 'NORMAL' OR efficiency_alert == 'LIGHTS_WASTE'"
+            }
+          }
+        },
+        "additional_info": {
+          "description": "Filter for alert conditions"
+        }
+      },
+      {
+        "id": "0625e5a2-8a3f-4380-9f3f-b57f7e169f67",
+        "type": "org.thingsboard.rule.engine.action.TbCreateAlarmNode",
+        "name": "Create Alert",
+        "debug_mode": false,
+        "configuration": {
+          "version": 0,
+          "alarmType": "ROOM_ALERT",
+          "createRules": {
+            "type": "COMPLEX",
+            "config": {
+              "query": "temperature_alert != 'NORMAL' OR efficiency_alert == 'LIGHTS_WASTE'"
+            }
+          },
+          "severity": "CRITICAL",
+          "propagate": true,
+          "clearRule": {
+            "type": "COMPLEX",
+            "config": {
+              "query": "temperature_alert == 'NORMAL' AND efficiency_alert != 'LIGHTS_WASTE'"
+            }
+          }
+        },
+        "additional_info": {
+          "description": "Create alerts for abnormal conditions"
+        }
+      },
+      {
+        "id": "9407c4f7-40c4-4fdf-a93b-17abdd57e151",
+        "type": "org.thingsboard.rule.engine.action.TbSaveTimeseriesNode",
+        "name": "Save Telemetry",
+        "debug_mode": false,
+        "configuration": {
+          "version": 0
+        },
+        "additional_info": {
+          "description": "Save processed telemetry to database"
+        }
+      }
+    ],
+    "rule_chain_connections": [
+      {
+        "id": "c87254f9-ba27-478a-bd11-e5579b030c6f",
+        "type": "SUCCESS",
+        "from_index": 0,
+        "to_index": 1,
+        "additional_info": {}
+      },
+      {
+        "id": "b57d2a36-7d61-44a5-a52d-53bfe9e2ae17",
+        "type": "SUCCESS",
+        "from_index": 1,
+        "to_index": 2,
+        "additional_info": {}
+      },
+      {
+        "id": "75b5e155-3d1e-425b-aa3a-a6e242137253",
+        "type": "TRUE",
+        "from_index": 2,
+        "to_index": 3,
+        "additional_info": {}
+      },
+      {
+        "id": "42a707a8-6d55-4398-9b8a-fb5e3ce46d1b",
+        "type": "FALSE",
+        "from_index": 2,
+        "to_index": 4,
+        "additional_info": {}
+      },
+      {
+        "id": "2fa08688-3e5e-4f3b-9738-cfb23cc4f847",
+        "type": "SUCCESS",
+        "from_index": 3,
+        "to_index": 4,
+        "additional_info": {}
+      }
+    ]
+  }
+]
